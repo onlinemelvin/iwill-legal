@@ -11,13 +11,13 @@ node build.mjs      # rebuild everything, then commit and push
 Add a line to `creators.json`, run `node build.mjs`, commit and push:
 
 ```json
-{ "slug": "allana", "name": "Allana", "source": "collabstr", "code": "ALLANA", "codeNote": "15% off your first year of Pro" }
+{ "slug": "allana", "name": "Allana", "source": "collabstr", "code": "ALLANA", "codeNote": "a free month of Pro" }
 ```
 
 - `getiwill.app/allana` then goes straight to the App Store on an iPhone (and to Google Play once `playLive` is on). On a computer it shows the page with "Here from Allana?".
 - `slug` becomes the App Store campaign (`ct`) and the Play `utm_campaign`, so each creator's installs show up separately in App Store Connect and Play Console.
 - `source` is the Play `utm_source` (where you found the creator, e.g. `collabstr`, `tiktok-one`).
-- `code` and `codeNote` are optional: the discount code the creator mentions, shown on the page.
+- `code` and `codeNote` are optional: the creator's discount code (3-16 capital letters or digits, no letter I, since Play saves I as 1) and what it gives. With a code, an iPhone opens Apple's redeem screen with the code filled in (`"redeem": false` keeps the plain store link). `playCode` only when the Play code differs. Make the codes first: `node scripts/creator-code.mjs --code ALLANA` in D:iwill (Apple), Play Console promo codes (Android).
 - Add `?stay` to a link to see the page on a phone without being sent to the store.
 - Removing a creator from the list removes their page on the next build. Unknown addresses go to the home page.
 

@@ -5,9 +5,14 @@
 // - site.json: store ids, the App Store campaign provider token, whether Google Play is live,
 //   and whether the custom domain is on (writes CNAME).
 // - creators.json: one entry per creator link, e.g.
-//     { "slug": "allana", "name": "Allana", "source": "collabstr", "code": "ALLANA", "codeNote": "15% off your first year of Pro" }
+//     { "slug": "allana", "name": "Allana", "source": "collabstr", "code": "ALLANA", "codeNote": "a free month of Pro" }
 //   becomes getiwill.app/allana/. On a phone it goes straight to the right store, tagged with the
 //   slug (App Store Connect: campaign; Play Console: utm_campaign). On a computer it shows the page.
+//   With a code, an iPhone goes to Apple's "redeem this code" screen instead: one tap starts the
+//   free month and the App Store offers the download (those visitors are then counted by code
+//   redemptions, not by campaign). "redeem": false keeps the plain store link.
+//   Codes: letters and digits, 3-16, no letter I (Play saves I as the digit 1). When the Play code
+//   really differs, give it as "playCode".
 // - Legal pages come from D:/iwill/docs/legal/*.md (the source of truth).
 import fs from 'fs';
 import { marked } from 'marked';
@@ -22,6 +27,11 @@ function appStoreUrl(campaign) {
   const base = `https://apps.apple.com/app/apple-store/id${site.appStoreId}`;
   if (!site.appStoreProviderToken) return base;
   return `${base}?pt=${encodeURIComponent(site.appStoreProviderToken)}&ct=${encodeURIComponent(campaign.slice(0, 40))}&mt=8`;
+}
+
+/** Apple's offer-code redemption screen with the code filled in. */
+function redeemUrl(code) {
+  return `https://apps.apple.com/redeem?ctx=offercodes&id=${site.appStoreId}&code=${encodeURIComponent(code)}`;
 }
 
 /** The Google Play link, with the install referrer Play Console reports as source / medium / campaign. */
@@ -177,13 +187,18 @@ for (const c of creators) {
   if (!/^[a-z0-9-]{2,40}$/.test(c.slug)) throw new Error(`creators.json: "${c.slug}" must be 2-40 lowercase letters, digits or dashes`);
   if (['assets', 'privacy', 'terms', 'delete-data'].includes(c.slug) || slugs.has(c.slug)) throw new Error(`creators.json: "${c.slug}" is taken`);
   slugs.add(c.slug);
+  if (c.code !== undefined) {
+    if (!/^[A-Z0-9]{3,16}$/.test(c.code)) throw new Error(`creators.json: code "${c.code}" must be 3-16 capital letters or digits`);
+    if (/I/.test(c.code) && !c.playCode) throw new Error(`creators.json: code "${c.code}" has the letter I, which Play saves as 1; pick another code or add "playCode"`);
+  }
   const links = { apple: appStoreUrl(c.slug), play: playUrl(c.source || 'creator', 'creator', c.slug) };
+  const iphone = c.code && c.redeem !== false ? redeemUrl(c.code) : links.apple;
   // On a phone: straight to the store (add ?stay to the link to see the page instead).
-  const redirect = `<script>(function(){if(/[?&]stay\\b/.test(location.search))return;var d=document.documentElement;if(d.classList.contains('is-ios'))location.replace(${JSON.stringify(links.apple)});${
+  const redirect = `<script>(function(){if(/[?&]stay\\b/.test(location.search))return;var d=document.documentElement;if(d.classList.contains('is-ios'))location.replace(${JSON.stringify(iphone)});${
     site.playLive ? `else if(d.classList.contains('is-android'))location.replace(${JSON.stringify(links.play)});` : ''
   }})();</script>`;
   const code = c.code
-    ? ` Use code <span class="code">${esc(c.code)}</span>${c.codeNote ? ` for ${esc(c.codeNote)}` : ''}.`
+    ? ` Use code <span class="code">${esc(c.code)}</span>${c.playCode && c.playCode !== c.code ? ` (Android: <span class="code">${esc(c.playCode)}</span>)` : ''}${c.codeNote ? ` for ${esc(c.codeNote)}` : ''}.`
     : '';
   const welcome = `<div class="welcome"><span>Here from <b>${esc(c.name)}</b>? Welcome.${code}</span></div>`;
   fs.mkdirSync(c.slug, { recursive: true });
