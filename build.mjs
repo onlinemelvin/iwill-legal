@@ -1,33 +1,228 @@
-// Builds the public legal pages from D:/iwill/docs/legal/*.md (the source of truth).
+// Builds getiwill.app: the home page, one link page per creator, and the legal pages.
+//
+//   node build.mjs
+//
+// - site.json: store ids, the App Store campaign provider token, whether Google Play is live,
+//   and whether the custom domain is on (writes CNAME).
+// - creators.json: one entry per creator link, e.g.
+//     { "slug": "allana", "name": "Allana", "source": "collabstr", "code": "ALLANA", "codeNote": "15% off your first year of Pro" }
+//   becomes getiwill.app/allana/. On a phone it goes straight to the right store, tagged with the
+//   slug (App Store Connect: campaign; Play Console: utm_campaign). On a computer it shows the page.
+// - Legal pages come from D:/iwill/docs/legal/*.md (the source of truth).
 import fs from 'fs';
 import { marked } from 'marked';
-const pages = [
+
+const site = JSON.parse(fs.readFileSync('site.json', 'utf8'));
+const creators = JSON.parse(fs.readFileSync('creators.json', 'utf8'));
+
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+
+/** The App Store link, tagged with a campaign when the provider token is set (App Store Connect → Analytics → Campaigns). */
+function appStoreUrl(campaign) {
+  const base = `https://apps.apple.com/app/apple-store/id${site.appStoreId}`;
+  if (!site.appStoreProviderToken) return base;
+  return `${base}?pt=${encodeURIComponent(site.appStoreProviderToken)}&ct=${encodeURIComponent(campaign.slice(0, 40))}&mt=8`;
+}
+
+/** The Google Play link, with the install referrer Play Console reports as source / medium / campaign. */
+function playUrl(source, medium, campaign) {
+  const referrer = `utm_source=${source}&utm_medium=${medium}&utm_campaign=${campaign}`;
+  return `https://play.google.com/store/apps/details?id=${site.playPackage}&referrer=${encodeURIComponent(referrer)}`;
+}
+
+const STYLE = `
+:root{--ink:#17191B;--soft:#4b5157;--muted:#6b7378;--bg:#F4FBF9;--card:#fff;--line:#dde9e5;--accent:#A0EEDD;--accent-ink:#0d5b4c;--glow1:#e4dcfb;--glow2:#bdf0e3;--mark:#fff176}
+@media (prefers-color-scheme:dark){:root{--ink:#EEF2F1;--soft:#b3bcba;--muted:#8d9795;--bg:#111615;--card:#182020;--line:#2a3533;--accent:#2f7f6e;--accent-ink:#bff3e6;--glow1:#2a2540;--glow2:#123a33;--mark:#6b6420}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.6 Manrope,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}img{max-width:100%;height:auto;display:block}.hero>div,.step{min-width:0}strong{font-weight:800}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.top{display:flex;align-items:center;gap:18px;padding:22px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;text-decoration:none;margin-right:auto}
+.brand img{width:34px;height:auto}
+.top a.nav{color:var(--soft);text-decoration:none;font-weight:700;font-size:15px}
+.hero{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:28px 0 56px}
+.hero:before{content:"";position:absolute;inset:-40px -20px auto;height:620px;z-index:-1;background:radial-gradient(closest-side at 28% 42%,var(--glow1),transparent),radial-gradient(closest-side at 78% 45%,var(--glow2),transparent)}
+.eyebrow{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink);background:color-mix(in srgb,var(--accent) 55%,transparent);padding:6px 12px;border-radius:999px}
+h1{font-weight:800;font-size:clamp(40px,6.4vw,68px);line-height:1.02;letter-spacing:-.03em;margin:18px 0 18px}
+h1 .mark{background:linear-gradient(transparent 62%,var(--mark) 62%,var(--mark) 92%,transparent 92%)}
+.lede{font-size:clamp(18px,2.1vw,21px);color:var(--soft);max-width:34em;margin:0 0 28px}
+.badges{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.badge{display:inline-flex;align-items:center;text-decoration:none}
+.badge-apple img{height:54px!important;width:auto}
+.badge-play img{height:80px!important;width:auto;margin:-13px -10px}
+.soon{display:inline-flex;align-items:center;gap:6px}.soon img{opacity:.45}.soon span{font-size:14px;font-weight:700;color:var(--muted)}
+.fine{font-size:14px;color:var(--muted);margin:14px 0 0}
+.is-ios .badge-play,.is-ios .soon{display:none}
+.android-note{display:none;font-size:15px;color:var(--soft);margin:12px 0 0}
+.is-android.play-soon .android-note{display:block}
+.phone{justify-self:center;width:min(300px,78vw);border-radius:44px;padding:10px;background:#17191B;box-shadow:0 30px 80px -20px rgba(23,25,27,.35)}
+.phone img{border-radius:34px;width:100%;aspect-ratio:1170/2532;object-fit:cover;object-position:top}
+.welcome{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 18px;margin:0 0 22px;max-width:34em}
+.welcome b{font-weight:800}.code{font:800 18px/1 ui-monospace,Menlo,monospace;letter-spacing:.06em;background:color-mix(in srgb,var(--accent) 55%,transparent);padding:8px 12px;border-radius:12px}
+section{padding:56px 0}
+h2{font-weight:800;font-size:clamp(28px,3.6vw,40px);line-height:1.1;letter-spacing:-.02em;margin:0 0 28px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:20px 20px 0;overflow:hidden;display:flex;flex-direction:column}
+.step .n{font-weight:800;color:var(--accent-ink);font-size:14px;letter-spacing:.06em}
+.step h3{font-weight:800;font-size:21px;line-height:1.2;margin:6px 0 6px}
+.step p{color:var(--soft);margin:0 0 18px;font-size:16px}
+.step img{margin-top:auto;border-radius:22px 22px 0 0;aspect-ratio:1170/1500;object-fit:cover;object-position:top;border:1px solid var(--line);border-bottom:0}
+.points{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 28px;padding:0;margin:0;list-style:none}
+.points li{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 20px}
+.points b{display:block;font-weight:800;font-size:18px;margin-bottom:2px}.points span{color:var(--soft);font-size:16px}
+.cta{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:32px;padding:44px 20px}
+.cta .badges{justify-content:center}.cta h2{margin-bottom:12px}.cta p{color:var(--soft);margin:0 0 24px}
+footer{padding:36px 0 48px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:10px 22px}
+footer a{color:var(--soft);text-decoration:none;font-weight:700}footer .by{margin-right:auto}
+.doc{max-width:760px;margin:10px auto 60px;padding:28px 24px;background:var(--card);border:1px solid var(--line);border-radius:24px}
+.doc h1{font-size:34px;line-height:1.15;letter-spacing:-.5px;margin:0 0 8px}.doc h2{font-size:22px;margin:32px 0 8px}
+.doc table{width:100%;border-collapse:collapse;font-size:15px;display:block;overflow-x:auto}
+.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}.doc th{font-weight:800}
+@media (max-width:820px){.hero{grid-template-columns:1fr;gap:34px;padding-top:12px}.steps{grid-template-columns:1fr}.points{grid-template-columns:1fr}section{padding:40px 0}.top a.nav{display:none}.doc{margin:10px 16px 48px;padding:22px 18px}}
+`;
+
+/** Marks the page with the phone it's on (is-ios / is-android), so it shows the right badge. */
+const DEVICE = `(function(){var u=navigator.userAgent,d=document.documentElement;var ios=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1);if(ios)d.classList.add('is-ios');else if(/Android/.test(u))d.classList.add('is-android');})();`;
+
+function head({ title, description, base, noindex = false, extra = '' }) {
+  return `<!doctype html>
+<html lang="en"${site.playLive ? '' : ' class="play-soon"'}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
+${noindex ? '<meta name="robots" content="noindex">\n' : ''}<meta name="apple-itunes-app" content="app-id=${site.appStoreId}">
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}">
+<meta property="og:image" content="https://${site.domain}/assets/share.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F4FBF9">
+<link rel="icon" type="image/png" href="${base}assets/favicon.png"><link rel="apple-touch-icon" href="${base}assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<script>${DEVICE}</script>${extra}
+<style>${STYLE}</style></head><body>`;
+}
+
+function topBar(base) {
+  return `<div class="wrap"><header class="top"><a class="brand" href="${base}"><img src="${base}assets/logo.png" alt="" width="34" height="34">iWill</a><a class="nav" href="${base}#how">How it works</a><a class="nav" href="${base}privacy/">Privacy</a></header></div>`;
+}
+
+function footer(base) {
+  return `<div class="wrap"><footer><span class="by">© ${new Date().getFullYear()} iWill, by CayKen</span><a href="${base}privacy/">Privacy</a><a href="${base}terms/">Terms</a><a href="${base}delete-data/">Delete your data</a><a href="mailto:${site.contact}">Contact</a></footer></div></body></html>`;
+}
+
+/** The two store badges, tagged for this page's source. */
+function badges(base, links) {
+  const apple = `<a class="badge badge-apple" href="${esc(links.apple)}"><img src="${base}assets/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>`;
+  const play = site.playLive
+    ? `<a class="badge badge-play" href="${esc(links.play)}"><img src="${base}assets/google-play-badge.png" alt="Get it on Google Play" width="207" height="80"></a>`
+    : `<span class="soon" aria-label="Coming soon to Google Play"><span class="badge-play"><img src="${base}assets/google-play-badge.png" alt="" width="207" height="80"></span><span>Coming soon</span></span>`;
+  return `<div class="badges">${apple}${play}</div><p class="android-note">iWill is on iPhone now. The Android version is coming soon to Google Play.</p>`;
+}
+
+function landing({ base, links, welcome = '' }) {
+  return `${topBar(base)}
+<main class="wrap">
+  <div class="hero">
+    <div>
+      ${welcome}
+      <span class="eyebrow">Snooze-proof photo alarm</span>
+      <h1>The alarm that won’t stop until you <span class="mark">do it</span></h1>
+      <p class="lede">Set a reminder for anything: get out of bed, work out, drink water. When it rings, take a photo that proves you did it. Only then does it stop.</p>
+      ${badges(base, links)}
+      <p class="fine">Free to use. Optional iWill Pro with a free trial.</p>
+    </div>
+    <div class="phone"><img src="${base}assets/alarm.jpg" alt="iWill ringing at 6:30 AM: Get out of bed, photo check, feet on the floor, lights on" width="540" height="1169"></div>
+  </div>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><h3>Pick what you’ll do</h3><p>Make your bed, drink water, stretch, work out. Choose when it rings and how you’ll prove it.</p><img src="${base}assets/home.jpg" alt="Today in iWill: the day’s reminders and your streak" loading="lazy" width="540" height="1169"></div>
+      <div class="step"><span class="n">2</span><h3>It rings until you prove it</h3><p>Even with the app closed or the phone locked. Stop it, then take the photo with iWill’s own camera.</p><img src="${base}assets/camera.jpg" alt="iWill asking for a photo: Show us, make my bed" loading="lazy" width="540" height="1169"></div>
+      <div class="step"><span class="n">3</span><h3>Done. Your streak grows</h3><p>The AI check confirms the task, the ringing stops, and your consistency keeps building.</p><img src="${base}assets/proof.jpg" alt="iWill confirming: Done. Nicely handled" loading="lazy" width="540" height="1169"></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Built for people who mean it</h2>
+    <ul class="points">
+      <li><b>An alarm for heavy sleepers</b><span>It doesn’t stop because you hit a button. It stops when you’re up and you’ve shown it.</span></li>
+      <li><b>Snooze once, not forever</b><span>A few minutes, then it’s back. “Later” stops being an option.</span></li>
+      <li><b>No reusing old photos</b><span>Proof comes from iWill’s own camera, taken right then.</span></li>
+      <li><b>Private by design</b><span>Your photo is checked and not kept. Your reminders stay on your phone.</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h2>Do the thing you said you would</h2>
+      <p>Start with one small habit tomorrow morning.</p>
+      ${badges(base, links)}
+    </div>
+  </section>
+</main>
+${footer(base)}`;
+}
+
+const DESCRIPTION = 'iWill is the alarm that keeps ringing until you take a photo that proves you did it: get out of bed, work out, drink water.';
+
+// Home page.
+fs.writeFileSync(
+  'index.html',
+  head({ title: 'iWill: the alarm that won’t stop until you do it', description: DESCRIPTION, base: './' }) +
+    landing({ base: './', links: { apple: appStoreUrl('website'), play: playUrl('website', 'web', 'home') } }),
+);
+
+// One page per creator, at /<slug>/.
+const slugs = new Set();
+for (const c of creators) {
+  if (!/^[a-z0-9-]{2,40}$/.test(c.slug)) throw new Error(`creators.json: "${c.slug}" must be 2-40 lowercase letters, digits or dashes`);
+  if (['assets', 'privacy', 'terms', 'delete-data'].includes(c.slug) || slugs.has(c.slug)) throw new Error(`creators.json: "${c.slug}" is taken`);
+  slugs.add(c.slug);
+  const links = { apple: appStoreUrl(c.slug), play: playUrl(c.source || 'creator', 'creator', c.slug) };
+  // On a phone: straight to the store (add ?stay to the link to see the page instead).
+  const redirect = `<script>(function(){if(/[?&]stay\\b/.test(location.search))return;var d=document.documentElement;if(d.classList.contains('is-ios'))location.replace(${JSON.stringify(links.apple)});${
+    site.playLive ? `else if(d.classList.contains('is-android'))location.replace(${JSON.stringify(links.play)});` : ''
+  }})();</script>`;
+  const code = c.code
+    ? ` Use code <span class="code">${esc(c.code)}</span>${c.codeNote ? ` for ${esc(c.codeNote)}` : ''}.`
+    : '';
+  const welcome = `<div class="welcome"><span>Here from <b>${esc(c.name)}</b>? Welcome.${code}</span></div>`;
+  fs.mkdirSync(c.slug, { recursive: true });
+  fs.writeFileSync(
+    `${c.slug}/index.html`,
+    head({ title: 'Get iWill', description: DESCRIPTION, base: '../', noindex: true, extra: redirect }) + landing({ base: '../', links, welcome }),
+  );
+}
+// Remove pages of creators taken out of creators.json (folders this build made before).
+const made = fs.existsSync('.creators') ? JSON.parse(fs.readFileSync('.creators', 'utf8')) : [];
+for (const old of made) if (!slugs.has(old) && fs.existsSync(`${old}/index.html`)) fs.rmSync(old, { recursive: true });
+fs.writeFileSync('.creators', JSON.stringify([...slugs]));
+
+// Unknown addresses (a mistyped creator link): back to the home page.
+fs.writeFileSync(
+  '404.html',
+  `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>iWill</title><meta name="robots" content="noindex">
+<script>location.replace(location.hostname.endsWith('github.io')?'/iwill-legal/':'/');</script></head><body><p><a href="/">Go to iWill</a></p></body></html>`,
+);
+
+// Legal pages.
+const legal = [
   ['privacy', 'Privacy policy', 'privacy.md'],
   ['terms', 'Terms of use', 'terms.md'],
   ['delete-data', 'Delete your data', 'delete-data.md'],
 ];
-const shell = (title, body) => `<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${title} · iWill</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#17191B;--soft:#4b5157;--bg:#F4FBF9;--card:#fff;--line:#dde9e5;--accent:#A0EEDD}
-@media (prefers-color-scheme:dark){:root{--ink:#EEF2F1;--soft:#b3bcba;--bg:#111615;--card:#182020;--line:#2a3533;--accent:#2f7f6e}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.6 Manrope,system-ui,sans-serif}
-header{max-width:760px;margin:0 auto;padding:28px 20px 0;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-header a{color:var(--soft);text-decoration:none;font-weight:700}header a.brand{color:var(--ink);font-size:22px;margin-right:auto}
-main{max-width:760px;margin:20px auto 60px;padding:28px 24px;background:var(--card);border:1px solid var(--line);border-radius:24px}
-h1{font-weight:800;font-size:34px;line-height:1.15;letter-spacing:-.5px;margin:0 0 8px}h2{font-weight:800;font-size:22px;margin:32px 0 8px}
-p,li{color:var(--ink)}a{color:inherit}table{width:100%;border-collapse:collapse;font-size:15px;display:block;overflow-x:auto}
-th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}th{font-weight:800}
-code{font-size:.9em}strong{font-weight:800}
-</style></head><body>
-<header><a class="brand" href="../">iWill</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../delete-data/">Delete data</a></header>
-<main>${body}</main></body></html>`;
-for (const [slug, title, file] of pages) {
+for (const [slug, title, file] of legal) {
   const md = fs.readFileSync(`D:/iwill/docs/legal/${file}`, 'utf8');
   fs.mkdirSync(slug, { recursive: true });
-  fs.writeFileSync(`${slug}/index.html`, shell(title, marked.parse(md)));
+  fs.writeFileSync(
+    `${slug}/index.html`,
+    head({ title: `${title} · iWill`, description: `${title} for iWill.`, base: '../' }) +
+      `${topBar('../')}<main class="doc">${marked.parse(md)}</main>${footer('../')}`,
+  );
 }
-fs.writeFileSync('index.html', shell('Legal', `<h1>iWill</h1><p>The habit tracker that asks for proof, by CayKen.</p><ul><li><a href="privacy/">Privacy policy</a></li><li><a href="terms/">Terms of use</a></li><li><a href="delete-data/">Delete your data</a></li></ul><p>Contact: onlinemelvin@gmail.com</p>`).replaceAll('href="../', 'href="./'));
-console.log('built');
+
+// The custom domain (only once its DNS points at GitHub Pages; see README).
+if (site.customDomain) fs.writeFileSync('CNAME', `${site.domain}\n`);
+else if (fs.existsSync('CNAME')) fs.rmSync('CNAME');
+
+if (!site.appStoreProviderToken) console.warn('Note: no appStoreProviderToken in site.json, so App Store links are not tagged per creator yet.');
+console.log(`built: home, ${slugs.size} creator link(s), ${legal.length} legal pages${site.customDomain ? `, CNAME ${site.domain}` : ''}`);
