@@ -11,8 +11,8 @@
 //   With a code, an iPhone goes to Apple's "redeem this code" screen instead: one tap starts the
 //   free month and the App Store offers the download (those visitors are then counted by code
 //   redemptions, not by campaign). "redeem": false keeps the plain store link.
-//   Codes: letters and digits, 3-16, no letter I (Play saves I as the digit 1). When the Play code
-//   really differs, give it as "playCode".
+//   Codes: letters and digits, 3-16. The same code works on Android, typed into the app's
+//   "Have a promo code?" box (made with scripts/creator-code.mjs in D:/iwill).
 // - Legal pages come from D:/iwill/docs/legal/*.md (the source of truth).
 import fs from 'fs';
 import { marked } from 'marked';
@@ -189,7 +189,6 @@ for (const c of creators) {
   slugs.add(c.slug);
   if (c.code !== undefined) {
     if (!/^[A-Z0-9]{3,16}$/.test(c.code)) throw new Error(`creators.json: code "${c.code}" must be 3-16 capital letters or digits`);
-    if (/I/.test(c.code) && !c.playCode) throw new Error(`creators.json: code "${c.code}" has the letter I, which Play saves as 1; pick another code or add "playCode"`);
   }
   const links = { apple: appStoreUrl(c.slug), play: playUrl(c.source || 'creator', 'creator', c.slug) };
   const iphone = c.code && c.redeem !== false ? redeemUrl(c.code) : links.apple;
@@ -198,7 +197,7 @@ for (const c of creators) {
     site.playLive ? `else if(d.classList.contains('is-android'))location.replace(${JSON.stringify(links.play)});` : ''
   }})();</script>`;
   const code = c.code
-    ? ` Use code <span class="code">${esc(c.code)}</span>${c.playCode && c.playCode !== c.code ? ` (Android: <span class="code">${esc(c.playCode)}</span>)` : ''}${c.codeNote ? ` for ${esc(c.codeNote)}` : ''}.`
+    ? ` Use code <span class="code">${esc(c.code)}</span>${c.codeNote ? ` for ${esc(c.codeNote)}` : ''}.`
     : '';
   const welcome = `<div class="welcome"><span>Here from <b>${esc(c.name)}</b>? Welcome.${code}</span></div>`;
   fs.mkdirSync(c.slug, { recursive: true });
