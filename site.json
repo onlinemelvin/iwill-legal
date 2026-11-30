@@ -1,6 +1,6 @@
 {
   "domain": "getiwill.app",
-  "customDomain": false,
+  "customDomain": true,
   "appStoreId": "6840056035",
   "appStoreProviderToken": "",
   "playPackage": "app.iwill.habits",
