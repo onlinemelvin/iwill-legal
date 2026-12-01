@@ -28,3 +28,11 @@ Add a line to `creators.json`, run `node build.mjs`, commit and push:
 | `appStoreProviderToken` | The `pt` number from App Store Connect → Analytics → Acquisition → Campaigns → Generate campaign link. Without it, App Store links work but aren't counted per creator. |
 | `playLive` | `true` once iWill is public on Google Play: Android badges become links and creator links send Android phones to Play. |
 | `customDomain` | `true` writes the `CNAME` file for getiwill.app. Only switch it on once the domain's DNS points at GitHub Pages, or the old github.io links redirect to a dead domain. |
+
+## Blog
+
+Posts are written and approved in the content dashboard (admin.cayken.io); the content bank in iWill's Supabase project is the source of truth. Every morning at 6 a.m. Eastern the **Daily build** workflow runs `node publish.mjs fetch getiwill.app` (writes every published post plus the approved ones due today to `posts/`), `node build.mjs` (makes `/blog/`, each `/blog/<slug>/`, `sitemap.xml`, `robots.txt`), pushes, and then `node publish.mjs mark getiwill.app` (marks them published and pings IndexNow with the key file at the root).
+
+- Repo secrets: `MARKETING_API_URL` (iWill's `/functions/v1/marketing-api`) and `MARKETING_API_KEY` (in `D:\iwill-keys\marketing.env`). Without them the workflow still builds but pulls nothing.
+- A post dated in the future stays hidden until its day (`date` in the front matter).
+- Google Analytics 4: set `"ga4": "G-..."` in `site.json`.

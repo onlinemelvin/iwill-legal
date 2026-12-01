@@ -1,0 +1,39 @@
+# Publishes getiwill.app's blog every morning at 6 a.m. US Eastern: the posts approved in the
+# dashboard (admin.cayken.io) for today go live, with every earlier one. The content bank is the
+# source of truth (publish.mjs). Legal pages aren't rebuilt here (their source is the app repo).
+# Secrets: MARKETING_API_URL, MARKETING_API_KEY.
+name: Daily build
+
+on:
+  schedule:
+    - cron: '0 11 * * *' # 11:00 UTC = 6 a.m. Eastern (7 a.m. in summer)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: daily-build
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      MARKETING_API_URL: ${{ secrets.MARKETING_API_URL }}
+      MARKETING_API_KEY: ${{ secrets.MARKETING_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: node publish.mjs fetch getiwill.app
+      - run: node build.mjs
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || { git commit -m "Blog: posts due $(TZ=America/New_York date +%F)"; git push; }
+      - name: Wait for GitHub Pages
+        run: sleep 90
+      - run: node publish.mjs mark getiwill.app

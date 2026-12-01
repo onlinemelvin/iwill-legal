@@ -89,11 +89,25 @@ footer a{color:var(--soft);text-decoration:none;font-weight:700}footer .by{margi
 .doc h1{font-size:34px;line-height:1.15;letter-spacing:-.5px;margin:0 0 8px}.doc h2{font-size:22px;margin:32px 0 8px}
 .doc table{width:100%;border-collapse:collapse;font-size:15px;display:block;overflow-x:auto}
 .doc th,.doc td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}.doc th{font-weight:800}
-@media (max-width:820px){.hero{grid-template-columns:1fr;gap:34px;padding-top:12px}.steps{grid-template-columns:1fr}.points{grid-template-columns:1fr}section{padding:40px 0}.top a.nav{display:none}.doc{margin:10px 16px 48px;padding:22px 18px}}
+.doc h3{font-size:19px;margin:24px 0 6px}.doc ul,.doc ol{padding-left:22px}.doc li{margin:4px 0}.doc blockquote{margin:18px 0;padding:4px 18px;border-left:4px solid var(--accent);color:var(--soft)}
+.post-meta{color:var(--muted);font-size:14px;font-weight:700;margin:0 0 6px}
+.post-cta{margin:36px 0 6px;padding:24px 22px;border-radius:20px;background:color-mix(in srgb,var(--accent) 28%,var(--card));border:1px solid var(--line)}
+.post-cta h2{margin:0 0 6px;font-size:22px}.post-cta p{margin:0 0 16px;color:var(--soft)}
+.blog{max-width:760px;margin:10px auto 60px}.blog h1{font-size:clamp(34px,5vw,48px);margin:8px 0 10px}.blog .lede{margin-bottom:26px}
+.posts{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.posts a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 20px}
+.posts b{display:block;font-size:19px;font-weight:800;line-height:1.25;margin-bottom:4px}.posts span{color:var(--soft);font-size:15px}
+.more{margin-top:34px}.more h2{font-size:20px;margin:0 0 12px}
+@media (max-width:820px){.hero{grid-template-columns:1fr;gap:34px;padding-top:12px}.steps{grid-template-columns:1fr}.points{grid-template-columns:1fr}section{padding:40px 0}.top a.nav{display:none}.doc{margin:10px 16px 48px;padding:22px 18px}.blog{margin:10px 16px 48px}}
 `;
 
 /** Marks the page with the phone it's on (is-ios / is-android), so it shows the right badge. */
 const DEVICE = `(function(){var u=navigator.userAgent,d=document.documentElement;var ios=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1);if(ios)d.classList.add('is-ios');else if(/Android/.test(u))d.classList.add('is-android');})();`;
+
+// Google Analytics 4: set "ga4": "G-XXXXXXX" in site.json to turn it on for every page.
+const GA4 = /^G-[A-Z0-9]{4,20}$/.test(site.ga4 ?? '')
+  ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${site.ga4}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${site.ga4}');</script>`
+  : '';
 
 function head({ title, description, base, noindex = false, extra = '' }) {
   return `<!doctype html>
@@ -106,16 +120,16 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<meta name="apple-it
 <meta name="theme-color" content="#F4FBF9">
 <link rel="icon" type="image/png" href="${base}assets/favicon.png"><link rel="apple-touch-icon" href="${base}assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
-<script>${DEVICE}</script>${extra}
+<script>${DEVICE}</script>${GA4}${extra}
 <style>${STYLE}</style></head><body>`;
 }
 
 function topBar(base) {
-  return `<div class="wrap"><header class="top"><a class="brand" href="${base}"><img src="${base}assets/logo.png" alt="" width="34" height="34">iWill</a><a class="nav" href="${base}#how">How it works</a><a class="nav" href="${base}privacy/">Privacy</a></header></div>`;
+  return `<div class="wrap"><header class="top"><a class="brand" href="${base}"><img src="${base}assets/logo.png" alt="" width="34" height="34">iWill</a><a class="nav" href="${base}#how">How it works</a><a class="nav" href="${base}blog/">Blog</a><a class="nav" href="${base}privacy/">Privacy</a></header></div>`;
 }
 
 function footer(base) {
-  return `<div class="wrap"><footer><span class="by">© ${new Date().getFullYear()} iWill, by CayKen</span><a href="${base}privacy/">Privacy</a><a href="${base}terms/">Terms</a><a href="${base}delete-data/">Delete your data</a><a href="mailto:${site.contact}">Contact</a></footer></div></body></html>`;
+  return `<div class="wrap"><footer><span class="by">© ${new Date().getFullYear()} iWill, by CayKen</span><a href="${base}blog/">Blog</a><a href="${base}privacy/">Privacy</a><a href="${base}terms/">Terms</a><a href="${base}delete-data/">Delete your data</a><a href="mailto:${site.contact}">Contact</a></footer></div></body></html>`;
 }
 
 /** The two store badges, tagged for this page's source. */
@@ -185,7 +199,7 @@ fs.writeFileSync(
 const slugs = new Set();
 for (const c of creators) {
   if (!/^[a-z0-9-]{2,40}$/.test(c.slug)) throw new Error(`creators.json: "${c.slug}" must be 2-40 lowercase letters, digits or dashes`);
-  if (['assets', 'privacy', 'terms', 'delete-data'].includes(c.slug) || slugs.has(c.slug)) throw new Error(`creators.json: "${c.slug}" is taken`);
+  if (['assets', 'privacy', 'terms', 'delete-data', 'blog', 'posts'].includes(c.slug) || slugs.has(c.slug)) throw new Error(`creators.json: "${c.slug}" is taken`);
   slugs.add(c.slug);
   if (c.code !== undefined) {
     if (!/^[A-Z0-9]{3,16}$/.test(c.code)) throw new Error(`creators.json: code "${c.code}" must be 3-16 capital letters or digits`);
@@ -224,8 +238,11 @@ const legal = [
   ['terms', 'Terms of use', 'terms.md'],
   ['delete-data', 'Delete your data', 'delete-data.md'],
 ];
-for (const [slug, title, file] of legal) {
-  const md = fs.readFileSync(`D:/iwill/docs/legal/${file}`, 'utf8');
+// Their source is the app repo; where it isn't (the daily blog job on GitHub), the built pages stay.
+const LEGAL_DIR = process.env.LEGAL_DIR ?? 'D:/iwill/docs/legal';
+const haveLegal = fs.existsSync(LEGAL_DIR);
+for (const [slug, title, file] of haveLegal ? legal : []) {
+  const md = fs.readFileSync(`${LEGAL_DIR}/${file}`, 'utf8');
   fs.mkdirSync(slug, { recursive: true });
   fs.writeFileSync(
     `${slug}/index.html`,
@@ -234,9 +251,87 @@ for (const [slug, title, file] of legal) {
   );
 }
 
+// Blog: posts/<slug>.md becomes /blog/<slug>/. Front matter between --- lines:
+//   title, description (meta, 150-160 characters), date (YYYY-MM-DD), keyword; draft: true hides it.
+// A post dated in the future stays hidden until that day, so a batch goes out one a day: the daily
+// GitHub workflow rebuilds the site each morning (.github/workflows/daily-build.yml).
+const today = new Date().toISOString().slice(0, 10);
+function readPost(file) {
+  const text = fs.readFileSync(`posts/${file}`, 'utf8').replace(/\r\n/g, '\n');
+  const m = text.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
+  if (!m) throw new Error(`posts/${file}: missing front matter`);
+  const data = Object.fromEntries(
+    m[1].split('\n').filter(Boolean).map((line) => {
+      const i = line.indexOf(':');
+      return [line.slice(0, i).trim(), line.slice(i + 1).trim().replace(/^"(.*)"$/, '$1')];
+    }),
+  );
+  const slug = file.replace(/\.md$/, '');
+  if (!/^[a-z0-9-]{3,80}$/.test(slug)) throw new Error(`posts/${file}: the file name must be lowercase letters, digits and dashes`);
+  for (const k of ['title', 'description', 'date']) if (!data[k]) throw new Error(`posts/${file}: no ${k}`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(data.date)) throw new Error(`posts/${file}: date must be YYYY-MM-DD`);
+  const words = m[2].split(/\s+/).length;
+  return { slug, ...data, body: m[2], minutes: Math.max(2, Math.round(words / 220)) };
+}
+const posts = (fs.existsSync('posts') ? fs.readdirSync('posts').filter((f) => f.endsWith('.md')) : [])
+  .map(readPost)
+  .filter((p) => p.draft !== 'true' && p.date <= today)
+  .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
+const longDate = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const postItem = (p, base) => `<li><a href="${base}${p.slug}/"><b>${esc(p.title)}</b><span>${esc(p.description)}</span></a></li>`;
+
+fs.mkdirSync('blog', { recursive: true });
+for (const p of posts) {
+  const url = `https://${site.domain}/blog/${p.slug}/`;
+  const jsonld = JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description,
+    datePublished: p.date, mainEntityOfPage: url, image: `https://${site.domain}/assets/share.jpg`,
+    author: { '@type': 'Organization', name: 'iWill' }, publisher: { '@type': 'Organization', name: 'iWill' },
+  }).replace(/</g, '\\u003c');
+  const extra = `<link rel="canonical" href="${url}"><script type="application/ld+json">${jsonld}</script>`;
+  const others = posts.filter((o) => o.slug !== p.slug).slice(0, 3);
+  const links = { apple: appStoreUrl(`blog-${p.slug}`), play: playUrl('blog', 'web', p.slug) };
+  fs.mkdirSync(`blog/${p.slug}`, { recursive: true });
+  fs.writeFileSync(
+    `blog/${p.slug}/index.html`,
+    head({ title: `${p.title} · iWill`, description: p.description, base: '../../', extra }) +
+      `${topBar('../../')}<main class="doc"><p class="post-meta">${longDate(p.date)} · ${p.minutes} min read</p><h1>${esc(p.title)}</h1>${marked.parse(p.body)}
+<div class="post-cta"><h2>The alarm that won’t stop until you do it</h2><p>iWill keeps ringing until you take a photo that proves you did it. Free to use.</p>${badges('../../', links)}</div>
+${others.length ? `<div class="more"><h2>More from the blog</h2><ul class="posts">${others.map((o) => postItem(o, '../')).join('')}</ul></div>` : ''}</main>${footer('../../')}`,
+  );
+}
+fs.writeFileSync(
+  'blog/index.html',
+  head({ title: 'The iWill blog: waking up, habits and doing what you said', description: 'Practical ideas for getting out of bed, building habits that stick and keeping promises to yourself, from the makers of iWill.', base: '../', extra: `<link rel="canonical" href="https://${site.domain}/blog/">` }) +
+    `${topBar('../')}<main class="blog"><span class="eyebrow">The iWill blog</span><h1>Do the thing you said you would</h1><p class="lede">Waking up, building habits and keeping promises to yourself.</p>${
+      posts.length ? `<ul class="posts">${posts.map((p) => postItem(p, '')).join('')}</ul>` : '<p class="lede">The first posts are on their way.</p>'
+    }</main>${footer('../')}`,
+);
+// Remove pages of posts that were taken out (or moved back to a later date).
+const madePosts = fs.existsSync('.posts') ? JSON.parse(fs.readFileSync('.posts', 'utf8')) : [];
+for (const old of madePosts) if (!posts.some((p) => p.slug === old) && fs.existsSync(`blog/${old}`)) fs.rmSync(`blog/${old}`, { recursive: true });
+fs.writeFileSync('.posts', JSON.stringify(posts.map((p) => p.slug)));
+
+// For search engines: every public page, and where the sitemap is.
+const pages = ['', 'blog/', ...posts.map((p) => `blog/${p.slug}/`), 'privacy/', 'terms/'];
+fs.writeFileSync(
+  'sitemap.xml',
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages
+    .map((pg) => {
+      const post = posts.find((p) => pg === `blog/${p.slug}/`);
+      return `  <url><loc>https://${site.domain}/${pg}</loc>${post ? `<lastmod>${post.date}</lastmod>` : ''}</url>`;
+    })
+    .join('\n')}\n</urlset>\n`,
+);
+fs.writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: https://${site.domain}/sitemap.xml\n`);
+
 // The custom domain (only once its DNS points at GitHub Pages; see README).
 if (site.customDomain) fs.writeFileSync('CNAME', `${site.domain}\n`);
 else if (fs.existsSync('CNAME')) fs.rmSync('CNAME');
 
 if (!site.appStoreProviderToken) console.warn('Note: no appStoreProviderToken in site.json, so App Store links are not tagged per creator yet.');
-console.log(`built: home, ${slugs.size} creator link(s), ${legal.length} legal pages${site.customDomain ? `, CNAME ${site.domain}` : ''}`);
+console.log(
+  `built: home, ${slugs.size} creator link(s), ${haveLegal ? legal.length : 'no (source not here)'} legal pages, ${posts.length} blog post(s)${
+    site.customDomain ? `, CNAME ${site.domain}` : ''
+  }`,
+);
