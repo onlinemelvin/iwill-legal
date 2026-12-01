@@ -97,7 +97,10 @@ footer a{color:var(--soft);text-decoration:none;font-weight:700}footer .by{margi
 .posts{list-style:none;padding:0;margin:0;display:grid;gap:14px}
 .posts a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 20px}
 .posts b{display:block;font-size:19px;font-weight:800;line-height:1.25;margin-bottom:4px}.posts span{color:var(--soft);font-size:15px}
-.more{margin-top:34px}.more h2{font-size:20px;margin:0 0 12px}
+.more{margin-top:34px}.more h2{font-size:20px;margin:0 0 12px}.doc .posts{padding:0}.doc .posts li{margin:0}
+.byline{display:flex;align-items:center;gap:10px;margin:4px 0 22px;font-size:15px;color:var(--soft)}.byline a{font-weight:800;color:var(--ink)}
+.avatar{flex:none;display:inline-grid;place-items:center;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;object-fit:cover}
+.author-head{display:flex;align-items:center;gap:18px;margin-bottom:10px}.author-head h1{margin:0}
 @media (max-width:820px){.hero{grid-template-columns:1fr;gap:34px;padding-top:12px}.steps{grid-template-columns:1fr}.points{grid-template-columns:1fr}section{padding:40px 0}.top a.nav{display:none}.doc{margin:10px 16px 48px;padding:22px 18px}.blog{margin:10px 16px 48px}}
 `;
 
@@ -129,7 +132,7 @@ function topBar(base) {
 }
 
 function footer(base) {
-  return `<div class="wrap"><footer><span class="by">© ${new Date().getFullYear()} iWill, by CayKen</span><a href="${base}blog/">Blog</a><a href="${base}privacy/">Privacy</a><a href="${base}terms/">Terms</a><a href="${base}delete-data/">Delete your data</a><a href="mailto:${site.contact}">Contact</a></footer></div></body></html>`;
+  return `<div class="wrap"><footer><span class="by">© ${new Date().getFullYear()} iWill, by CayKen</span><a href="${base}blog/">Blog</a><a href="${base}about/">About</a><a href="${base}privacy/">Privacy</a><a href="${base}terms/">Terms</a><a href="${base}delete-data/">Delete your data</a><a href="mailto:${site.contact}">Contact</a></footer></div></body></html>`;
 }
 
 /** The two store badges, tagged for this page's source. */
@@ -199,7 +202,7 @@ fs.writeFileSync(
 const slugs = new Set();
 for (const c of creators) {
   if (!/^[a-z0-9-]{2,40}$/.test(c.slug)) throw new Error(`creators.json: "${c.slug}" must be 2-40 lowercase letters, digits or dashes`);
-  if (['assets', 'privacy', 'terms', 'delete-data', 'blog', 'posts'].includes(c.slug) || slugs.has(c.slug)) throw new Error(`creators.json: "${c.slug}" is taken`);
+  if (['assets', 'privacy', 'terms', 'delete-data', 'blog', 'posts', 'about'].includes(c.slug) || slugs.has(c.slug)) throw new Error(`creators.json: "${c.slug}" is taken`);
   slugs.add(c.slug);
   if (c.code !== undefined) {
     if (!/^[A-Z0-9]{3,16}$/.test(c.code)) throw new Error(`creators.json: code "${c.code}" must be 3-16 capital letters or digits`);
@@ -277,6 +280,21 @@ const posts = (fs.existsSync('posts') ? fs.readdirSync('posts').filter((f) => f.
   .map(readPost)
   .filter((p) => p.draft !== 'true' && p.date <= today)
   .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
+// The author (site.json "author"): every post carries their byline, and /about/ is their page.
+// Photo: put a square JPEG in assets/ and set "photo": "assets/melvin.jpg".
+const author = site.author ?? { name: 'iWill', role: '', bio: [], links: [] };
+const authorUrl = `https://${site.domain}/about/`;
+const authorLd = {
+  '@type': 'Person', name: author.name, url: authorUrl, jobTitle: author.role || undefined,
+  worksFor: { '@type': 'Organization', name: 'CayKen' }, sameAs: author.links?.length ? author.links.map((l) => l.url) : undefined,
+  image: author.photo ? `https://${site.domain}/${author.photo}` : undefined,
+};
+const avatar = (base, size) =>
+  author.photo
+    ? `<img class="avatar" src="${base}${esc(author.photo)}" alt="${esc(author.name)}" width="${size}" height="${size}">`
+    : `<span class="avatar" style="width:${size}px;height:${size}px;font-size:${Math.round(size / 2.4)}px">${esc(author.name.slice(0, 1))}</span>`;
+const byline = (base) =>
+  `<div class="byline">${avatar(base, 36)}<span>By <a href="${base}about/">${esc(author.name)}</a>${author.role ? `, ${esc(author.role)}` : ''}</span></div>`;
 const longDate = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const postItem = (p, base) => `<li><a href="${base}${p.slug}/"><b>${esc(p.title)}</b><span>${esc(p.description)}</span></a></li>`;
 
@@ -286,7 +304,7 @@ for (const p of posts) {
   const jsonld = JSON.stringify({
     '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description,
     datePublished: p.date, mainEntityOfPage: url, image: `https://${site.domain}/assets/share.jpg`,
-    author: { '@type': 'Organization', name: 'iWill' }, publisher: { '@type': 'Organization', name: 'iWill' },
+    author: authorLd, publisher: { '@type': 'Organization', name: 'iWill', url: `https://${site.domain}/` },
   }).replace(/</g, '\\u003c');
   const extra = `<link rel="canonical" href="${url}"><script type="application/ld+json">${jsonld}</script>`;
   const others = posts.filter((o) => o.slug !== p.slug).slice(0, 3);
@@ -295,7 +313,7 @@ for (const p of posts) {
   fs.writeFileSync(
     `blog/${p.slug}/index.html`,
     head({ title: `${p.title} · iWill`, description: p.description, base: '../../', extra }) +
-      `${topBar('../../')}<main class="doc"><p class="post-meta">${longDate(p.date)} · ${p.minutes} min read</p><h1>${esc(p.title)}</h1>${marked.parse(p.body)}
+      `${topBar('../../')}<main class="doc"><p class="post-meta">${longDate(p.date)} · ${p.minutes} min read</p><h1>${esc(p.title)}</h1>${byline('../../')}${marked.parse(p.body)}
 <div class="post-cta"><h2>The alarm that won’t stop until you do it</h2><p>iWill keeps ringing until you take a photo that proves you did it. Free to use.</p>${badges('../../', links)}</div>
 ${others.length ? `<div class="more"><h2>More from the blog</h2><ul class="posts">${others.map((o) => postItem(o, '../')).join('')}</ul></div>` : ''}</main>${footer('../../')}`,
   );
@@ -307,13 +325,30 @@ fs.writeFileSync(
       posts.length ? `<ul class="posts">${posts.map((p) => postItem(p, '')).join('')}</ul>` : '<p class="lede">The first posts are on their way.</p>'
     }</main>${footer('../')}`,
 );
+// The author's page.
+fs.mkdirSync('about', { recursive: true });
+fs.writeFileSync(
+  'about/index.html',
+  head({
+    title: `${author.name}, ${author.role || 'author'} · iWill`,
+    description: (author.bio?.[0] ?? '').slice(0, 155),
+    base: '../',
+    extra: `<link rel="canonical" href="${authorUrl}"><script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'ProfilePage', mainEntity: authorLd }).replace(/</g, '\\u003c')}</script>`,
+  }) +
+    `${topBar('../')}<main class="doc"><div class="author-head">${avatar('../', 72)}<div><h1>Hi, I'm ${esc(author.name)}</h1>${
+      author.role ? `<p class="post-meta">${esc(author.role[0].toUpperCase() + author.role.slice(1))}</p>` : ''
+    }</div></div>${(author.bio ?? []).map((b) => `<p>${esc(b)}</p>`).join('')}${
+      author.links?.length ? `<p>${author.links.map((l) => `<a href="${esc(l.url)}" rel="me noopener" target="_blank">${esc(l.label)}</a>`).join(' · ')}</p>` : ''
+    }${posts.length ? `<div class="more"><h2>My latest posts</h2><ul class="posts">${posts.slice(0, 6).map((o) => postItem(o, '../blog/')).join('')}</ul></div>` : ''}</main>${footer('../')}`,
+);
+
 // Remove pages of posts that were taken out (or moved back to a later date).
 const madePosts = fs.existsSync('.posts') ? JSON.parse(fs.readFileSync('.posts', 'utf8')) : [];
 for (const old of madePosts) if (!posts.some((p) => p.slug === old) && fs.existsSync(`blog/${old}`)) fs.rmSync(`blog/${old}`, { recursive: true });
 fs.writeFileSync('.posts', JSON.stringify(posts.map((p) => p.slug)));
 
 // For search engines: every public page, and where the sitemap is.
-const pages = ['', 'blog/', ...posts.map((p) => `blog/${p.slug}/`), 'privacy/', 'terms/'];
+const pages = ['', 'blog/', ...posts.map((p) => `blog/${p.slug}/`), 'about/', 'privacy/', 'terms/'];
 fs.writeFileSync(
   'sitemap.xml',
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages

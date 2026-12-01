@@ -5,5 +5,15 @@
   "appStoreProviderToken": "129882775",
   "playPackage": "app.iwill.habits",
   "playLive": false,
-  "contact": "onlinemelvin@gmail.com"
+  "contact": "onlinemelvin@gmail.com",
+  "author": {
+    "name": "Melvin",
+    "role": "founder of iWill",
+    "photo": "",
+    "bio": [
+      "I make iWill, the alarm that keeps ringing until you take a photo that proves you did the thing. I build and run it myself, under CayKen, which also makes Haven, a family organizer.",
+      "On this blog I write about waking up, building habits and keeping promises to yourself: what the research says, what works in practice, and what I learn from the people who use iWill."
+    ],
+    "links": []
+  }
 }
