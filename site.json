@@ -4,7 +4,7 @@
   "appStoreId": "6840056035",
   "appStoreProviderToken": "129882775",
   "playPackage": "app.iwill.habits",
-  "playLive": false,
+  "playLive": true,
   "contact": "onlinemelvin@gmail.com",
   "author": {
     "name": "Melvin",
