@@ -29,6 +29,14 @@ Add a line to `creators.json`, run `node build.mjs`, commit and push:
 | `playLive` | `true` once iWill is public on Google Play: Android badges become links and creator links send Android phones to Play. |
 | `customDomain` | `true` writes the `CNAME` file for getiwill.app. Only switch it on once the domain's DNS points at GitHub Pages, or the old github.io links redirect to a dead domain. |
 
+## Accountability buddy page
+
+`getiwill.app/user/<token>` is the page a buddy opens from an iWill invite. GitHub Pages has no such folder, so `404.html` sends it to `/user/#<token>`, and `user/index.html` (built from `buddy/page.js` and `buddy/text.json`) loads the week from the app's `buddy` Supabase function. Email links use `/user/?k=<key>`. The token is never sent to analytics.
+
+- `site.json` `buddy.api` and `buddy.key`: the Supabase functions URL and its publishable key.
+- `buddy.oneLink`: the AppsFlyer OneLink template for "Get alerts in the app". Empty means plain store links plus a code to type in the app.
+- `buddy/text.json`: the page's words in every app language; English is the fallback.
+
 ## Blog
 
 Posts are written and approved in the content dashboard (admin.cayken.io); the content bank in iWill's Supabase project is the source of truth. Every morning at 6 a.m. Eastern the **Daily build** workflow runs `node publish.mjs fetch getiwill.app` (writes every published post plus the approved ones due today to `posts/`), `node build.mjs` (makes `/blog/`, each `/blog/<slug>/`, `sitemap.xml`, `robots.txt`), pushes, and then `node publish.mjs mark getiwill.app` (marks them published and pings IndexNow with the key file at the root).

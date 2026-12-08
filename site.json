@@ -15,5 +15,10 @@
       "On this blog I write about waking up, building habits and keeping promises to yourself: what the research says, what works in practice, and what I learn from the people who use iWill."
     ],
     "links": []
+  },
+  "buddy": {
+    "api": "https://ytiaakvpylxzwhoucdvu.supabase.co/functions/v1/buddy",
+    "key": "sb_publishable_LN7kspJIglRt2HrDgyv5Qg_hd5Hntfa",
+    "oneLink": ""
   }
 }

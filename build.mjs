@@ -112,7 +112,7 @@ const GA4 = /^G-[A-Z0-9]{4,20}$/.test(site.ga4 ?? '')
   ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${site.ga4}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${site.ga4}');</script>`
   : '';
 
-function head({ title, description, base, noindex = false, extra = '' }) {
+function head({ title, description, base, noindex = false, extra = '', analytics = true }) {
   return `<!doctype html>
 <html lang="en"${site.playLive ? '' : ' class="play-soon"'}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
@@ -123,7 +123,7 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<meta name="apple-it
 <meta name="theme-color" content="#F4FBF9">
 <link rel="icon" type="image/png" href="${base}assets/favicon.png"><link rel="apple-touch-icon" href="${base}assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
-<script>${DEVICE}</script>${GA4}${extra}
+<script>${DEVICE}</script>${analytics ? GA4 : ''}${extra}
 <style>${STYLE}</style></head><body>`;
 }
 
@@ -202,7 +202,7 @@ fs.writeFileSync(
 const slugs = new Set();
 for (const c of creators) {
   if (!/^[a-z0-9-]{2,40}$/.test(c.slug)) throw new Error(`creators.json: "${c.slug}" must be 2-40 lowercase letters, digits or dashes`);
-  if (['assets', 'privacy', 'terms', 'delete-data', 'blog', 'posts', 'about'].includes(c.slug) || slugs.has(c.slug)) throw new Error(`creators.json: "${c.slug}" is taken`);
+  if (['assets', 'privacy', 'terms', 'delete-data', 'blog', 'posts', 'about', 'user', 'buddy'].includes(c.slug) || slugs.has(c.slug)) throw new Error(`creators.json: "${c.slug}" is taken`);
   slugs.add(c.slug);
   if (c.code !== undefined) {
     if (!/^[A-Z0-9]{3,16}$/.test(c.code)) throw new Error(`creators.json: code "${c.code}" must be 3-16 capital letters or digits`);
@@ -228,12 +228,54 @@ const made = fs.existsSync('.creators') ? JSON.parse(fs.readFileSync('.creators'
 for (const old of made) if (!slugs.has(old) && fs.existsSync(`${old}/index.html`)) fs.rmSync(old, { recursive: true });
 fs.writeFileSync('.creators', JSON.stringify([...slugs]));
 
-// Unknown addresses (a mistyped creator link): back to the home page.
+// Unknown addresses (a mistyped creator link): back to the home page. A buddy link,
+// /user/<token>, goes to the buddy page with the token after # (kept out of server logs).
 fs.writeFileSync(
   '404.html',
   `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>iWill</title><meta name="robots" content="noindex">
-<script>location.replace(location.hostname.endsWith('github.io')?'/iwill-legal/':'/');</script></head><body><p><a href="/">Go to iWill</a></p></body></html>`,
+<script>(function(){var m=location.pathname.match(/^\/user\/([A-Za-z0-9]{16,64})\/?$/);if(m){location.replace('/user/#'+m[1]);return;}location.replace(location.hostname.endsWith('github.io')?'/iwill-legal/':'/');})();</script></head><body><p><a href="/">Go to iWill</a></p></body></html>`,
 );
+
+// The accountability buddy's page (docs/accountability-buddy-plan.md in the app repo):
+// getiwill.app/user/<token> lands here as /user/#<token>; emails link to /user/?k=<key>.
+// buddy/page.js renders it from iWill's `buddy` function; buddy/text.json has its words.
+{
+  const text = JSON.parse(fs.readFileSync('buddy/text.json', 'utf8'));
+  const config = {
+    api: site.buddy.api,
+    key: site.buddy.key,
+    oneLink: site.buddy.oneLink || '',
+    appStore: appStoreUrl('buddy'),
+    play: playUrl('buddy', 'web', 'buddy'),
+  };
+  const style = `<style>
+.buddy{max-width:560px;margin:0 auto;padding:0 20px 56px}
+.buddy h1{font-size:clamp(32px,7vw,44px);margin:8px 0 6px}.buddy h2{font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin:26px 4px 10px}.buddy h3{font-size:17px;margin:18px 0 8px}
+.buddy .lede{font-size:20px;font-weight:700;margin:0 0 6px}.muted{color:var(--soft)}.small{font-size:14px}.big{font-size:18px;font-weight:700;margin:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:20px;margin:18px 0}.card h2{margin-top:0}
+.item{display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 16px;margin:8px 0}
+.item p{margin:0}.sentence{font-weight:700}.item.due .sentence{font-weight:500;color:var(--soft)}
+.mark{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);font-weight:800}
+.item.done .mark{background:#0E6B55;color:#fff;border-color:#0E6B55}.item.missed .mark{background:#FDE2DE;color:#A4271A;border-color:#FDE2DE}
+.reactions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px}.emoji{font-size:22px;min-width:46px;min-height:42px;border-radius:999px;border:1px solid transparent;background:transparent;cursor:pointer}
+.emoji.on{border:1.5px solid var(--ink);background:color-mix(in srgb,var(--accent) 45%,transparent)}.big-emoji .emoji{font-size:30px;min-width:54px;min-height:54px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.chip{font:700 15px Manrope,system-ui,sans-serif;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.btn{display:inline-block;font:800 16px Manrope,system-ui,sans-serif;background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:14px 22px;text-decoration:none;cursor:pointer}
+.link{font:700 15px Manrope,system-ui,sans-serif;background:none;border:0;padding:0;color:var(--soft);text-decoration:underline;cursor:pointer}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row input{flex:1;min-width:180px;font:500 17px Manrope,system-ui,sans-serif;padding:12px 16px;border-radius:16px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.ask label{display:block;margin-bottom:12px}.notice{background:color-mix(in srgb,var(--accent) 45%,transparent);border-radius:18px;padding:14px 18px;font-weight:700;margin:14px 0}
+.leave{text-align:center;margin-top:28px}.buddy .badges{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.buddy .badges img{height:48px;width:auto}
+</style>`;
+  fs.mkdirSync('user', { recursive: true });
+  fs.writeFileSync(
+    'user/index.html',
+    head({ title: 'iWill · Accountability buddy', description: 'How your friend is doing with what they said they’d do.', base: '../', noindex: true, extra: style, analytics: false }) +
+      `${topBar('../')}<main class="buddy" id="app" aria-live="polite"><p class="muted">…</p></main>` +
+      `<script>var CONFIG=${JSON.stringify(config)};var TEXT=${JSON.stringify(text).replace(/</g, '\\u003c')};</script>` +
+      `<script>${fs.readFileSync('buddy/page.js', 'utf8')}</script>` +
+      footer('../'),
+  );
+}
 
 // Legal pages.
 const legal = [

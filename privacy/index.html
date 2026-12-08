@@ -79,6 +79,7 @@ footer a{color:var(--soft);text-decoration:none;font-weight:700}footer .by{margi
 <li>Your reminders, history, streaks, settings, proof journal and alarm sounds stay <strong>on your phone</strong>.</li>
 <li>A photo leaves your phone <strong>only when you take one in iWill to check a task</strong> (the very first time, only after you confirm a short notice). It goes to our server and to Claude, an AI made by Anthropic, which tells us whether it shows the task done. <strong>We don&#39;t keep the photo</strong> (if you share how iWill is used, a screen recording can show it, see below).</li>
 <li>You don&#39;t create an account with a name or email. iWill uses a random, anonymous ID.</li>
+<li>If you add an <strong>accountability buddy</strong> (Pro), the reminders you share with them (name, time, and whether you did it, missed it or silenced it) go to our server so your buddy can see them. Photos are never shared: they only see &quot;photo checked ✓&quot;. You choose which reminders they see, and you or they can unlink at any time.</li>
 <li>We don&#39;t sell your data or show ads in iWill. We do advertise iWill on Facebook, Instagram, Reddit and other networks, so the app tells Meta, and AppsFlyer (our ad measurement provider), when it&#39;s installed and opened. That shows us which ads bring people to iWill and helps our ads reach people who use it. It never includes your reminders, photos or answers. On iPhone, your phone&#39;s advertising ID is included only if you tap &quot;Allow&quot; when iWill asks.</li>
 <li>We count how iWill is used (for example, that a reminder was created or a photo check passed), and record how the screens are used, including what&#39;s on them, to find what&#39;s hard to use. Recordings are deleted after 30 days. You can switch this off, together with the install counting for our ads, in <strong>Settings &gt; Share how iWill is used</strong>.</li>
 <li>You can delete everything at any time in <strong>Settings &gt; Delete my data</strong>.</li>
@@ -160,19 +161,33 @@ footer a{color:var(--soft);text-decoration:none;font-weight:700}footer .by{margi
 <td>Meta: as Meta&#39;s privacy policy says (facebook.com/privacy/policy). AppsFlyer: as its privacy policy says (appsflyer.com/legal/privacy-policy)</td>
 </tr>
 <tr>
+<td><strong>Accountability buddy, if you use it:</strong> the first name you show your buddies, the reminders you share (name, times, and whether each was done, missed or silenced, and if a photo check passed, never the photo), your rest days and quiet hours, your time zone and language, and a notification token for your phone</td>
+<td>While you have a buddy</td>
+<td>Our server; reminder names also go to Anthropic once, to write natural sentences like &quot;Sara sent a 👏 for making the bed&quot;</td>
+<td>Reminder times and results: 15 days. Until you unlink, stop sharing, or delete your data</td>
+</tr>
+<tr>
+<td><strong>If you are someone&#39;s buddy:</strong> the first name you give, the cheers and emojis you send, your language and time zone, and a notification token (if you use the app) or the email address you give (if you ask for emails)</td>
+<td>While you are their buddy</td>
+<td>Our server; emails are sent through Resend, notifications through Expo, Apple and Google</td>
+<td>Cheers: 30 days. The rest until you stop watching (removed 30 days after), unsubscribe, or delete your data. Your email is never shown to the person you watch</td>
+</tr>
+<tr>
 <td>Subscription status (Pro, trial, renewal date)</td>
 <td>If you start a trial or subscribe</td>
 <td>Google Play or the App Store, RevenueCat and our server</td>
 <td>While you have the subscription, and as stores require afterwards</td>
 </tr>
 </tbody></table>
-<p>We don&#39;t receive your name, email, contacts, precise location, or payment card details. Like any internet service, our providers see your connection&#39;s IP address when your phone talks to them; PostHog keeps it with your usage counts, along with the rough area it points to (city, region, country), so we can see where iWill is used. Payments are handled by Google Play or the App Store.</p>
+<p>Apart from the first name you choose to show an accountability buddy, and an email address a buddy chooses to give, we don&#39;t receive your name, email, contacts, precise location, or payment card details. Like any internet service, our providers see your connection&#39;s IP address when your phone talks to them; PostHog keeps it with your usage counts, along with the rough area it points to (city, region, country), so we can see where iWill is used. Payments are handled by Google Play or the App Store.</p>
 <h2>Service providers</h2>
 <p>We use these companies to run iWill. They process data only to provide their service to us:</p>
 <ul>
 <li><strong>Supabase</strong> (hosting and database; servers in the United States, AWS us-east-2).</li>
 <li><strong>Anthropic</strong> (the Claude AI that checks photos and suggests what to photograph). Under Anthropic&#39;s commercial terms, data sent through its API isn&#39;t used to train its models, and is kept only for a limited time for safety and abuse monitoring. See anthropic.com/legal.</li>
 <li><strong>RevenueCat</strong> (subscription management).</li>
+<li><strong>Resend</strong> (sending accountability buddy emails, only to people who ask for them).</li>
+<li><strong>Expo</strong> (delivering notifications through Apple&#39;s and Google&#39;s push services).</li>
 <li><strong>PostHog</strong> (usage counts, screen recordings, kept 30 days, and the rough area from your IP address; servers in the United States). Only the iWill team can watch recordings.</li>
 <li><strong>Meta Platforms</strong> (counting installs from our Facebook and Instagram ads). Meta uses this data under its own terms and privacy policy, including to measure and improve ads; see facebook.com/privacy/policy.</li>
 <li><strong>AppsFlyer</strong> (measuring which ads, for example on Reddit, bring people to iWill; it tells that ad network about the install and app opens). See appsflyer.com/legal/privacy-policy.</li>
@@ -181,14 +196,15 @@ footer a{color:var(--soft);text-decoration:none;font-weight:700}footer .by{margi
 <p>Some of these providers are in the United States. Where the law requires it, transfers are covered by appropriate safeguards, such as the EU Standard Contractual Clauses.</p>
 <h2>Legal bases (EEA and UK)</h2>
 <ul>
-<li><strong>To provide the service you ask for</strong> (contract): photo checks, suggestions and Pro.</li>
+<li><strong>To provide the service you ask for</strong> (contract): photo checks, suggestions, Pro and the accountability buddy.</li>
 <li><strong>Our legitimate interests:</strong> preventing abuse (daily limits), making checks accurate, and understanding which features help people so we can improve iWill (usage counts, which you can switch off).</li>
 <li><strong>Measuring our ads</strong> (install counting with Meta and AppsFlyer): our legitimate interest in knowing which ads bring people to iWill, or your consent where the law requires it. On iPhone, the advertising ID is used only with your consent (Apple&#39;s tracking question).</li>
 <li><strong>Consent,</strong> where the law requires it. You can withdraw it by not using photo checks, or by deleting your data.</li>
 </ul>
 <h2>Your choices and rights</h2>
 <ul>
-<li><strong>Delete everything:</strong> Settings &gt; Delete my data removes what our server holds (check records, any kept photos, your Pro record and your anonymous account) and everything iWill keeps on your phone. You can also email <a href="mailto:onlinemelvin@gmail.com">onlinemelvin@gmail.com</a>, or use <a href="https://getiwill.app/delete-data/">https://getiwill.app/delete-data/</a>.</li>
+<li><strong>Accountability buddy:</strong> Settings &gt; Accountability buddy lets you choose which reminders your buddies see, remove a buddy, or stop sharing with everyone. A buddy can stop watching from their page or the app, and every buddy email has a one-tap unsubscribe link. Nobody is told when someone unlinks.</li>
+<li><strong>Delete everything:</strong> Settings &gt; Delete my data removes what our server holds (check records, any kept photos, your Pro record, your accountability buddy links and shared reminders, and your anonymous account) and everything iWill keeps on your phone. You can also email <a href="mailto:onlinemelvin@gmail.com">onlinemelvin@gmail.com</a>, or use <a href="https://getiwill.app/delete-data/">https://getiwill.app/delete-data/</a>.</li>
 <li><strong>Your rights:</strong> depending on where you live, you may have the right to access, correct, delete, restrict or object to processing of your data, or to receive a copy of it. Contact us at <a href="mailto:onlinemelvin@gmail.com">onlinemelvin@gmail.com</a>. You can also complain to your local data protection authority.</li>
 <li><strong>Usage counts and ad measurement:</strong> switch them off at any time in <strong>Settings &gt; Share how iWill is used</strong>. On iPhone you can also turn off tracking for iWill in <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong>. On Android you can delete or reset your advertising ID in your phone&#39;s settings. Deleting your data also starts a new anonymous ID, so earlier counts are no longer linked to you.</li>
 <li><strong>Deleting your data doesn&#39;t cancel a subscription.</strong> Cancel it in your phone&#39;s subscription settings.</li>
