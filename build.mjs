@@ -233,7 +233,7 @@ fs.writeFileSync('.creators', JSON.stringify([...slugs]));
 fs.writeFileSync(
   '404.html',
   `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>iWill</title><meta name="robots" content="noindex">
-<script>(function(){var m=location.pathname.match(/^\/user\/([A-Za-z0-9]{16,64})\/?$/);if(m){location.replace('/user/#'+m[1]);return;}location.replace(location.hostname.endsWith('github.io')?'/iwill-legal/':'/');})();</script></head><body><p><a href="/">Go to iWill</a></p></body></html>`,
+<script>(function(){var m=location.pathname.match(/^\\/user\\/([A-Za-z0-9]{16,64})\\/?$/);if(m){location.replace('/user/#'+m[1]);return;}location.replace(location.hostname.endsWith('github.io')?'/iwill-legal/':'/');})();</script></head><body><p><a href="/">Go to iWill</a></p></body></html>`,
 );
 
 // The accountability buddy's page (docs/accountability-buddy-plan.md in the app repo):
