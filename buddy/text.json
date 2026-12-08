@@ -47,7 +47,8 @@
     "ignore": "Ignore",
     "ignored": "No problem. Nothing is shared with you, and {name} isn’t told.",
     "changedMind": "Changed your mind?",
-    "accepted": "You’re {name}’s buddy now."
+    "accepted": "You’re {name}’s buddy now.",
+    "cheerSentTo": "Your cheer has been sent to {name}"
   },
   "es": {
     "title": "La semana de {name}",
@@ -97,7 +98,8 @@
     "ignore": "Ignorar",
     "ignored": "Sin problema. No se comparte nada contigo y {name} no se entera.",
     "changedMind": "¿Cambiaste de idea?",
-    "accepted": "Ahora eres compañero de {name}."
+    "accepted": "Ahora eres compañero de {name}.",
+    "cheerSentTo": "Tus ánimos se enviaron a {name}"
   },
   "pt-BR": {
     "title": "A semana de {name}",
@@ -147,7 +149,8 @@
     "ignore": "Ignorar",
     "ignored": "Tudo bem. Nada é compartilhado com você, e {name} não fica sabendo.",
     "changedMind": "Mudou de ideia?",
-    "accepted": "Agora você é parceiro de {name}."
+    "accepted": "Agora você é parceiro de {name}.",
+    "cheerSentTo": "Seu incentivo foi enviado para {name}"
   },
   "de": {
     "title": "Die Woche von {name}",
@@ -197,7 +200,8 @@
     "ignore": "Ignorieren",
     "ignored": "Kein Problem. Nichts wird mit dir geteilt, und {name} erfährt nichts davon.",
     "changedMind": "Doch anders entschieden?",
-    "accepted": "Du bist jetzt der Partner von {name}."
+    "accepted": "Du bist jetzt der Partner von {name}.",
+    "cheerSentTo": "Dein Zuspruch wurde an {name} gesendet"
   },
   "fr": {
     "title": "La semaine de {name}",
@@ -247,7 +251,8 @@
     "ignore": "Ignorer",
     "ignored": "Pas de souci. Rien n’est partagé avec toi, et {name} n’est pas prévenu.",
     "changedMind": "Tu as changé d’avis ?",
-    "accepted": "Tu es maintenant le binôme de {name}."
+    "accepted": "Tu es maintenant le binôme de {name}.",
+    "cheerSentTo": "Ton encouragement a été envoyé à {name}"
   },
   "it": {
     "title": "La settimana di {name}",
@@ -297,7 +302,8 @@
     "ignore": "Ignora",
     "ignored": "Nessun problema. Non viene condiviso nulla con te e {name} non lo saprà.",
     "changedMind": "Hai cambiato idea?",
-    "accepted": "Ora sei il compagno di {name}."
+    "accepted": "Ora sei il compagno di {name}.",
+    "cheerSentTo": "Il tuo incoraggiamento è stato inviato a {name}"
   },
   "nl": {
     "title": "De week van {name}",
@@ -347,7 +353,8 @@
     "ignore": "Negeren",
     "ignored": "Geen probleem. Er wordt niets met je gedeeld en {name} hoort er niets van.",
     "changedMind": "Toch van gedachten veranderd?",
-    "accepted": "Je bent nu het maatje van {name}."
+    "accepted": "Je bent nu het maatje van {name}.",
+    "cheerSentTo": "Je aanmoediging is naar {name} gestuurd"
   },
   "ja": {
     "title": "{name}さんの1週間",
@@ -397,7 +404,8 @@
     "ignore": "無視する",
     "ignored": "大丈夫です。何も共有されず、{name}さんにも伝わりません。",
     "changedMind": "気が変わりましたか？",
-    "accepted": "{name}さんの見守り仲間になりました。"
+    "accepted": "{name}さんの見守り仲間になりました。",
+    "cheerSentTo": "{name}さんに応援を送りました"
   },
   "ko": {
     "title": "{name}님의 한 주",
@@ -447,7 +455,8 @@
     "ignore": "무시",
     "ignored": "괜찮아요. 아무것도 공유되지 않고 {name}님에게도 알리지 않아요.",
     "changedMind": "마음이 바뀌었나요?",
-    "accepted": "이제 {name}님의 파트너예요."
+    "accepted": "이제 {name}님의 파트너예요.",
+    "cheerSentTo": "{name}님에게 응원을 보냈어요"
   },
   "zh-Hans": {
     "title": "{name}的这一周",
@@ -497,7 +506,8 @@
     "ignore": "忽略",
     "ignored": "没关系。不会和你分享任何内容，{name}也不会知道。",
     "changedMind": "改变主意了？",
-    "accepted": "你现在是{name}的伙伴了。"
+    "accepted": "你现在是{name}的伙伴了。",
+    "cheerSentTo": "已为{name}送上加油"
   },
   "zh-Hant": {
     "title": "{name}的這一週",
@@ -547,7 +557,8 @@
     "ignore": "忽略",
     "ignored": "沒關係。不會和你分享任何內容，{name}也不會知道。",
     "changedMind": "改變主意了？",
-    "accepted": "你現在是{name}的夥伴了。"
+    "accepted": "你現在是{name}的夥伴了。",
+    "cheerSentTo": "已為{name}送上加油"
   },
   "tr": {
     "title": "{name} için bu hafta",
@@ -597,7 +608,8 @@
     "ignore": "Yok say",
     "ignored": "Sorun değil. Seninle hiçbir şey paylaşılmaz ve {name} bundan haberdar olmaz.",
     "changedMind": "Fikrini mi değiştirdin?",
-    "accepted": "Artık {name} için destek arkadaşısın."
+    "accepted": "Artık {name} için destek arkadaşısın.",
+    "cheerSentTo": "Desteğin {name} adlı kişiye gönderildi"
   },
   "pl": {
     "title": "{name}: ten tydzień",
@@ -647,7 +659,8 @@
     "ignore": "Ignoruj",
     "ignored": "Nie ma sprawy. Nic nie jest Ci udostępniane, a {name} się o tym nie dowie.",
     "changedMind": "Zmiana zdania?",
-    "accepted": "Wspierasz teraz osobę {name}."
+    "accepted": "Wspierasz teraz osobę {name}.",
+    "cheerSentTo": "Twój doping trafił do osoby {name}"
   },
   "id": {
     "title": "Pekan {name}",
@@ -697,7 +710,8 @@
     "ignore": "Abaikan",
     "ignored": "Tidak apa-apa. Tidak ada yang dibagikan kepadamu, dan {name} tidak diberi tahu.",
     "changedMind": "Berubah pikiran?",
-    "accepted": "Kamu sekarang teman akuntabilitas {name}."
+    "accepted": "Kamu sekarang teman akuntabilitas {name}.",
+    "cheerSentTo": "Semangatmu sudah terkirim ke {name}"
   },
   "sv": {
     "title": "Veckan för {name}",
@@ -747,7 +761,8 @@
     "ignore": "Ignorera",
     "ignored": "Inga problem. Inget delas med dig och {name} får inte veta något.",
     "changedMind": "Ändrat dig?",
-    "accepted": "Du är nu kompis till {name}."
+    "accepted": "Du är nu kompis till {name}.",
+    "cheerSentTo": "Din hejning har skickats till {name}"
   },
   "he": {
     "title": "השבוע של {name}",
@@ -797,7 +812,8 @@
     "ignore": "התעלמות",
     "ignored": "אין בעיה. שום דבר לא משותף איתך, ו-{name} לא יודע על כך.",
     "changedMind": "שינית את דעתך?",
-    "accepted": "החיבור ל-{name} הושלם."
+    "accepted": "החיבור ל-{name} הושלם.",
+    "cheerSentTo": "העידוד שלך נשלח ל-{name}"
   },
   "ar": {
     "title": "أسبوع {name}",
@@ -847,6 +863,7 @@
     "ignore": "تجاهل",
     "ignored": "لا مشكلة. لن تتم مشاركة أي شيء معك، ولن يعرف {name}.",
     "changedMind": "هل غيّرت رأيك؟",
-    "accepted": "أنت الآن رفيق التزام {name}."
+    "accepted": "أنت الآن رفيق التزام {name}.",
+    "cheerSentTo": "تم إرسال تشجيعك إلى {name}"
   }
 }

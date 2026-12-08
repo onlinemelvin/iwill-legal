@@ -196,7 +196,7 @@
           var before = item.reaction;
           item.reaction = e;
           render();
-          call('web_react', { slotId: item.id, emoji: e }).catch(function () { item.reaction = before; render(); });
+          call('web_react', { slotId: item.id, emoji: e }).then(function () { toast(t('cheerSentTo', { name: view.ownerName })); }, function () { item.reaction = before; render(); });
         } }, e));
       });
       card.appendChild(row);
@@ -204,10 +204,22 @@
     return card;
   }
 
-  var sent = null;
+  // A short note at the bottom of the screen that fades by itself: "Your cheer has been sent to Mel".
+  var toastTimer = null;
+  function toast(text) {
+    var box = document.getElementById('toast');
+    if (!box) {
+      box = el('div', { id: 'toast', class: 'toast', role: 'status', 'aria-live': 'polite' });
+      document.body.appendChild(box);
+    }
+    box.textContent = text;
+    box.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { box.classList.remove('on'); }, 3200);
+  }
+
   function cheerCard(name) {
     var card = el('div', { class: 'card' }, el('h2', null, t('cheerTitle', { name: name })));
-    if (sent) card.appendChild(el('p', { class: 'big', role: 'status' }, t('cheerSent', { cheer: sent })));
     if (view.cheersLeft <= 0) {
       card.appendChild(el('p', { class: 'muted' }, t('cheersDone')));
       return card;
@@ -222,9 +234,9 @@
   }
   function cheer(fields, label) {
     call('web_react', fields).then(function (r) {
-      sent = label;
       view.cheersLeft = r.cheersLeft;
       render();
+      toast(t('cheerSentTo', { name: view.ownerName }));
     }, function () {});
   }
 
