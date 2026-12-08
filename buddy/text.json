@@ -40,7 +40,14 @@
     "gone": "This link doesn’t work any more. Ask your friend for a new one.",
     "offline": "Couldn’t load this right now. Try again in a moment.",
     "retry": "Try again",
-    "about": "iWill is the alarm that won’t stop until you do it."
+    "about": "iWill is the alarm that won’t stop until you do it.",
+    "askTitle": "{name} wants you as their accountability buddy",
+    "askBody": "You’d see whether they did what they said, hear about it when they don’t, and could cheer them on. It’s free, and you don’t need the app.",
+    "accept": "Accept",
+    "ignore": "Ignore",
+    "ignored": "No problem. Nothing is shared with you, and {name} isn’t told.",
+    "changedMind": "Changed your mind?",
+    "accepted": "You’re {name}’s buddy now."
   },
   "es": {
     "title": "La semana de {name}",
@@ -83,7 +90,14 @@
     "gone": "Este enlace ya no funciona. Pídele uno nuevo a tu amigo.",
     "offline": "No se pudo cargar ahora. Inténtalo de nuevo en un momento.",
     "retry": "Intentar de nuevo",
-    "about": "iWill es la alarma que no para hasta que lo haces."
+    "about": "iWill es la alarma que no para hasta que lo haces.",
+    "askTitle": "{name} quiere que seas su compañero de compromiso",
+    "askBody": "Verías si cumple lo que dijo, te enterarías cuando no, y podrías darle ánimos. Es gratis y no necesitas la app.",
+    "accept": "Aceptar",
+    "ignore": "Ignorar",
+    "ignored": "Sin problema. No se comparte nada contigo y {name} no se entera.",
+    "changedMind": "¿Cambiaste de idea?",
+    "accepted": "Ahora eres compañero de {name}."
   },
   "pt-BR": {
     "title": "A semana de {name}",
@@ -126,7 +140,14 @@
     "gone": "Este link não funciona mais. Peça um novo ao seu amigo.",
     "offline": "Não foi possível carregar agora. Tente de novo em instantes.",
     "retry": "Tentar de novo",
-    "about": "O iWill é o alarme que não para até você fazer."
+    "about": "O iWill é o alarme que não para até você fazer.",
+    "askTitle": "{name} quer você como parceiro de compromisso",
+    "askBody": "Você veria se a pessoa fez o que disse, saberia quando não fizer e poderia torcer por ela. É grátis e você não precisa do app.",
+    "accept": "Aceitar",
+    "ignore": "Ignorar",
+    "ignored": "Tudo bem. Nada é compartilhado com você, e {name} não fica sabendo.",
+    "changedMind": "Mudou de ideia?",
+    "accepted": "Agora você é parceiro de {name}."
   },
   "de": {
     "title": "Die Woche von {name}",
@@ -169,7 +190,14 @@
     "gone": "Dieser Link funktioniert nicht mehr. Bitte um einen neuen.",
     "offline": "Das konnte gerade nicht geladen werden. Versuch es gleich noch mal.",
     "retry": "Noch mal versuchen",
-    "about": "iWill ist der Wecker, der nicht aufhört, bis du es erledigt hast."
+    "about": "iWill ist der Wecker, der nicht aufhört, bis du es erledigt hast.",
+    "askTitle": "{name} möchte dich als Partner für mehr Verbindlichkeit",
+    "askBody": "Du siehst, ob {name} getan hat, was geplant war, erfährst es, wenn nicht, und kannst anfeuern. Kostenlos, und du brauchst die App nicht.",
+    "accept": "Annehmen",
+    "ignore": "Ignorieren",
+    "ignored": "Kein Problem. Nichts wird mit dir geteilt, und {name} erfährt nichts davon.",
+    "changedMind": "Doch anders entschieden?",
+    "accepted": "Du bist jetzt der Partner von {name}."
   },
   "fr": {
     "title": "La semaine de {name}",
@@ -212,7 +240,14 @@
     "gone": "Ce lien ne fonctionne plus. Demande-en un nouveau à ton ami.",
     "offline": "Impossible de charger pour l’instant. Réessaie dans un moment.",
     "retry": "Réessayer",
-    "about": "iWill, c’est l’alarme qui ne s’arrête pas tant que tu ne l’as pas fait."
+    "about": "iWill, c’est l’alarme qui ne s’arrête pas tant que tu ne l’as pas fait.",
+    "askTitle": "{name} veut que tu sois son binôme",
+    "askBody": "Tu verrais si {name} fait ce qui était prévu, tu serais prévenu quand ce n’est pas le cas, et tu pourrais l’encourager. C’est gratuit, sans besoin de l’app.",
+    "accept": "Accepter",
+    "ignore": "Ignorer",
+    "ignored": "Pas de souci. Rien n’est partagé avec toi, et {name} n’est pas prévenu.",
+    "changedMind": "Tu as changé d’avis ?",
+    "accepted": "Tu es maintenant le binôme de {name}."
   },
   "it": {
     "title": "La settimana di {name}",
@@ -255,7 +290,14 @@
     "gone": "Questo link non funziona più. Chiedine uno nuovo al tuo amico.",
     "offline": "Impossibile caricare ora. Riprova tra un attimo.",
     "retry": "Riprova",
-    "about": "iWill è la sveglia che non si ferma finché non lo fai."
+    "about": "iWill è la sveglia che non si ferma finché non lo fai.",
+    "askTitle": "{name} ti vuole come compagno di impegno",
+    "askBody": "Vedresti se fa ciò che ha detto, lo sapresti quando non succede e potresti fare il tifo. È gratis e non serve l’app.",
+    "accept": "Accetta",
+    "ignore": "Ignora",
+    "ignored": "Nessun problema. Non viene condiviso nulla con te e {name} non lo saprà.",
+    "changedMind": "Hai cambiato idea?",
+    "accepted": "Ora sei il compagno di {name}."
   },
   "nl": {
     "title": "De week van {name}",
@@ -298,7 +340,14 @@
     "gone": "Deze link werkt niet meer. Vraag om een nieuwe.",
     "offline": "Laden lukte nu niet. Probeer het zo opnieuw.",
     "retry": "Opnieuw proberen",
-    "about": "iWill is de wekker die niet stopt tot je het gedaan hebt."
+    "about": "iWill is de wekker die niet stopt tot je het gedaan hebt.",
+    "askTitle": "{name} wil jou als maatje om het vol te houden",
+    "askBody": "Je ziet of {name} doet wat er gezegd is, hoort het als dat niet lukt en kunt aanmoedigen. Het is gratis en je hebt de app niet nodig.",
+    "accept": "Accepteren",
+    "ignore": "Negeren",
+    "ignored": "Geen probleem. Er wordt niets met je gedeeld en {name} hoort er niets van.",
+    "changedMind": "Toch van gedachten veranderd?",
+    "accepted": "Je bent nu het maatje van {name}."
   },
   "ja": {
     "title": "{name}さんの1週間",
@@ -341,7 +390,14 @@
     "gone": "このリンクはもう使えません。友だちに新しいリンクをもらってください。",
     "offline": "今は読み込めませんでした。少ししてからもう一度お試しください。",
     "retry": "もう一度試す",
-    "about": "iWillは、やるまで止まらないアラームです。"
+    "about": "iWillは、やるまで止まらないアラームです。",
+    "askTitle": "{name}さんがあなたに見守り仲間になってほしいそうです",
+    "askBody": "{name}さんが言ったことをやったかが分かり、できなかったときは知らせが届き、応援もできます。無料で、アプリは必要ありません。",
+    "accept": "引き受ける",
+    "ignore": "無視する",
+    "ignored": "大丈夫です。何も共有されず、{name}さんにも伝わりません。",
+    "changedMind": "気が変わりましたか？",
+    "accepted": "{name}さんの見守り仲間になりました。"
   },
   "ko": {
     "title": "{name}님의 한 주",
@@ -384,7 +440,14 @@
     "gone": "이 링크는 더 이상 작동하지 않아요. 친구에게 새 링크를 부탁하세요.",
     "offline": "지금은 불러올 수 없어요. 잠시 후 다시 시도해 주세요.",
     "retry": "다시 시도",
-    "about": "iWill은 할 때까지 멈추지 않는 알람이에요."
+    "about": "iWill은 할 때까지 멈추지 않는 알람이에요.",
+    "askTitle": "{name}님이 당신을 파트너로 초대했어요",
+    "askBody": "{name}님이 말한 대로 했는지 보고, 놓치면 알림을 받고, 응원도 할 수 있어요. 무료이고 앱이 없어도 돼요.",
+    "accept": "수락",
+    "ignore": "무시",
+    "ignored": "괜찮아요. 아무것도 공유되지 않고 {name}님에게도 알리지 않아요.",
+    "changedMind": "마음이 바뀌었나요?",
+    "accepted": "이제 {name}님의 파트너예요."
   },
   "zh-Hans": {
     "title": "{name}的这一周",
@@ -427,7 +490,14 @@
     "gone": "这个链接已失效。请让朋友再发一个新链接。",
     "offline": "暂时无法加载。请稍后重试。",
     "retry": "重试",
-    "about": "iWill 是一个你不做完就不停的闹钟。"
+    "about": "iWill 是一个你不做完就不停的闹钟。",
+    "askTitle": "{name}想请你做TA的监督伙伴",
+    "askBody": "你能看到TA是否做到了说过的事，没做到时会收到通知，还能为TA加油。免费，不需要安装应用。",
+    "accept": "接受",
+    "ignore": "忽略",
+    "ignored": "没关系。不会和你分享任何内容，{name}也不会知道。",
+    "changedMind": "改变主意了？",
+    "accepted": "你现在是{name}的伙伴了。"
   },
   "zh-Hant": {
     "title": "{name}的這一週",
@@ -470,7 +540,14 @@
     "gone": "這個連結已失效。請朋友再傳一個新連結給你。",
     "offline": "暫時無法載入。請稍後再試。",
     "retry": "再試一次",
-    "about": "iWill 是一個你不做完就不會停的鬧鐘。"
+    "about": "iWill 是一個你不做完就不會停的鬧鐘。",
+    "askTitle": "{name}想請你當TA的督促夥伴",
+    "askBody": "你能看到TA是否做到了說過的事，沒做到時會收到通知，還能替TA加油。免費，不需要安裝 App。",
+    "accept": "接受",
+    "ignore": "忽略",
+    "ignored": "沒關係。不會和你分享任何內容，{name}也不會知道。",
+    "changedMind": "改變主意了？",
+    "accepted": "你現在是{name}的夥伴了。"
   },
   "tr": {
     "title": "{name} için bu hafta",
@@ -513,7 +590,14 @@
     "gone": "Bu bağlantı artık çalışmıyor. Arkadaşından yenisini iste.",
     "offline": "Bu şu anda yüklenemedi. Birazdan yeniden dene.",
     "retry": "Yeniden dene",
-    "about": "iWill, sen yapana kadar susmayan alarm."
+    "about": "iWill, sen yapana kadar susmayan alarm.",
+    "askTitle": "{name} seni destek arkadaşı olarak istiyor",
+    "askBody": "Söylediğini yapıp yapmadığını görür, yapmadığında haberdar olur ve onu destekleyebilirsin. Ücretsiz, uygulamaya da gerek yok.",
+    "accept": "Kabul et",
+    "ignore": "Yok say",
+    "ignored": "Sorun değil. Seninle hiçbir şey paylaşılmaz ve {name} bundan haberdar olmaz.",
+    "changedMind": "Fikrini mi değiştirdin?",
+    "accepted": "Artık {name} için destek arkadaşısın."
   },
   "pl": {
     "title": "{name}: ten tydzień",
@@ -556,7 +640,14 @@
     "gone": "Ten link już nie działa. Poproś o nowy.",
     "offline": "Nie udało się teraz tego wczytać. Spróbuj ponownie za chwilę.",
     "retry": "Spróbuj ponownie",
-    "about": "iWill to alarm, który nie przestanie dzwonić, dopóki tego nie zrobisz."
+    "about": "iWill to alarm, który nie przestanie dzwonić, dopóki tego nie zrobisz.",
+    "askTitle": "{name} zaprasza Cię do roli osoby wspierającej",
+    "askBody": "Zobaczysz, czy {name} robi to, co zapowiada, dowiesz się, gdy coś pominie, i możesz kibicować. To nic nie kosztuje i nie potrzebujesz aplikacji.",
+    "accept": "Akceptuj",
+    "ignore": "Ignoruj",
+    "ignored": "Nie ma sprawy. Nic nie jest Ci udostępniane, a {name} się o tym nie dowie.",
+    "changedMind": "Zmiana zdania?",
+    "accepted": "Wspierasz teraz osobę {name}."
   },
   "id": {
     "title": "Pekan {name}",
@@ -599,7 +690,14 @@
     "gone": "Tautan ini sudah tidak berfungsi. Minta tautan baru ke temanmu.",
     "offline": "Belum bisa memuat ini sekarang. Coba lagi sebentar lagi.",
     "retry": "Coba lagi",
-    "about": "iWill adalah alarm yang tidak akan berhenti sampai kamu melakukannya."
+    "about": "iWill adalah alarm yang tidak akan berhenti sampai kamu melakukannya.",
+    "askTitle": "{name} ingin kamu jadi teman akuntabilitasnya",
+    "askBody": "Kamu bisa melihat apakah dia melakukan yang dia katakan, dapat kabar saat tidak, dan bisa menyemangatinya. Gratis, dan tidak perlu aplikasinya.",
+    "accept": "Terima",
+    "ignore": "Abaikan",
+    "ignored": "Tidak apa-apa. Tidak ada yang dibagikan kepadamu, dan {name} tidak diberi tahu.",
+    "changedMind": "Berubah pikiran?",
+    "accepted": "Kamu sekarang teman akuntabilitas {name}."
   },
   "sv": {
     "title": "Veckan för {name}",
@@ -642,7 +740,14 @@
     "gone": "Den här länken fungerar inte längre. Be din vän om en ny.",
     "offline": "Det gick inte att ladda det här just nu. Försök igen om en stund.",
     "retry": "Försök igen",
-    "about": "iWill är alarmet som inte slutar förrän du gör det."
+    "about": "iWill är alarmet som inte slutar förrän du gör det.",
+    "askTitle": "{name} vill ha dig som kompis som håller koll",
+    "askBody": "Du ser om {name} gjorde det som sades, får veta när det inte blev av och kan peppa. Det är gratis och du behöver inte appen.",
+    "accept": "Acceptera",
+    "ignore": "Ignorera",
+    "ignored": "Inga problem. Inget delas med dig och {name} får inte veta något.",
+    "changedMind": "Ändrat dig?",
+    "accepted": "Du är nu kompis till {name}."
   },
   "he": {
     "title": "השבוע של {name}",
@@ -685,7 +790,14 @@
     "gone": "הקישור הזה כבר לא עובד. אפשר לבקש קישור חדש.",
     "offline": "לא הצלחנו לטעון את זה כרגע. אפשר לנסות שוב עוד רגע.",
     "retry": "לנסות שוב",
-    "about": "iWill הוא השעון המעורר שלא מפסיק עד שעושים את זה."
+    "about": "iWill הוא השעון המעורר שלא מפסיק עד שעושים את זה.",
+    "askTitle": "{name} רוצה אותך כשותף למחויבות",
+    "askBody": "תראו אם {name} עשה את מה שאמר, תשמעו על זה כשלא, ותוכלו לעודד. זה בחינם, ולא צריך את האפליקציה.",
+    "accept": "אישור",
+    "ignore": "התעלמות",
+    "ignored": "אין בעיה. שום דבר לא משותף איתך, ו-{name} לא יודע על כך.",
+    "changedMind": "שינית את דעתך?",
+    "accepted": "החיבור ל-{name} הושלם."
   },
   "ar": {
     "title": "أسبوع {name}",
@@ -728,6 +840,13 @@
     "gone": "هذا الرابط لم يعد يعمل. اطلب من صديقك رابطًا جديدًا.",
     "offline": "تعذّر تحميل هذا الآن. حاول مجددًا بعد قليل.",
     "retry": "حاول مجددًا",
-    "about": "iWill هو المنبه الذي لا يتوقف حتى تُنجز المهمة."
+    "about": "iWill هو المنبه الذي لا يتوقف حتى تُنجز المهمة.",
+    "askTitle": "{name} يريدك رفيق التزام",
+    "askBody": "سترى إن كان {name} قد فعل ما قاله، وستعرف عندما لا يفعل، ويمكنك تشجيعه. مجاني، ولا تحتاج إلى التطبيق.",
+    "accept": "قبول",
+    "ignore": "تجاهل",
+    "ignored": "لا مشكلة. لن تتم مشاركة أي شيء معك، ولن يعرف {name}.",
+    "changedMind": "هل غيّرت رأيك؟",
+    "accepted": "أنت الآن رفيق التزام {name}."
   }
 }

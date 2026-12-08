@@ -1,7 +1,8 @@
 // The accountability buddy's page: getiwill.app/user/<token> (404.html sends it here as
 // /user/#<token>, so the token never reaches a server log), or /user/?k=<key> from an email.
-// Shows the person's week, lets the buddy react and cheer, and sign up for alerts (the iWill
-// app, or email). Everything goes through iWill's `buddy` function (supabase/functions/buddy).
+// First asks the friend whether they want to be the person's buddy (Accept / Ignore: nothing is
+// shown or sent before they accept). Then shows the person's week, lets the buddy react and
+// cheer, and sign up for alerts (the iWill app, or email). Everything goes through iWill's `buddy` function (supabase/functions/buddy).
 // CONFIG and TEXT are written into the page by build.mjs.
 (function () {
   'use strict';
@@ -94,13 +95,46 @@
         show(note(t('unsubscribed')));
         return;
       }
-      return call('web_view').then(function (v) {
+      return call('web_view', { optIn: 1 }).then(function (v) {
         view = v;
+        if (v.pending) return ask(false);
         render(notice);
       });
     }).catch(function (e) {
       show(note(e.status === 404 ? t('gone') : t('offline')), e.status === 404 ? null : el('button', { class: 'btn', onclick: load }, t('retry')));
     });
+  }
+
+  // "Do you want to be their buddy?" Accept links them (with the name the owner will see).
+  function ask(ignored) {
+    var v = view;
+    var name = v.ownerName;
+    if (ignored) {
+      return show(
+        note(t('ignored', { name: name })),
+        el('p', { class: 'leave' }, el('button', { class: 'link', onclick: function () { ask(false); } }, t('changedMind'))),
+      );
+    }
+    var input = el('input', { type: 'text', maxlength: '24', value: v.buddyName || '', placeholder: t('namePlaceholder'), 'aria-label': t('nameAsk', { name: name }), autocomplete: 'given-name' });
+    var problem = el('p', { class: 'muted small', role: 'status' });
+    var form = el(
+      'form',
+      { class: 'card ask', onsubmit: function (ev) {
+        ev.preventDefault();
+        var value = input.value.trim();
+        if (!value) { input.focus(); return; }
+        call('web_accept', { name: value }).then(function () {
+          return call('web_view', { optIn: 1 }).then(function (next) { view = next; render('accepted'); });
+        }, function () { problem.textContent = t('offline'); });
+      } },
+      el('h1', null, t('askTitle', { name: name })),
+      el('p', null, t('askBody')),
+      el('label', { class: 'big' }, t('nameAsk', { name: name })),
+      el('div', { class: 'row' }, input),
+      el('div', { class: 'row' }, el('button', { class: 'btn', type: 'submit' }, t('accept')), el('button', { class: 'link', type: 'button', onclick: function () { ask(true); } }, t('ignore'))),
+      problem,
+    );
+    show(form);
   }
 
   function render(notice) {
