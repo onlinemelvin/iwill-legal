@@ -230,6 +230,25 @@
     PHRASES.forEach(function (p) { chips.appendChild(el('button', { class: 'chip', onclick: function () { cheer({ phrase: p }, t('phrase_' + p)); } }, t('phrase_' + p))); });
     card.appendChild(emojis);
     card.appendChild(chips);
+    // Or their own words (checked before it's passed on: kind notes only, no links).
+    var box = el('input', { type: 'text', maxlength: '200', placeholder: t('messagePlaceholder'), 'aria-label': t('messageLabel', { name: name }) });
+    var problem = el('p', { class: 'muted small', role: 'status' });
+    var sendBtn = el('button', { class: 'btn', type: 'submit' }, t('send'));
+    card.appendChild(el('form', { class: 'message', onsubmit: function (ev) {
+      ev.preventDefault();
+      var value = box.value.trim();
+      if (!value || sendBtn.disabled) return;
+      sendBtn.disabled = true;
+      problem.textContent = '';
+      call('web_react', { message: value }).then(function (r) {
+        view.cheersLeft = r.cheersLeft;
+        render();
+        toast(t('cheerSentTo', { name: view.ownerName }));
+      }, function (e) {
+        sendBtn.disabled = false;
+        problem.textContent = e.status === 422 ? t('messageNotAllowed') : e.status === 429 ? t('cheersDone') : t('offline');
+      });
+    } }, el('div', { class: 'row' }, box, sendBtn), problem));
     return card;
   }
   function cheer(fields, label) {

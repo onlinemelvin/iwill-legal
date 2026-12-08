@@ -48,7 +48,11 @@
     "ignored": "No problem. Nothing is shared with you, and {name} isn’t told.",
     "changedMind": "Changed your mind?",
     "accepted": "You’re {name}’s buddy now.",
-    "cheerSentTo": "Your cheer has been sent to {name}"
+    "cheerSentTo": "Your cheer has been sent to {name}",
+    "messagePlaceholder": "Or write your own…",
+    "messageLabel": "A message for {name}",
+    "send": "Send",
+    "messageNotAllowed": "That message can’t be sent. Keep it kind, and leave out links and phone numbers."
   },
   "es": {
     "title": "La semana de {name}",
@@ -99,7 +103,11 @@
     "ignored": "Sin problema. No se comparte nada contigo y {name} no se entera.",
     "changedMind": "¿Cambiaste de idea?",
     "accepted": "Ahora eres compañero de {name}.",
-    "cheerSentTo": "Tus ánimos se enviaron a {name}"
+    "cheerSentTo": "Tus ánimos se enviaron a {name}",
+    "messagePlaceholder": "O escribe el tuyo…",
+    "messageLabel": "Un mensaje para {name}",
+    "send": "Enviar",
+    "messageNotAllowed": "Ese mensaje no se puede enviar. Que sea amable, sin enlaces ni números de teléfono."
   },
   "pt-BR": {
     "title": "A semana de {name}",
@@ -150,7 +158,11 @@
     "ignored": "Tudo bem. Nada é compartilhado com você, e {name} não fica sabendo.",
     "changedMind": "Mudou de ideia?",
     "accepted": "Agora você é parceiro de {name}.",
-    "cheerSentTo": "Seu incentivo foi enviado para {name}"
+    "cheerSentTo": "Seu incentivo foi enviado para {name}",
+    "messagePlaceholder": "Ou escreva o seu…",
+    "messageLabel": "Uma mensagem para {name}",
+    "send": "Enviar",
+    "messageNotAllowed": "Essa mensagem não pode ser enviada. Seja gentil e não inclua links nem números de telefone."
   },
   "de": {
     "title": "Die Woche von {name}",
@@ -201,7 +213,11 @@
     "ignored": "Kein Problem. Nichts wird mit dir geteilt, und {name} erfährt nichts davon.",
     "changedMind": "Doch anders entschieden?",
     "accepted": "Du bist jetzt der Partner von {name}.",
-    "cheerSentTo": "Dein Zuspruch wurde an {name} gesendet"
+    "cheerSentTo": "Dein Zuspruch wurde an {name} gesendet",
+    "messagePlaceholder": "Oder schreib selbst etwas…",
+    "messageLabel": "Eine Nachricht an {name}",
+    "send": "Senden",
+    "messageNotAllowed": "Diese Nachricht kann nicht gesendet werden. Bleib freundlich und lass Links und Telefonnummern weg."
   },
   "fr": {
     "title": "La semaine de {name}",
@@ -252,7 +268,11 @@
     "ignored": "Pas de souci. Rien n’est partagé avec toi, et {name} n’est pas prévenu.",
     "changedMind": "Tu as changé d’avis ?",
     "accepted": "Tu es maintenant le binôme de {name}.",
-    "cheerSentTo": "Ton encouragement a été envoyé à {name}"
+    "cheerSentTo": "Ton encouragement a été envoyé à {name}",
+    "messagePlaceholder": "Ou écris ton propre message…",
+    "messageLabel": "Un message pour {name}",
+    "send": "Envoyer",
+    "messageNotAllowed": "Ce message ne peut pas être envoyé. Reste bienveillant, sans liens ni numéros de téléphone."
   },
   "it": {
     "title": "La settimana di {name}",
@@ -303,7 +323,11 @@
     "ignored": "Nessun problema. Non viene condiviso nulla con te e {name} non lo saprà.",
     "changedMind": "Hai cambiato idea?",
     "accepted": "Ora sei il compagno di {name}.",
-    "cheerSentTo": "Il tuo incoraggiamento è stato inviato a {name}"
+    "cheerSentTo": "Il tuo incoraggiamento è stato inviato a {name}",
+    "messagePlaceholder": "Oppure scrivi tu…",
+    "messageLabel": "Un messaggio per {name}",
+    "send": "Invia",
+    "messageNotAllowed": "Questo messaggio non può essere inviato. Resta gentile, senza link né numeri di telefono."
   },
   "nl": {
     "title": "De week van {name}",
@@ -354,7 +378,11 @@
     "ignored": "Geen probleem. Er wordt niets met je gedeeld en {name} hoort er niets van.",
     "changedMind": "Toch van gedachten veranderd?",
     "accepted": "Je bent nu het maatje van {name}.",
-    "cheerSentTo": "Je aanmoediging is naar {name} gestuurd"
+    "cheerSentTo": "Je aanmoediging is naar {name} gestuurd",
+    "messagePlaceholder": "Of schrijf zelf iets…",
+    "messageLabel": "Een bericht voor {name}",
+    "send": "Versturen",
+    "messageNotAllowed": "Dit bericht kan niet worden verstuurd. Houd het vriendelijk, zonder links of telefoonnummers."
   },
   "ja": {
     "title": "{name}さんの1週間",
@@ -405,7 +433,11 @@
     "ignored": "大丈夫です。何も共有されず、{name}さんにも伝わりません。",
     "changedMind": "気が変わりましたか？",
     "accepted": "{name}さんの見守り仲間になりました。",
-    "cheerSentTo": "{name}さんに応援を送りました"
+    "cheerSentTo": "{name}さんに応援を送りました",
+    "messagePlaceholder": "または自分の言葉で…",
+    "messageLabel": "{name}さんへのメッセージ",
+    "send": "送信",
+    "messageNotAllowed": "このメッセージは送信できません。やさしい言葉で、リンクや電話番号は入れないでください。"
   },
   "ko": {
     "title": "{name}님의 한 주",
@@ -456,7 +488,11 @@
     "ignored": "괜찮아요. 아무것도 공유되지 않고 {name}님에게도 알리지 않아요.",
     "changedMind": "마음이 바뀌었나요?",
     "accepted": "이제 {name}님의 파트너예요.",
-    "cheerSentTo": "{name}님에게 응원을 보냈어요"
+    "cheerSentTo": "{name}님에게 응원을 보냈어요",
+    "messagePlaceholder": "또는 직접 써 보세요…",
+    "messageLabel": "{name}님에게 보내는 메시지",
+    "send": "보내기",
+    "messageNotAllowed": "이 메시지는 보낼 수 없어요. 친절하게, 링크나 전화번호 없이 써 주세요."
   },
   "zh-Hans": {
     "title": "{name}的这一周",
@@ -507,7 +543,11 @@
     "ignored": "没关系。不会和你分享任何内容，{name}也不会知道。",
     "changedMind": "改变主意了？",
     "accepted": "你现在是{name}的伙伴了。",
-    "cheerSentTo": "已为{name}送上加油"
+    "cheerSentTo": "已为{name}送上加油",
+    "messagePlaceholder": "或者写几句自己的话…",
+    "messageLabel": "给{name}的留言",
+    "send": "发送",
+    "messageNotAllowed": "这条消息无法发送。请友善一些，不要包含链接或电话号码。"
   },
   "zh-Hant": {
     "title": "{name}的這一週",
@@ -558,7 +598,11 @@
     "ignored": "沒關係。不會和你分享任何內容，{name}也不會知道。",
     "changedMind": "改變主意了？",
     "accepted": "你現在是{name}的夥伴了。",
-    "cheerSentTo": "已為{name}送上加油"
+    "cheerSentTo": "已為{name}送上加油",
+    "messagePlaceholder": "或寫幾句自己的話…",
+    "messageLabel": "給{name}的留言",
+    "send": "傳送",
+    "messageNotAllowed": "這則訊息無法傳送。請友善一點，不要包含連結或電話號碼。"
   },
   "tr": {
     "title": "{name} için bu hafta",
@@ -609,7 +653,11 @@
     "ignored": "Sorun değil. Seninle hiçbir şey paylaşılmaz ve {name} bundan haberdar olmaz.",
     "changedMind": "Fikrini mi değiştirdin?",
     "accepted": "Artık {name} için destek arkadaşısın.",
-    "cheerSentTo": "Desteğin {name} adlı kişiye gönderildi"
+    "cheerSentTo": "Desteğin {name} adlı kişiye gönderildi",
+    "messagePlaceholder": "Ya da kendin yaz…",
+    "messageLabel": "{name} için bir mesaj",
+    "send": "Gönder",
+    "messageNotAllowed": "Bu mesaj gönderilemez. Nazik ol; bağlantı ve telefon numarası ekleme."
   },
   "pl": {
     "title": "{name}: ten tydzień",
@@ -660,7 +708,11 @@
     "ignored": "Nie ma sprawy. Nic nie jest Ci udostępniane, a {name} się o tym nie dowie.",
     "changedMind": "Zmiana zdania?",
     "accepted": "Wspierasz teraz osobę {name}.",
-    "cheerSentTo": "Twój doping trafił do osoby {name}"
+    "cheerSentTo": "Twój doping trafił do osoby {name}",
+    "messagePlaceholder": "Albo napisz coś od siebie…",
+    "messageLabel": "Wiadomość dla osoby {name}",
+    "send": "Wyślij",
+    "messageNotAllowed": "Tej wiadomości nie można wysłać. Pisz życzliwie, bez linków i numerów telefonu."
   },
   "id": {
     "title": "Pekan {name}",
@@ -711,7 +763,11 @@
     "ignored": "Tidak apa-apa. Tidak ada yang dibagikan kepadamu, dan {name} tidak diberi tahu.",
     "changedMind": "Berubah pikiran?",
     "accepted": "Kamu sekarang teman akuntabilitas {name}.",
-    "cheerSentTo": "Semangatmu sudah terkirim ke {name}"
+    "cheerSentTo": "Semangatmu sudah terkirim ke {name}",
+    "messagePlaceholder": "Atau tulis sendiri…",
+    "messageLabel": "Pesan untuk {name}",
+    "send": "Kirim",
+    "messageNotAllowed": "Pesan itu tidak bisa dikirim. Tetap ramah, tanpa tautan atau nomor telepon."
   },
   "sv": {
     "title": "Veckan för {name}",
@@ -762,7 +818,11 @@
     "ignored": "Inga problem. Inget delas med dig och {name} får inte veta något.",
     "changedMind": "Ändrat dig?",
     "accepted": "Du är nu kompis till {name}.",
-    "cheerSentTo": "Din hejning har skickats till {name}"
+    "cheerSentTo": "Din hejning har skickats till {name}",
+    "messagePlaceholder": "Eller skriv något själv…",
+    "messageLabel": "Ett meddelande till {name}",
+    "send": "Skicka",
+    "messageNotAllowed": "Meddelandet kan inte skickas. Håll det vänligt och utan länkar eller telefonnummer."
   },
   "he": {
     "title": "השבוע של {name}",
@@ -813,7 +873,11 @@
     "ignored": "אין בעיה. שום דבר לא משותף איתך, ו-{name} לא יודע על כך.",
     "changedMind": "שינית את דעתך?",
     "accepted": "החיבור ל-{name} הושלם.",
-    "cheerSentTo": "העידוד שלך נשלח ל-{name}"
+    "cheerSentTo": "העידוד שלך נשלח ל-{name}",
+    "messagePlaceholder": "או לכתוב משהו משלך…",
+    "messageLabel": "הודעה ל-{name}",
+    "send": "שליחה",
+    "messageNotAllowed": "אי אפשר לשלוח את ההודעה הזו. כדאי לשמור על נימוס, בלי קישורים או מספרי טלפון."
   },
   "ar": {
     "title": "أسبوع {name}",
@@ -864,6 +928,10 @@
     "ignored": "لا مشكلة. لن تتم مشاركة أي شيء معك، ولن يعرف {name}.",
     "changedMind": "هل غيّرت رأيك؟",
     "accepted": "أنت الآن رفيق التزام {name}.",
-    "cheerSentTo": "تم إرسال تشجيعك إلى {name}"
+    "cheerSentTo": "تم إرسال تشجيعك إلى {name}",
+    "messagePlaceholder": "أو اكتب رسالتك…",
+    "messageLabel": "رسالة إلى {name}",
+    "send": "إرسال",
+    "messageNotAllowed": "لا يمكن إرسال هذه الرسالة. اجعلها لطيفة، ومن دون روابط أو أرقام هواتف."
   }
 }
