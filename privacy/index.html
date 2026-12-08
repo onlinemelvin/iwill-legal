@@ -80,7 +80,7 @@ footer a{color:var(--soft);text-decoration:none;font-weight:700}footer .by{margi
 <li>A photo leaves your phone <strong>only when you take one in iWill to check a task</strong> (the very first time, only after you confirm a short notice). It goes to our server and to Claude, an AI made by Anthropic, which tells us whether it shows the task done. <strong>We don&#39;t keep the photo</strong> (if you share how iWill is used, a screen recording can show it, see below).</li>
 <li>You don&#39;t create an account with a name or email. iWill uses a random, anonymous ID.</li>
 <li>If you add an <strong>accountability buddy</strong> (Pro), the reminders you share with them (name, time, and whether you did it, missed it or silenced it) go to our server so your buddy can see them. Photos are never shared: they only see &quot;photo checked ✓&quot;. You choose which reminders they see, and you or they can unlink at any time.</li>
-<li>We don&#39;t sell your data or show ads in iWill. We do advertise iWill on Facebook, Instagram, Reddit and other networks, so the app tells Meta, and AppsFlyer (our ad measurement provider), when it&#39;s installed and opened. That shows us which ads bring people to iWill and helps our ads reach people who use it. It never includes your reminders, photos or answers. On iPhone, your phone&#39;s advertising ID is included only if you tap &quot;Allow&quot; when iWill asks.</li>
+<li>We don&#39;t sell your data or show ads in iWill. We do advertise iWill on Facebook, Instagram, Reddit and other networks, so the app tells Meta, and AppsFlyer (our ad measurement provider), when it&#39;s installed and opened, and tells AppsFlyer when you make your first reminder, finish your first task, start a free trial or subscribe. That shows us which ads bring people who use and keep iWill, and helps our ads reach more of them. It never includes your reminders, photos or answers. On iPhone, your phone&#39;s advertising ID is included only if you tap &quot;Allow&quot; when iWill asks.</li>
 <li>We count how iWill is used (for example, that a reminder was created or a photo check passed), and record how the screens are used, including what&#39;s on them, to find what&#39;s hard to use. Recordings are deleted after 30 days. You can switch this off, together with the install counting for our ads, in <strong>Settings &gt; Share how iWill is used</strong>.</li>
 <li>You can delete everything at any time in <strong>Settings &gt; Delete my data</strong>.</li>
 </ul>
@@ -155,9 +155,9 @@ footer a{color:var(--soft);text-decoration:none;font-weight:700}footer .by{margi
 <td>Counts: up to 1 year. Recordings: 30 days</td>
 </tr>
 <tr>
-<td>For our ads: that iWill was installed and opened, with the app version, your phone&#39;s model and operating system, and its advertising ID (on Android; on iPhone only if you tap &quot;Allow&quot; when asked about tracking). Never your reminders, photos, answers or what you do in the app</td>
+<td>For our ads: that iWill was installed and opened, with the app version, your phone&#39;s model and operating system, and its advertising ID (on Android; on iPhone only if you tap &quot;Allow&quot; when asked about tracking). For AppsFlyer also: that you made your first reminder, finished your first task, started a free trial or subscribed (not what the reminder or task is), and your anonymous ID. Which ad, if any, brought you (the network&#39;s, campaign&#39;s and ad&#39;s names) comes back to us and is kept with your usage counts and your subscription. Never your reminders, photos or answers</td>
 <td>While you use iWill, unless you switch off <strong>Settings &gt; Share how iWill is used</strong></td>
-<td>Meta Platforms, through its app SDK; and AppsFlyer, which also receives your connection&#39;s IP address and passes the install and app-open (never anything else) to the ad network whose ad you saw, such as Reddit</td>
+<td>Meta Platforms, through its app SDK; and AppsFlyer, which also receives your connection&#39;s IP address and passes these steps (never anything else) to the ad network whose ad you saw, such as Reddit or Meta</td>
 <td>Meta: as Meta&#39;s privacy policy says (facebook.com/privacy/policy). AppsFlyer: as its privacy policy says (appsflyer.com/legal/privacy-policy)</td>
 </tr>
 <tr>
@@ -169,11 +169,11 @@ footer a{color:var(--soft);text-decoration:none;font-weight:700}footer .by{margi
 <tr>
 <td><strong>If you are someone&#39;s buddy:</strong> the first name you give, the cheers and emojis you send, your language and time zone, and a notification token (if you use the app) or the email address you give (if you ask for emails)</td>
 <td>While you are their buddy</td>
-<td>Our server; emails are sent through Resend, notifications through Expo, Apple and Google</td>
+<td>Our server; emails are sent through Resend, notifications through Expo, Apple and Google. If you install iWill from the invite page, the invite goes through AppsFlyer so the app can open it</td>
 <td>Cheers: 30 days. The rest until you stop watching (removed 30 days after), unsubscribe, or delete your data. Your email is never shown to the person you watch</td>
 </tr>
 <tr>
-<td>Subscription status (Pro, trial, renewal date)</td>
+<td>Subscription status (Pro, trial, renewal date). Unless you switch off <strong>Settings &gt; Share how iWill is used</strong>, RevenueCat also receives your phone&#39;s advertising ID (as above), its app vendor ID (iPhone) and IP address, AppsFlyer&#39;s and Meta&#39;s IDs for this install, and which ad brought you, and tells AppsFlyer, Meta and PostHog when a trial starts, turns paid, renews or is cancelled, so we can see which ads bring people who stay</td>
 <td>If you start a trial or subscribe</td>
 <td>Google Play or the App Store, RevenueCat and our server</td>
 <td>While you have the subscription, and as stores require afterwards</td>
@@ -185,12 +185,12 @@ footer a{color:var(--soft);text-decoration:none;font-weight:700}footer .by{margi
 <ul>
 <li><strong>Supabase</strong> (hosting and database; servers in the United States, AWS us-east-2).</li>
 <li><strong>Anthropic</strong> (the Claude AI that checks photos and suggests what to photograph). Under Anthropic&#39;s commercial terms, data sent through its API isn&#39;t used to train its models, and is kept only for a limited time for safety and abuse monitoring. See anthropic.com/legal.</li>
-<li><strong>RevenueCat</strong> (subscription management).</li>
+<li><strong>RevenueCat</strong> (subscription management, and telling our ad measurement and analytics providers when a trial starts, turns paid, renews or is cancelled).</li>
 <li><strong>Resend</strong> (sending accountability buddy emails, only to people who ask for them).</li>
 <li><strong>Expo</strong> (delivering notifications through Apple&#39;s and Google&#39;s push services).</li>
 <li><strong>PostHog</strong> (usage counts, screen recordings, kept 30 days, and the rough area from your IP address; servers in the United States). Only the iWill team can watch recordings.</li>
 <li><strong>Meta Platforms</strong> (counting installs from our Facebook and Instagram ads). Meta uses this data under its own terms and privacy policy, including to measure and improve ads; see facebook.com/privacy/policy.</li>
-<li><strong>AppsFlyer</strong> (measuring which ads, for example on Reddit, bring people to iWill; it tells that ad network about the install and app opens). See appsflyer.com/legal/privacy-policy.</li>
+<li><strong>AppsFlyer</strong> (measuring which ads, for example on Reddit, bring people to iWill and who goes on to use and keep it; it tells that ad network about the install, app opens and the steps above). See appsflyer.com/legal/privacy-policy.</li>
 <li><strong>Google Play / Apple App Store</strong> (app distribution and payments).</li>
 </ul>
 <p>Some of these providers are in the United States. Where the law requires it, transfers are covered by appropriate safeguards, such as the EU Standard Contractual Clauses.</p>
