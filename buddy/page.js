@@ -264,8 +264,9 @@
     var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
     // Android goes straight to Google Play: AppsFlyer's OneLink answered "The app you are looking
     // for is unavailable" on Android (2026-12-08), even after its store status was refreshed.
-    // The friend then joins with the code on this page.
-    if (/Android/.test(ua)) return CONFIG.play;
+    // The invite rides in Play's install referrer (it ends CONFIG.play, encoded), and iWill 1.0.8+
+    // opens it on first launch; older versions ignore it, and the code on this page still works.
+    if (/Android/.test(ua)) return auth.token ? CONFIG.play + encodeURIComponent('&buddy=' + auth.token) : CONFIG.play;
     if (CONFIG.oneLink && auth.token) return CONFIG.oneLink + (CONFIG.oneLink.indexOf('?') < 0 ? '?' : '&') + 'pid=buddy&deep_link_value=' + encodeURIComponent('buddy:' + auth.token);
     if (ios) return CONFIG.appStore;
     if (/Android/.test(ua)) return CONFIG.play;
