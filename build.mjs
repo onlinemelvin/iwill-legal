@@ -556,7 +556,7 @@ const posts = (fs.existsSync('posts') ? fs.readdirSync('posts').filter((f) => f.
   .filter((p) => p.draft !== 'true' && p.date <= today)
   .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
 // The author (site.json "author"): every post carries their byline, and /about/ is their page.
-// Photo: put a square JPEG in assets/ and set "photo": "assets/melvin.jpg".
+// Photo: put a square JPEG in assets/ and set "photo": "assets/author.jpg".
 const author = site.author ?? { name: 'iWill', role: '', bio: [], links: [] };
 const authorUrl = `https://${site.domain}/about/`;
 const authorLd = {
