@@ -37,6 +37,12 @@ Add a line to `creators.json`, run `node build.mjs`, commit and push:
 - `buddy.oneLink`: the AppsFlyer OneLink template for "Get alerts in the app". Empty means plain store links plus a code to type in the app.
 - `buddy/text.json`: the page's words in every app language; English is the fallback.
 
+## Home page numbers and videos
+
+- `node stats.mjs` refreshes `stats.json`: the App Store rating (Apple's public lookup) and the totals of habits done and photos checked (PostHog; needs the query key in `D:/iwill-keys`). The Google Play rating is typed in by hand under `googlePlay`.
+- The home page shows a store's rating only from `minRatings` ratings and a counter only from `minCount`, so small numbers stay off the page. Run `node stats.mjs`, then `node build.mjs`.
+- `assets/how.mp4` (hero) and `assets/progress.mp4` are silent screen videos that loop while on screen; with motion turned off in a visitor's settings they stay on their poster image and nothing animates.
+
 ## Blog
 
 Posts are written and approved in the content dashboard (admin.cayken.io); the content bank in iWill's Supabase project is the source of truth. Every morning at 6 a.m. Eastern the **Daily build** workflow runs `node publish.mjs fetch getiwill.app` (writes every published post plus the approved ones due today to `posts/`), `node build.mjs` (makes `/blog/`, each `/blog/<slug>/`, `sitemap.xml`, `robots.txt`), pushes, and then `node publish.mjs mark getiwill.app` (marks them published and pings IndexNow with the key file at the root).

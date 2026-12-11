@@ -1,0 +1,15 @@
+{
+  "minRatings": 5,
+  "minCount": 1000,
+  "googlePlay": {
+    "rating": null,
+    "count": 0
+  },
+  "appStore": {
+    "rating": 5,
+    "count": 1
+  },
+  "habitsDone": 81,
+  "photosChecked": 79,
+  "updated": "2026-12-11"
+}

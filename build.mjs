@@ -81,6 +81,70 @@ h2{font-weight:800;font-size:clamp(28px,3.6vw,40px);line-height:1.1;letter-spaci
 .points{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 28px;padding:0;margin:0;list-style:none}
 .points li{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 20px}
 .points b{display:block;font-weight:800;font-size:18px;margin-bottom:2px}.points span{color:var(--soft);font-size:16px}
+.sub{color:var(--soft);font-size:18px;margin:-16px 0 26px;max-width:40em}
+.stage{position:relative;justify-self:center}
+.glow{position:absolute;inset:-12% -18%;z-index:-1;border-radius:50%;background:radial-gradient(closest-side,var(--glow2),transparent);animation:drift 16s ease-in-out infinite alternate}
+.phone video{display:block;border-radius:34px;width:100%;height:auto;aspect-ratio:540/1168;object-fit:cover;background:var(--bg)}
+.bob{animation:bob 6s ease-in-out infinite}
+.chip{position:absolute;white-space:nowrap;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-weight:800;font-size:14px;box-shadow:0 14px 34px -14px rgba(23,25,27,.35)}
+.chip-a{top:14%;left:-64px;animation:bob 7s ease-in-out -2s infinite}.chip-b{bottom:16%;right:-56px;animation:bob 8s ease-in-out -4s infinite}
+.stats{display:flex;flex-wrap:wrap;gap:14px;margin:0 0 20px}.stat{flex:1 1 200px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px 20px}
+.stat b{display:block;font-weight:800;font-size:30px;letter-spacing:-.02em;line-height:1.15}.stat span{color:var(--soft);font-size:15px}.stat .star{color:#e8a700;font-size:24px}
+.marquee{overflow:hidden;padding:6px 0 10px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.track{display:flex;gap:12px;width:max-content;animation:slide 48s linear infinite}
+.track span{white-space:nowrap;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:700;font-size:15px;color:var(--soft)}
+.feature{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}.feature h2{margin-bottom:28px}
+.points.one{grid-template-columns:1fr}
+.tiers{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:22px}
+.tier{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:22px}.tier.pro{background:color-mix(in srgb,var(--accent) 26%,var(--card))}
+.tier h3{font-weight:800;font-size:21px;margin:0 0 10px}.tier ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.tier li{position:relative;padding-left:28px;color:var(--soft)}.tier li:before{content:"✓";position:absolute;left:0;top:0;font-weight:800;color:var(--accent-ink)}
+.faq{display:grid;gap:12px;max-width:760px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:0 20px}
+.faq summary{cursor:pointer;list-style:none;font-weight:800;font-size:18px;padding:16px 28px 16px 0;position:relative}
+.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";position:absolute;right:0;top:12px;font-size:24px;font-weight:700;color:var(--accent-ink);transition:transform .2s}
+.faq details[open] summary:after{transform:rotate(45deg)}.faq p{margin:0 0 18px;color:var(--soft)}
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}.js .reveal.in{opacity:1;transform:none}
+.eyebrow+h2{margin-top:14px}
+h1 .mark{background-repeat:no-repeat;background-size:0 100%;animation:mark .9s .5s cubic-bezier(.2,.7,.2,1) forwards}
+.badge{transition:transform .2s}.badge:hover{transform:translateY(-2px)}
+.step,.points li,.plan,.tier{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s}
+.step:hover,.points li:hover,.plan:hover{transform:translateY(-4px);box-shadow:0 22px 44px -26px rgba(23,25,27,.35)}
+.ratings{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px 0 0}
+.rated{display:inline-flex;align-items:center;gap:7px;font-size:15px;color:var(--soft)}.rated b{color:var(--ink);font-weight:800}
+.stars{font-size:17px;letter-spacing:1px;line-height:1;background:linear-gradient(90deg,#e8a700 var(--fill),var(--line) var(--fill));-webkit-background-clip:text;background-clip:text;color:transparent}
+.band{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;border-radius:36px;padding:48px 44px;background:#17191B;color:#EEF2F1;position:relative;overflow:hidden}
+.band:before{content:"";position:absolute;width:520px;height:520px;right:-140px;top:-180px;border-radius:50%;background:radial-gradient(closest-side,rgba(160,238,221,.28),transparent);animation:drift 14s ease-in-out infinite alternate}
+.band>*{position:relative}.band h2{margin-bottom:28px}.band .sub{color:#b9c3c0}
+.band .eyebrow{color:#bff3e6;background:rgba(160,238,221,.16)}
+.ticks{list-style:none;margin:0;padding:0;display:grid;gap:12px}.ticks li{position:relative;padding-left:30px;color:#b9c3c0}.ticks b{color:#EEF2F1;font-weight:800}
+.ticks li:before{content:"✓";position:absolute;left:0;top:0;font-weight:800;color:#A0EEDD}
+.buddy-card{background:#fff;color:#17191B;border-radius:28px;padding:20px;display:grid;gap:10px;box-shadow:0 30px 70px -30px rgba(0,0,0,.6);max-width:360px;justify-self:center;width:100%}
+.buddy-card b{display:block;font-weight:800;line-height:1.25}.buddy-card span{font-size:14px;color:#4b5157}
+.bc-top{display:flex;align-items:center;gap:12px;margin-bottom:4px}.bc-top b{font-size:19px}
+.bc-avatar{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#D0B8F2;color:#17191B!important;font-weight:800;font-size:18px!important}
+.bc-row{display:flex;align-items:center;gap:12px;background:#F4FBF9;border-radius:16px;padding:10px 12px}
+.bc-dot{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid #dde9e5;display:grid;place-items:center;font-weight:800;font-size:13px!important}
+.bc-dot.ok{background:#A0EEDD;border-color:#A0EEDD;color:#0d5b4c!important}
+.bc-cheers{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}.bc-cheers span{border:1px solid #dde9e5;border-radius:999px;padding:7px 12px;font-weight:700;color:#17191B}
+.bc-cheers .on{background:#17191B;color:#fff;border-color:#17191B;animation:tap 5s ease-in-out infinite}
+.bc-sent{font-size:14px;font-weight:700;color:#0d5b4c;animation:sent 5s ease-in-out infinite}
+.plan{position:relative}.plan .tag{position:absolute;top:18px;right:18px;margin:0}
+section .cta{background:#17191B;border-color:#17191B;color:#EEF2F1;position:relative;overflow:hidden}section .cta p{color:#b9c3c0}
+.cta:before{content:"";position:absolute;width:560px;height:560px;left:50%;top:-330px;margin-left:-280px;border-radius:50%;background:radial-gradient(closest-side,rgba(160,238,221,.3),transparent)}.cta>*{position:relative}
+@keyframes mark{to{background-size:100% 100%}}
+@keyframes tap{0%,18%{transform:scale(1)}22%{transform:scale(.93)}28%,100%{transform:scale(1)}}
+@keyframes sent{0%,24%{opacity:0;transform:translateY(6px)}32%,88%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes drift{from{transform:translate(-4%,-3%) scale(1)}to{transform:translate(5%,4%) scale(1.12)}}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.bob,.chip,.glow,.track,.band:before,.bc-cheers .on,.bc-sent{animation:none}h1 .mark{animation:none;background-size:100% 100%}.js .reveal{opacity:1;transform:none;transition:none}}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:22px 22px 24px}
+.plan.best{border:2px solid var(--ink)}
+.plan .tag{display:inline-block;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink);background:color-mix(in srgb,var(--accent) 55%,transparent);border-radius:999px;padding:4px 10px;margin-bottom:10px}
+.plan h3{font-weight:800;font-size:21px;margin:0 0 4px}.plan .price{font-weight:800;font-size:34px;letter-spacing:-.02em;line-height:1.1}.plan .price small{font-size:16px;font-weight:700;color:var(--soft);letter-spacing:0}
+.plan p{color:var(--soft);font-size:16px;margin:8px 0 0}
 .cta{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:32px;padding:44px 20px}
 .cta .badges{justify-content:center}.cta h2{margin-bottom:12px}.cta p{color:var(--soft);margin:0 0 24px}
 footer{padding:36px 0 48px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:10px 22px}
@@ -101,11 +165,11 @@ footer a{color:var(--soft);text-decoration:none;font-weight:700}footer .by{margi
 .byline{display:flex;align-items:center;gap:10px;margin:4px 0 22px;font-size:15px;color:var(--soft)}.byline a{font-weight:800;color:var(--ink)}
 .avatar{flex:none;display:inline-grid;place-items:center;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;object-fit:cover}
 .author-head{display:flex;align-items:center;gap:18px;margin-bottom:10px}.author-head h1{margin:0}
-@media (max-width:820px){.hero{grid-template-columns:1fr;gap:34px;padding-top:12px}.steps{grid-template-columns:1fr}.points{grid-template-columns:1fr}section{padding:40px 0}.top a.nav{display:none}.doc{margin:10px 16px 48px;padding:22px 18px}.blog{margin:10px 16px 48px}}
+@media (max-width:820px){.hero{grid-template-columns:1fr;gap:34px;padding-top:12px}.steps{grid-template-columns:1fr}.points{grid-template-columns:1fr}.plans{grid-template-columns:1fr}.tiers{grid-template-columns:1fr}.feature{grid-template-columns:1fr;gap:28px}.band{grid-template-columns:1fr;padding:32px 22px;gap:28px;border-radius:28px}.chip-a{left:-10px}.chip-b{right:-10px}section{padding:40px 0}.top a.nav{display:none}.doc{margin:10px 16px 48px;padding:22px 18px}.blog{margin:10px 16px 48px}}
 `;
 
 /** Marks the page with the phone it's on (is-ios / is-android), so it shows the right badge. */
-const DEVICE = `(function(){var u=navigator.userAgent,d=document.documentElement;var ios=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1);if(ios)d.classList.add('is-ios');else if(/Android/.test(u))d.classList.add('is-android');})();`;
+const DEVICE = `(function(){var u=navigator.userAgent,d=document.documentElement;d.classList.add('js');var ios=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1);if(ios)d.classList.add('is-ios');else if(/Android/.test(u))d.classList.add('is-android');})();`;
 
 // Google Analytics 4: set "ga4": "G-XXXXXXX" in site.json to turn it on for every page.
 const GA4 = /^G-[A-Z0-9]{4,20}$/.test(site.ga4 ?? '')
@@ -130,7 +194,7 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<meta name="apple-it
 }
 
 function topBar(base) {
-  return `<div class="wrap"><header class="top"><a class="brand" href="${base}"><img src="${base}assets/logo.png" alt="" width="34" height="34">iWill</a><a class="nav" href="${base}#how">How it works</a><a class="nav" href="${base}blog/">Blog</a><a class="nav" href="${base}privacy/">Privacy</a></header></div>`;
+  return `<div class="wrap"><header class="top"><a class="brand" href="${base}"><img src="${base}assets/logo.png" alt="" width="34" height="34">iWill</a><a class="nav" href="${base}#how">How it works</a><a class="nav" href="${base}#pricing">Pricing</a><a class="nav" href="${base}blog/">Blog</a><a class="nav" href="${base}privacy/">Privacy</a></header></div>`;
 }
 
 function footer(base) {
@@ -146,48 +210,180 @@ function badges(base, links) {
   return `<div class="badges">${apple}${play}</div><p class="android-note">iWill is on iPhone now. The Android version is coming soon to Google Play.</p>`;
 }
 
+// Sections fade up as they scroll into view; counters count up; videos only play while on screen.
+// With motion turned off in the phone's settings, everything is simply there and videos stay on their poster.
+const MOTION = `(function(){var still=matchMedia('(prefers-reduced-motion: reduce)').matches;var els=[].slice.call(document.querySelectorAll('.reveal'));
+if(still||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});if(still)[].forEach.call(document.querySelectorAll('video'),function(v){v.removeAttribute('autoplay');v.pause()});return}
+var seen=new IntersectionObserver(function(list){list.forEach(function(x,i){if(!x.isIntersecting)return;var e=x.target;seen.unobserve(e);setTimeout(function(){e.classList.add('in')},Math.min(i,4)*70);
+[].forEach.call(e.querySelectorAll('[data-count]'),function(b){var to=+b.getAttribute('data-count'),t0=performance.now();(function tick(t){var k=Math.min(1,(t-t0)/1400);b.textContent=Math.round(to*(1-Math.pow(1-k,3))).toLocaleString('en-US');if(k<1)requestAnimationFrame(tick)})(t0)})})},{rootMargin:'0px 0px -8% 0px'});
+els.forEach(function(e){seen.observe(e)});
+var play=new IntersectionObserver(function(list){list.forEach(function(x){var v=x.target;if(x.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.25});
+[].forEach.call(document.querySelectorAll('video'),function(v){play.observe(v)})})();`;
+
+// Numbers shown on the home page (stats.json, refreshed by `node stats.mjs`). Each one only shows
+// once it's worth showing: a store's rating from `minRatings` ratings, a counter from `minCount`.
+const stats = fs.existsSync('stats.json') ? JSON.parse(fs.readFileSync('stats.json', 'utf8')) : {};
+const big = (n) => Number(n).toLocaleString('en-US');
+
+function proof() {
+  const items = [];
+  for (const [key, label] of [['habitsDone', 'habits done with iWill'], ['photosChecked', 'photo proofs checked']]) {
+    const n = stats[key];
+    if (n && n >= (stats.minCount ?? 1000)) items.push(`<div class="stat"><b data-count="${n}">${big(n)}</b><span>${label}</span></div>`);
+  }
+  return items.length ? `<div class="stats reveal">${items.join('')}</div>` : '';
+}
+
+function rated(base) {
+  const items = [];
+  for (const [key, label] of [['appStore', 'on the App Store'], ['googlePlay', 'on Google Play']]) {
+    const r = stats[key];
+    if (!r || !r.rating || !r.count) continue;
+    const n = Number(r.rating).toFixed(1);
+    const count = r.count >= (stats.minRatings ?? 5) ? ` (${big(r.count)})` : '';
+    items.push(`<span class="rated" role="img" aria-label="Rated ${n} out of 5 ${label}"><span class="stars" style="--fill:${(Number(r.rating) / 5) * 100}%" aria-hidden="true">★★★★★</span><b>${n}</b> ${label}${count}</span>`);
+  }
+  return items.length ? `<div class="ratings">${items.join('')}</div>` : '';
+}
+
+const HABITS = ['Get out of bed', 'Make my bed', 'Drink a glass of water', 'Work out', 'Stretch for 5 minutes', 'Take my vitamins', 'Read 10 pages', 'Walk the dog', 'Study for an hour', 'Floss', 'Meditate', 'Go to bed on time'];
+
+const FAQ = [
+  ['Is iWill free?', 'Yes. The free plan covers alarms for all your habits, photo proof on one of them, and this week’s progress. iWill Pro adds photo proof on every habit, your full history, the calendars and heatmaps, the widget, an accountability buddy and more.'],
+  ['Does it ring when the app is closed or my phone is locked?', 'Yes. The alarm rings with the app closed and the phone locked, and it keeps ringing until you show you did the thing.'],
+  ['What if I really can’t do it right now?', 'Each alarm has one short snooze. For a real emergency there is Emergency Silence, which stops the ringing and shows in your history as silenced.'],
+  ['What happens to my photos?', 'A photo is sent for the check and is not kept afterwards. With Pro you can keep a private journal of your proof photos, on your phone only.'],
+  ['What does my accountability buddy see?', 'How your week is going: what you did, what’s coming up and what you missed. They get a message when you miss one and a wrap-up on Sunday, and they can send you a cheer. It’s free for them and they don’t need the app.'],
+  ['Can I pay once instead of subscribing?', 'Yes. Lifetime is a single payment of $59.99 and nothing renews. Monthly and yearly start with a free trial.'],
+];
+
+/** A looping, silent screen video in a phone frame; the poster shows until it plays (and for people who turned motion off). */
+function phoneVideo(base, name, poster, alt, extra = '') {
+  return `<div class="phone${extra}"><video autoplay muted loop playsinline preload="metadata" poster="${base}assets/${poster}" aria-label="${esc(alt)}" width="540" height="1168"><source src="${base}assets/${name}.mp4" type="video/mp4"></video></div>`;
+}
+
 function landing({ base, links, welcome = '' }) {
   return `${topBar(base)}
-<main class="wrap">
+<main>
+<div class="wrap">
   <div class="hero">
     <div>
       ${welcome}
-      <span class="eyebrow">Snooze-proof photo alarm</span>
+      <span class="eyebrow">Habit tracker with a photo alarm</span>
       <h1>The alarm that won’t stop until you <span class="mark">do it</span></h1>
       <p class="lede">Set a reminder for anything: get out of bed, work out, drink water. When it rings, take a photo that proves you did it. Only then does it stop.</p>
       ${badges(base, links)}
-      <p class="fine">Free to use. Optional iWill Pro with a free trial.</p>
+      ${rated(base)}<p class="fine">Free to use. Pro from $2.50 a month with a subscription, or $59.99 once for lifetime.</p>
     </div>
-    <div class="phone"><img src="${base}assets/alarm.jpg" alt="iWill ringing at 6:30 AM: Get out of bed, photo check, feet on the floor, lights on" width="540" height="1169"></div>
+    <div class="stage">
+      <span class="glow" aria-hidden="true"></span>
+      ${phoneVideo(base, 'how', 'home.jpg', 'iWill in use: today’s habits, the alarm ringing at 6:30 AM, the photo, and the check passing', ' bob')}
+      <span class="chip chip-a" aria-hidden="true">🔥 13 day streak</span>
+      <span class="chip chip-b" aria-hidden="true">✓ Photo checked</span>
+    </div>
   </div>
+  ${proof()}
+</div>
 
+<div class="marquee" aria-hidden="true"><div class="track">${[...HABITS, ...HABITS].map((h) => `<span>${esc(h)}</span>`).join('')}</div></div>
+
+<div class="wrap">
   <section id="how">
-    <h2>How it works</h2>
+    <span class="eyebrow reveal">How it works</span>
+    <h2 class="reveal">Three steps, no way around them</h2>
     <div class="steps">
-      <div class="step"><span class="n">1</span><h3>Pick what you’ll do</h3><p>Make your bed, drink water, stretch, work out. Choose when it rings and how you’ll prove it.</p><img src="${base}assets/home.jpg" alt="Today in iWill: the day’s reminders and your streak" loading="lazy" width="540" height="1169"></div>
-      <div class="step"><span class="n">2</span><h3>It rings until you prove it</h3><p>Even with the app closed or the phone locked. Stop it, then take the photo with iWill’s own camera.</p><img src="${base}assets/camera.jpg" alt="iWill asking for a photo: Show us, make my bed" loading="lazy" width="540" height="1169"></div>
-      <div class="step"><span class="n">3</span><h3>Done. Your streak grows</h3><p>The AI check confirms the task, the ringing stops, and your consistency keeps building.</p><img src="${base}assets/proof.jpg" alt="iWill confirming: Done. Nicely handled" loading="lazy" width="540" height="1169"></div>
+      <div class="step reveal"><span class="n">1</span><h3>Pick what you’ll do</h3><p>Make your bed, drink water, stretch, work out. Choose when it rings and how you’ll prove it.</p><img src="${base}assets/home.jpg" alt="Today in iWill: the day’s reminders and your streak" loading="lazy" width="540" height="1169"></div>
+      <div class="step reveal"><span class="n">2</span><h3>It rings until you prove it</h3><p>Even with the app closed or the phone locked. Stop it, then take the photo with iWill’s own camera.</p><img src="${base}assets/camera.jpg" alt="iWill asking for a photo: Show us, make my bed" loading="lazy" width="540" height="1169"></div>
+      <div class="step reveal"><span class="n">3</span><h3>Done. Your streak grows</h3><p>The AI check confirms the task, the ringing stops, and your consistency keeps building.</p><img src="${base}assets/proof.jpg" alt="iWill confirming: Done. Nicely handled" loading="lazy" width="540" height="1169"></div>
+    </div>
+  </section>
+
+  <section id="progress">
+    <div class="feature">
+      ${phoneVideo(base, 'progress', 'progress-poster.jpg', 'A habit’s month as a calendar, its last 12 months as a heatmap, the year in review with a heatmap per habit, and the Progress tab', ' reveal')}
+      <div>
+        <span class="eyebrow reveal">Progress</span>
+        <h2 class="reveal">See how you’re really doing</h2>
+        <p class="sub reveal">Every habit keeps its own colour. A day you did it is filled in, a day you missed goes grey. With iWill Pro.</p>
+        <ul class="points one">
+          <li class="reveal"><b>A calendar for every habit</b><span>Each habit’s month on one screen, and a report on how the whole month went.</span></li>
+          <li class="reveal"><b>Your year, habit by habit</b><span>A heatmap of the last 12 months for each habit, and a year in review you can share in December.</span></li>
+          <li class="reveal"><b>On your Home Screen</b><span>A widget with your next alarm, your last 7 days and today’s progress.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="buddy">
+    <div class="band reveal">
+      <div>
+        <span class="eyebrow">Accountability buddy</span>
+        <h2>Someone who knows if you did it</h2>
+        <p class="sub">Pick a friend. They see whether you did what you said you would, and they hear about it when you don’t.</p>
+        <ul class="ticks">
+          <li><b>They see your week.</b> What’s done, what’s still to come and what was missed.</li>
+          <li><b>They’re told when you miss one,</b> with a short wrap-up every Sunday.</li>
+          <li><b>They cheer you on</b> with a reaction or a few words of their own.</li>
+          <li><b>Free for them.</b> It opens from a link; they don’t need iWill. Inviting a buddy is part of iWill Pro.</li>
+        </ul>
+      </div>
+      <div class="buddy-card" role="img" aria-label="What a buddy sees: Maya’s week, 9 of 10 done this week, with a cheer being sent">
+        <div class="bc-top"><span class="bc-avatar">M</span><div><b>Maya’s week</b><span>9 of 10 done this week</span></div></div>
+        <div class="bc-row"><span class="bc-dot ok">✓</span><div><b>Get out of bed</b><span>photo checked ✓</span></div></div>
+        <div class="bc-row"><span class="bc-dot ok">✓</span><div><b>Morning workout</b><span>photo checked ✓</span></div></div>
+        <div class="bc-row"><span class="bc-dot"></span><div><b>Read 10 pages</b><span>Coming up at 9:30 PM</span></div></div>
+        <div class="bc-cheers"><span>You got this</span><span class="on">Proud of you</span><span>🔥</span></div>
+        <div class="bc-sent">Your cheer has been sent to Maya</div>
+      </div>
     </div>
   </section>
 
   <section>
-    <h2>Built for people who mean it</h2>
+    <span class="eyebrow reveal">Why it works</span>
+    <h2 class="reveal">Built for people who mean it</h2>
     <ul class="points">
-      <li><b>An alarm for heavy sleepers</b><span>It doesn’t stop because you hit a button. It stops when you’re up and you’ve shown it.</span></li>
-      <li><b>Snooze once, not forever</b><span>A few minutes, then it’s back. “Later” stops being an option.</span></li>
-      <li><b>No reusing old photos</b><span>Proof comes from iWill’s own camera, taken right then.</span></li>
-      <li><b>Private by design</b><span>Your photo is checked and not kept. Your reminders stay on your phone.</span></li>
+      <li class="reveal"><b>An alarm for heavy sleepers</b><span>It doesn’t stop because you hit a button. It stops when you’re up and you’ve shown it.</span></li>
+      <li class="reveal"><b>Snooze once, not forever</b><span>A few minutes, then it’s back. “Later” stops being an option.</span></li>
+      <li class="reveal"><b>No reusing old photos</b><span>Proof comes from iWill’s own camera, taken right then.</span></li>
+      <li class="reveal"><b>It rings when your phone is locked</b><span>App closed, screen off: it still goes off, and it keeps going until you’ve shown it.</span></li>
+      <li class="reveal"><b>Rest days that keep your streak</b><span>With Pro, plan a day off ahead. Nothing rings, and your streak carries over.</span></li>
+      <li class="reveal"><b>Private by design</b><span>Your photo is checked and not kept. Your reminders stay on your phone.</span></li>
     </ul>
   </section>
 
+  <section id="pricing">
+    <span class="eyebrow reveal">Pricing</span>
+    <h2 class="reveal">Free to start. Pro when you want it all</h2>
+    <div class="tiers">
+      <div class="tier reveal"><h3>Free</h3><ul><li>Alarms for all your habits</li><li>Photo proof on one habit</li><li>This week’s progress and your streak</li></ul></div>
+      <div class="tier pro reveal"><h3>iWill Pro</h3><ul><li>Photo proof on every habit</li><li>Your full history, stats and patterns</li><li>Month calendars, heatmaps and monthly reports</li><li>Home Screen widget</li><li>Accountability buddy, free for them</li><li>Rest days, alarm sounds and colour themes</li></ul></div>
+    </div>
+    <div class="plans">
+      <div class="plan reveal"><h3>Monthly</h3><div class="price">$4.99 <small>a month</small></div><p>Starts with a free trial. Cancel any time.</p></div>
+      <div class="plan best reveal"><span class="tag">Best value</span><h3>Yearly</h3><div class="price">$29.99 <small>a year</small></div><p>That’s $2.50 a month. Starts with a free trial.</p></div>
+      <div class="plan reveal"><h3>Lifetime</h3><div class="price">$59.99 <small>once</small></div><p>Pay once and keep Pro for good. Nothing renews.</p></div>
+    </div>
+    <p class="fine">Prices in US dollars. The App Store and Google Play show the price in your currency.</p>
+  </section>
+
+  <section id="faq">
+    <span class="eyebrow reveal">FAQ</span>
+    <h2 class="reveal">Questions, answered</h2>
+    <div class="faq">
+      ${FAQ.map(([q, a]) => `<details class="reveal"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n      ')}
+    </div>
+  </section>
+
   <section>
-    <div class="cta">
+    <div class="cta reveal">
       <h2>Do the thing you said you would</h2>
       <p>Start with one small habit tomorrow morning.</p>
       ${badges(base, links)}
     </div>
   </section>
+</div>
 </main>
+<script>${MOTION}</script>
 ${footer(base)}`;
 }
 
@@ -215,6 +411,11 @@ const HOME_LD = JSON.stringify([
     publisher: { '@type': 'Organization', name: 'CayKen' },
   },
   { '@context': 'https://schema.org', '@type': 'WebSite', name: 'iWill', url: `https://${site.domain}/` },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  },
 ]).replace(/</g, '\\u003c');
 
 // Home page.
