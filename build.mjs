@@ -611,7 +611,7 @@ fs.writeFileSync(
     extra: `<link rel="canonical" href="${authorUrl}"><script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'ProfilePage', mainEntity: authorLd }).replace(/</g, '\\u003c')}</script>`,
   }) +
     `${topBar('../')}<main class="doc"><div class="author-head">${avatar('../', 72)}<div><h1>Hi, I'm ${esc(author.name)}</h1>${
-      author.role ? `<p class="post-meta">${esc(author.role[0].toUpperCase() + author.role.slice(1))}</p>` : ''
+      author.role ? `<p class="post-meta">${esc(author.role.startsWith('iWill') ? author.role : author.role[0].toUpperCase() + author.role.slice(1))}</p>` : ''
     }</div></div>${(author.bio ?? []).map((b) => `<p>${esc(b)}</p>`).join('')}${
       author.links?.length ? `<p>${author.links.map((l) => `<a href="${esc(l.url)}" rel="me noopener" target="_blank">${esc(l.label)}</a>`).join(' · ')}</p>` : ''
     }${posts.length ? `<div class="more"><h2>My latest posts</h2><ul class="posts">${posts.slice(0, 6).map((o) => postItem(o, '../blog/')).join('')}</ul></div>` : ''}</main>${footer('../')}`,
