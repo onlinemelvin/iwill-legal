@@ -112,10 +112,12 @@ const GA4 = /^G-[A-Z0-9]{4,20}$/.test(site.ga4 ?? '')
   ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${site.ga4}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${site.ga4}');</script>`
   : '';
 
-function head({ title, description, base, noindex = false, extra = '', analytics = true }) {
+// path: the page's address after the domain ('' for home, 'privacy/'); gives it a canonical link and og:url.
+function head({ title, description, base, noindex = false, extra = '', analytics = true, path }) {
+  const url = path === undefined ? '' : `https://${site.domain}/${path}`;
   return `<!doctype html>
 <html lang="en"${site.playLive ? '' : ' class="play-soon"'}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(title)}</title>
+<title>${esc(title)}</title>${url ? `<link rel="canonical" href="${url}"><meta property="og:url" content="${url}">` : ''}
 <meta name="description" content="${esc(description)}">
 ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<meta name="apple-itunes-app" content="app-id=${site.appStoreId}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}">
@@ -190,11 +192,41 @@ ${footer(base)}`;
 }
 
 const DESCRIPTION = 'iWill is the alarm that keeps ringing until you take a photo that proves you did it: get out of bed, work out, drink water.';
+// The home page's search snippet: says "habit tracker" and "accountability", what people search for.
+const HOME_DESCRIPTION =
+  'iWill is a habit tracker and alarm that keeps ringing until a photo proves you did it. Add an accountability buddy. Free on iPhone and Android.';
+
+// Tells Google what the site is about: the app on both stores, and who makes it. No ratings here:
+// Google only accepts ratings collected on the page itself.
+const HOME_LD = JSON.stringify([
+  {
+    '@context': 'https://schema.org',
+    '@type': 'MobileApplication',
+    name: 'iWill: Habit & Accountability',
+    alternateName: 'iWill',
+    description: HOME_DESCRIPTION,
+    url: `https://${site.domain}/`,
+    image: `https://${site.domain}/assets/logo.png`,
+    screenshot: ['alarm', 'home', 'camera', 'proof'].map((s) => `https://${site.domain}/assets/${s}.jpg`),
+    operatingSystem: 'iOS, Android',
+    applicationCategory: 'LifestyleApplication',
+    installUrl: [`https://apps.apple.com/app/id${site.appStoreId}`, `https://play.google.com/store/apps/details?id=${site.playPackage}`],
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    publisher: { '@type': 'Organization', name: 'CayKen' },
+  },
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: 'iWill', url: `https://${site.domain}/` },
+]).replace(/</g, '\\u003c');
 
 // Home page.
 fs.writeFileSync(
   'index.html',
-  head({ title: 'iWill: the alarm that won’t stop until you do it', description: DESCRIPTION, base: './' }) +
+  head({
+    title: 'iWill: Habit tracker & alarm that won’t stop until you do it',
+    description: HOME_DESCRIPTION,
+    base: './',
+    path: '',
+    extra: `<script type="application/ld+json">${HOME_LD}</script>`,
+  }) +
     landing({ base: './', links: { apple: appStoreUrl('website'), play: playUrl('website', 'web', 'home') } }),
 );
 
@@ -291,7 +323,7 @@ for (const [slug, title, file] of haveLegal ? legal : []) {
   fs.mkdirSync(slug, { recursive: true });
   fs.writeFileSync(
     `${slug}/index.html`,
-    head({ title: `${title} · iWill`, description: `${title} for iWill.`, base: '../' }) +
+    head({ title: `${title} · iWill`, description: `${title} for iWill.`, base: '../', path: `${slug}/` }) +
       `${topBar('../')}<main class="doc">${marked.parse(md)}</main>${footer('../')}`,
   );
 }
