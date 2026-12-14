@@ -176,6 +176,14 @@ const GA4 = /^G-[A-Z0-9]{4,20}$/.test(site.ga4 ?? '')
   ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${site.ga4}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${site.ga4}');</script>`
   : '';
 
+// PostHog, in its own website project (never the app's: the admin counts anyone with an event as an
+// app user): set "posthog": { "key": "phc_…", "host": "https://us.i.posthog.com" } in site.json.
+// Cookieless (memory persistence), no recordings, no autocapture: page views, time on page, where
+// visitors came from, and store_click {store, page} when an App Store or Google Play link is tapped.
+const PH = /^phc_[A-Za-z0-9]{20,}$/.test(site.posthog?.key ?? '')
+  ? `<script>!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},o="init capture register get_distinct_id opt_out_capturing".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);posthog.init(${JSON.stringify(site.posthog.key)},{api_host:${JSON.stringify(site.posthog.host || 'https://us.i.posthog.com')},persistence:'memory',person_profiles:'identified_only',autocapture:false,disable_session_recording:true,capture_pageview:true,capture_pageleave:true});document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var s=/apps\\.apple\\.com/.test(a.href)?'app_store':/play\\.google\\.com/.test(a.href)?'google_play':'';if(s)posthog.capture('store_click',{store:s,page:location.pathname})},true);</script>`
+  : '';
+
 // path: the page's address after the domain ('' for home, 'privacy/'); gives it a canonical link and og:url.
 function head({ title, description, base, noindex = false, extra = '', analytics = true, path }) {
   const url = path === undefined ? '' : `https://${site.domain}/${path}`;
@@ -189,7 +197,7 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<meta name="apple-it
 <meta name="theme-color" content="#F4FBF9">
 <link rel="icon" type="image/png" href="${base}assets/favicon.png"><link rel="apple-touch-icon" href="${base}assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
-<script>${DEVICE}</script>${analytics ? GA4 : ''}${extra}
+<script>${DEVICE}</script>${analytics ? GA4 + PH : ''}${extra}
 <style>${STYLE}</style></head><body>`;
 }
 
