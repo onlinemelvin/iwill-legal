@@ -44,7 +44,7 @@ My take: if a softer, brighter morning makes you happier, buy one. Just don't ex
 
 Solving a few math problems at 6:30 really does drag you out of the fog a little. It's hard to stay asleep while doing long division.
 
-It's also very easy to do it lying down, then put the phone face down and sink back in. If your problem is drifting off again after the alarm, a puzzle only adds a step before the same ending.
+It's also very easy to do it lying down, then put the phone face down and sink back in. If your problem is drifting off again after the alarm, a puzzle only adds a step before the same ending. (If that sounds like your mornings with Alarmy, here's [what to try instead](/blog/alarmy-alternative/).)
 
 ## Scan alarms: great until you outsmart them
 
