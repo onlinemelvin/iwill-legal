@@ -3,10 +3,24 @@ title: "Why you keep hitting snooze (and how to stop)"
 description: "Snoozing isn't laziness. It's a deal your half-asleep brain makes every morning. Here's why it happens and five ways to break the habit for good."
 date: 2026-12-03
 keyword: "why do i keep snoozing"
+topic: "Mornings"
+kicker: "The *nine more minutes* deal"
+screen: "alarm.jpg"
+updated: "2026-12-14"
 ---
 You set the alarm for 6:30 with every intention of getting up. At 6:30, a different version of you makes a different decision. Then again at 6:39. And 6:48.
 
 Hitting snooze isn't a character flaw. It's a very predictable deal your brain makes when it's half awake, and once you see how the deal works, it gets much easier to stop. You're also in big company: in a 2025 analysis of sleep data from more than 21,000 people, [more than half of all sleep sessions ended with a snooze alarm](https://news.massgeneralbrigham.org/en/dont-hit-snooze-on-new-research-about-waking-up-each-morning), and around 45% of people hit snooze on more than 80% of mornings.
+
+> **The short answer:** You snooze because a half-awake brain gets the final vote, and snooze costs nothing in the moment. Make it cost something: put the alarm out of reach, set one alarm for the real time, and decide the night before on one small thing to do when it rings.
+
+```fig-stats
+title: You're in big company
+55%+ | of sleep sessions ended with a snooze alarm, in data from more than 21,000 people
+45% | of people hit snooze on more than 80% of mornings
+15–60 min | how long sleep inertia, the morning grogginess, can last
+source: [Mass General Brigham](https://news.massgeneralbrigham.org/en/dont-hit-snooze-on-new-research-about-waking-up-each-morning); [Sleep Foundation](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia)
+```
 
 ## Why the deal keeps winning
 
@@ -17,6 +31,15 @@ Hitting snooze isn't a character flaw. It's a very predictable deal your brain m
 **Snooze costs nothing in the moment.** One tap and the noise stops. No effort, no consequence you can feel right then. Anything that easy and that rewarding gets repeated.
 
 **You're tired.** This one is boring and often true. When Stockholm University asked 1,732 people why they snooze, [the most common answer](https://www.su.se/english/news/articles/2023-10-23-you-dont-lose-if-you-snooze) was simply being too tired to get up when the alarm went off. A University of Notre Dame study found [night owls snoozed more](https://www.sciencedaily.com/releases/2022/10/221017174902.htm) and were more tired in general. If your body would happily stay up until 1 a.m., a 6:30 alarm is picking a fight with your biology.
+
+```fig-flow
+title: The deal your half-asleep brain makes
+alarm | The alarm rings | Evening-you set it with a plan.
+brain | A groggy brain decides | Sleep inertia is still in charge.
+tap | One tap, no cost | The noise stops right away.
+bed | Nine more minutes | Light, broken sleep.
+loop: ...and again at 6:39, and at 6:48
+```
 
 **The first alarm stops meaning anything.** If you always snooze twice, the first alarm becomes a rehearsal. Then you start setting it earlier to land on the time you actually wanted, and the rehearsal gets longer.
 
@@ -52,10 +75,14 @@ Snooze wins because the bed feels good. So give the first ten minutes of being u
 
 Fill this in tonight and stick it next to the alarm:
 
-- Tomorrow my one alarm is at **____**.
-- It lives **____** (somewhere I have to walk to).
-- When it rings, I will **____** (one small, physical thing).
-- Then I get **____**.
+```fig-note
+title: Your new deal
+Tomorrow my one alarm is at ____.
+It lives ____ (somewhere I have to walk to).
+When it rings, I will ____ (one small, physical thing).
+Then I get ____.
+caption: Copy it onto a real sticky note. Writing it by hand is part of the deal.
+```
 
 A filled-in version might read: 6:45, on the dresser by the door, open the curtains and fill the kettle, then the first coffee by the window. Write it in the evening, when you're the version of you that makes good plans.
 

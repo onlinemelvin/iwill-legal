@@ -3,12 +3,18 @@ title: "Drink water reminder app: reminders that actually work"
 description: "Water reminders you swipe away don't help. How much to drink, what to look for in a drink water reminder app, and a 4-bottle schedule you can copy tomorrow."
 date: 2026-12-01
 keyword: "drink water reminder app"
+topic: "Habits"
+kicker: "Two reminders. *Four bottles.*"
+screen: "progress-poster.jpg"
+updated: "2026-12-14"
 ---
 You set a water reminder. It buzzed at 10:00, you swiped it away while answering an email, and at 4 p.m. you realized your whole day's intake was one coffee and half a smoothie.
 
 I know this one well. I used to set a lot of reminders to drink water consistently. Ironically, I used to just snooze the alarms consistently as well, without drinking water.
 
 That's not a willpower problem. Most water reminders are set up to fail: too many of them, at moments when there's no water in reach, and cleared with a single tap. This post is the practical fix: how much you actually need, what a drink water reminder app should do for you, and a schedule you can copy tonight.
+
+> **The short answer:** From drinks, most healthy adults need roughly 9 cups a day (women) to 13 (men), more in heat or when active. Instead of hourly pings, set two reminders you can't swipe away, at 11 a.m. and 4 p.m., and let breakfast, lunch and dinner cue the other refills.
 
 ## How much water do you actually need?
 
@@ -55,6 +61,18 @@ Here's what that looks like on a typical day that starts around 7 a.m.:
 | 3 | When you get back from lunch | 4:00 p.m. | Yes, at 4:00 |
 | 4 | When you sit down to dinner | 8:00 p.m. | No: dinner is the cue |
 
+```fig-timeline
+title: The 4-bottle day: 4 × 20 oz = 80 oz, or 10 cups
+7:00 | meal | Breakfast: fill bottle 1
+11:00 | bell | Reminder: bottle 1 empty, then fill bottle 2 | strong
+Lunch | meal | Finish bottle 2 by the end of lunch, fill bottle 3 when you're back
+4:00 | bell | Reminder: bottle 3 empty | strong
+Dinner | meal | Fill bottle 4 when you sit down
+8:00 | moon | Bottle 4 done. Nothing more until bed
+caption: Only the two bells are reminders. Meals you already eat cue the other two refills.
+source: [Harvard Nutrition Source](https://nutritionsource.hsph.harvard.edu/water/)
+```
+
 Only two reminders. The other two refills hang on things you already do every day, so you don't need a phone to tell you. The reminders sit at the two points where the day usually swallows your water: late morning and mid-afternoon.
 
 Finishing by 8 leaves a gap before bed, which most of us prefer to a 2 a.m. bathroom trip.
@@ -69,6 +87,12 @@ Two quick adjustments:
 Time to be upfront: we make iWill, an alarm app that keeps ringing until you take a photo of the thing you said you'd do. Tapping “done” doesn't count. We built it that way because of the snoozing I owned up to at the top: a reminder you can clear with one tap is far too easy to clear while thinking “in a minute.” (The longer version of that argument: [why a habit tracker should ask for proof](/blog/habit-tracker-that-asks-for-proof/).)
 
 For water, the photo is your empty bottle. Set iWill alarms for 11:00 and 4:00. When one rings, either the bottle's already empty (snap it, done) or it isn't, and now you have a real choice to make instead of a swipe.
+
+```fig-phones
+/assets/alarm.jpg | It rings like a real alarm | iWill's alarm screen ringing at 6:30
+/assets/camera.jpg | Snap the proof | iWill's camera asking for a photo of the task
+/assets/proof.jpg | Checked, and the ringing stops | iWill confirming the task is done
+```
 
 You don't need our app for this to work, though. Any reminder you can't dismiss without acting beats twelve you can. Even a sticky note on your laptop that says “bottle empty by 11?” is better than an hourly ping.
 

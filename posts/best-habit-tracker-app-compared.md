@@ -3,6 +3,10 @@ title: "The best habit tracker apps, honestly compared"
 description: "Seven habit tracker apps compared honestly: prices, platforms, how you log a habit, and which one fits the way you usually quit. From the makers of iWill."
 date: 2026-12-11
 keyword: "best habit tracker app"
+topic: "Habit tracking"
+kicker: "Pick the one that fits how you *quit*"
+screen: "home.jpg"
+updated: "2026-12-14"
 ---
 Full disclosure before anything else: we make iWill, one of the apps on this list. So I'll also tell you where it's the wrong pick. That's the only way a comparison written by an app maker is worth your time.
 
@@ -10,9 +14,20 @@ Here's the short version. There's no single best habit tracker app. There's the 
 
 So this guide compares seven apps by what they're genuinely good at, then helps you match one to your own quitting pattern.
 
+> **The short answer:** There's no single best habit tracker, only the best one for how you tend to quit. Streaks if you want polish on Apple devices, Habitica if you get bored, Loop for free and private, Habitify or Way of Life for charts, Finch for gentle self-care, and iWill if you keep tapping "done" without doing it.
+
 ## Does tracking a habit even help?
 
 Yes, with a catch. A 2016 meta-analysis in *Psychological Bulletin* pooled 138 experiments with almost 20,000 people and found that getting people to monitor their progress helped them reach their goals ([Harkin and colleagues](https://eprints.whiterose.ac.uk/91437/)). The effect was bigger when progress was physically recorded, and bigger when it was reported or made public.
+
+```fig-steps
+title: What made progress monitoring work better
+Noticing it | "I think I've been pretty good."
+Recording it | Physically written down or logged: a bigger effect.
+Showing someone | Reported or made public: also a bigger effect.
+caption: The steps show the direction of the findings, not their exact sizes.
+source: [Harkin et al., *Psychological Bulletin*](https://eprints.whiterose.ac.uk/91437/)
+```
 
 Keep that second detail in mind. A checkbox that only you ever see is the weakest version of monitoring.
 
@@ -65,6 +80,12 @@ The trade-off is that it's light on tracking and stats, and some people end up c
 ## iWill: when you can't trust your own checkbox
 
 Here's where we come in. Almost every app above takes your word for it. iWill doesn't. It rings like a real alarm at the time you set, and it keeps ringing until you take a photo that proves you did the thing: the glass of water, the made bed, the open textbook. Tapping "done" doesn't count. If you want a person in the loop too, you can invite an accountability buddy who hears about your misses and gets a weekly wrap-up (they don't need the app, and they never see your photos). More on that in [what an accountability app should actually do](/blog/accountability-app/).
+
+```fig-phones
+/assets/home.jpg | Today's reminders | iWill's Today screen with the day's reminders and streak
+/assets/camera.jpg | Prove it with a photo | iWill's camera asking for a photo of the task
+/assets/progress-poster.jpg | An honest month | iWill's monthly calendar for one habit
+```
 
 The idea came from my own struggle to drink water. I tried different apps that had reminders, but I kept snoozing them. (That story, and the fix, is in [the drink water reminder post](/blog/drink-water-reminder-app/).)
 

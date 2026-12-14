@@ -16,6 +16,7 @@
 // - Legal pages come from D:/iwill/docs/legal/*.md (the source of truth).
 import fs from 'fs';
 import { marked } from 'marked';
+import { renderPost, withToc, FIGURE_CSS } from './blog-figures.mjs';
 
 const site = JSON.parse(fs.readFileSync('site.json', 'utf8'));
 const creators = JSON.parse(fs.readFileSync('creators.json', 'utf8'));
@@ -185,7 +186,7 @@ const PH = /^phc_[A-Za-z0-9]{20,}$/.test(site.posthog?.key ?? '')
   : '';
 
 // path: the page's address after the domain ('' for home, 'privacy/'); gives it a canonical link and og:url.
-function head({ title, description, base, noindex = false, extra = '', analytics = true, path }) {
+function head({ title, description, base, noindex = false, extra = '', analytics = true, path, image = 'assets/share.jpg', type = 'website', blog = false }) {
   const url = path === undefined ? '' : `https://${site.domain}/${path}`;
   return `<!doctype html>
 <html lang="en"${site.playLive ? '' : ' class="play-soon"'}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -193,12 +194,12 @@ function head({ title, description, base, noindex = false, extra = '', analytics
 <meta name="description" content="${esc(description)}">
 ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<meta name="apple-itunes-app" content="app-id=${site.appStoreId}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}">
-<meta property="og:image" content="https://${site.domain}/assets/share.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://${site.domain}/${image}"><meta property="og:type" content="${type}"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F4FBF9">
 <link rel="icon" type="image/png" href="${base}assets/favicon.png"><link rel="apple-touch-icon" href="${base}assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
 <script>${DEVICE}</script>${analytics ? GA4 + PH : ''}${extra}
-<style>${STYLE}</style></head><body>`;
+<style>${STYLE}${blog ? FIGURE_CSS : ''}</style></head><body>`;
 }
 
 function topBar(base) {
@@ -556,8 +557,11 @@ function readPost(file) {
   if (!/^[a-z0-9-]{3,80}$/.test(slug)) throw new Error(`posts/${file}: the file name must be lowercase letters, digits and dashes`);
   for (const k of ['title', 'description', 'date']) if (!data[k]) throw new Error(`posts/${file}: no ${k}`);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(data.date)) throw new Error(`posts/${file}: date must be YYYY-MM-DD`);
-  const words = m[2].split(/\s+/).length;
-  return { slug, ...data, body: m[2], minutes: Math.max(2, Math.round(words / 220)) };
+  if (data.updated && !/^\d{4}-\d{2}-\d{2}$/.test(data.updated)) throw new Error(`posts/${file}: updated must be YYYY-MM-DD`);
+  const words = m[2].replace(/```fig-[\s\S]*?```/g, ' ').split(/\s+/).length;
+  // Cover: assets/blog/<slug>.jpg (made by `node covers.mjs`), else the site's share image.
+  const cover = fs.existsSync(`assets/blog/${slug}.jpg`) ? `assets/blog/${slug}.jpg` : null;
+  return { slug, ...data, cover, body: m[2], minutes: Math.max(2, Math.round(words / 220)) };
 }
 const posts = (fs.existsSync('posts') ? fs.readdirSync('posts').filter((f) => f.endsWith('.md')) : [])
   .map(readPost)
@@ -580,32 +584,58 @@ const byline = (base) =>
   `<div class="byline">${avatar(base, 36)}<span>By <a href="${base}about/">${esc(author.name)}</a>${author.role ? `, ${esc(author.role)}` : ''}</span></div>`;
 const longDate = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const postItem = (p, base) => `<li><a href="${base}${p.slug}/"><b>${esc(p.title)}</b><span>${esc(p.description)}</span></a></li>`;
+// base: the way from this page to the site root; to: from this page to /blog/.
+const coverImg = (p, base, eager) =>
+  `<img src="${base}${p.cover ?? 'assets/share.jpg'}" alt="" width="1200" height="630"${eager ? '' : ' loading="lazy"'}>`;
+const postCard = (p, base, to) =>
+  `<li><a class="card" href="${to}${p.slug}/">${coverImg(p, base)}<div>${p.topic ? `<em>${esc(p.topic)}</em>` : ''}<b>${esc(p.title)}</b><span>${esc(p.description)}</span></div></a></li>`;
 
 fs.mkdirSync('blog', { recursive: true });
 for (const p of posts) {
   const url = `https://${site.domain}/blog/${p.slug}/`;
-  const jsonld = JSON.stringify({
-    '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description,
-    datePublished: p.date, mainEntityOfPage: url, image: `https://${site.domain}/assets/share.jpg`,
-    author: authorLd, publisher: { '@type': 'Organization', name: 'iWill', url: `https://${site.domain}/` },
-  }).replace(/</g, '\\u003c');
-  const extra = `<link rel="canonical" href="${url}"><script type="application/ld+json">${jsonld}</script>`;
-  const others = posts.filter((o) => o.slug !== p.slug).slice(0, 3);
+  const image = p.cover ?? 'assets/share.jpg';
+  const jsonld = JSON.stringify([
+    {
+      '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description,
+      datePublished: p.date, dateModified: p.updated ?? p.date, mainEntityOfPage: url, image: `https://${site.domain}/${image}`,
+      keywords: p.keyword || undefined,
+      author: authorLd, publisher: { '@type': 'Organization', name: 'iWill', url: `https://${site.domain}/`, logo: { '@type': 'ImageObject', url: `https://${site.domain}/assets/logo.png` } },
+    },
+    {
+      '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Blog', item: `https://${site.domain}/blog/` },
+        { '@type': 'ListItem', position: 2, name: p.title, item: url },
+      ],
+    },
+  ]).replace(/</g, '\\u003c');
+  const extra = `<link rel="canonical" href="${url}"><meta property="og:url" content="${url}"><meta property="article:published_time" content="${p.date}"><script type="application/ld+json">${jsonld}</script>`;
+  // Related posts: ones this post links to first, then the newest others.
+  const linked = posts.filter((o) => o.slug !== p.slug && p.body.includes(`/blog/${o.slug}/`));
+  const others = [...linked, ...posts.filter((o) => o.slug !== p.slug && !linked.includes(o))].slice(0, 2);
   const links = { apple: appStoreUrl(`blog-${p.slug}`), play: playUrl('blog', 'web', p.slug) };
+  const { html, toc } = renderPost(p.body);
+  const meta = `${longDate(p.date)}${p.updated && p.updated !== p.date ? ` · Updated ${longDate(p.updated)}` : ''} · ${p.minutes} min read`;
   fs.mkdirSync(`blog/${p.slug}`, { recursive: true });
   fs.writeFileSync(
     `blog/${p.slug}/index.html`,
-    head({ title: `${p.title} · iWill`, description: p.description, base: '../../', extra }) +
-      `${topBar('../../')}<main class="doc"><p class="post-meta">${longDate(p.date)} · ${p.minutes} min read</p><h1>${esc(p.title)}</h1>${byline('../../')}${marked.parse(p.body)}
+    head({ title: `${p.title} · iWill`, description: p.description, base: '../../', extra, image, type: 'article', blog: true }) +
+      `${topBar('../../')}<main class="doc post"><p class="crumbs"><a href="../">Blog</a>${p.topic ? ` · ${esc(p.topic)}` : ''}</p><h1>${esc(p.title)}</h1><p class="post-meta">${meta}</p>${byline('../../')}${
+        p.cover ? `<div class="cover">${coverImg(p, '../../', true)}</div>` : ''
+      }${withToc(html, toc)}
 <div class="post-cta"><h2>The alarm that won’t stop until you do it</h2><p>iWill keeps ringing until you take a photo that proves you did it. Free to use.</p>${badges('../../', links)}</div>
-${others.length ? `<div class="more"><h2>More from the blog</h2><ul class="posts">${others.map((o) => postItem(o, '../')).join('')}</ul></div>` : ''}</main>${footer('../../')}`,
+${others.length ? `<div class="more"><h2>Read next</h2><ul class="grid-posts">${others.map((o) => postCard(o, '../../', '../')).join('')}</ul></div>` : ''}</main>${footer('../../')}`,
   );
 }
 fs.writeFileSync(
   'blog/index.html',
-  head({ title: 'The iWill blog: waking up, habits and doing what you said', description: 'Practical ideas for getting out of bed, building habits that stick and keeping promises to yourself, from the makers of iWill.', base: '../', extra: `<link rel="canonical" href="https://${site.domain}/blog/">` }) +
+  head({ title: 'The iWill blog: waking up, habits and doing what you said', description: 'Practical ideas for getting out of bed, building habits that stick and keeping promises to yourself, from the makers of iWill.', base: '../', extra: `<link rel="canonical" href="https://${site.domain}/blog/">`, blog: true }) +
     `${topBar('../')}<main class="blog"><span class="eyebrow">The iWill blog</span><h1>Do the thing you said you would</h1><p class="lede">Waking up, building habits and keeping promises to yourself.</p>${
-      posts.length ? `<ul class="posts">${posts.map((p) => postItem(p, '')).join('')}</ul>` : '<p class="lede">The first posts are on their way.</p>'
+      posts.length
+        ? `<a class="feat" href="${posts[0].slug}/">${coverImg(posts[0], '../', true)}<div><em>${esc(posts[0].topic || 'Latest')}</em><b>${esc(posts[0].title)}</b><span>${esc(posts[0].description)}</span></div></a>${
+            posts.length > 1 ? `<ul class="grid-posts">${posts.slice(1).map((p) => postCard(p, '../', '')).join('')}</ul>` : ''
+          }`
+        : '<p class="lede">The first posts are on their way.</p>'
     }</main>${footer('../')}`,
 );
 // The author's page.

@@ -3,12 +3,18 @@ title: "What an accountability app should actually do"
 description: "Most accountability apps are a checklist with a guilt trip. Here's what one should actually do, what the research says, and a 5-question test for your app."
 date: 2026-12-10
 keyword: "accountability app"
+topic: "Accountability"
+kicker: "Someone, or something, *checks*"
+screen: "proof.jpg"
+updated: "2026-12-14"
 ---
 A lot of so-called accountability apps are a to-do list with a guilt trip. You set a goal, you tap a checkbox, a little flame grows. On the day you don't feel like it, you tap the checkbox anyway. Or you don't open the app at all, and nobody ever finds out.
 
 That isn't accountability. Accountability means someone, or something, is going to check, and you know it ahead of time.
 
 So before you download anything, here's what an accountability app should actually do, what the research says about why, and a five-question test you can run on any app already on your phone. Yes, ours included.
+
+> **The short answer:** A real accountability app makes your progress visible and makes skipping a little uncomfortable. Test yours with five questions: does "done" cost anything, does it keep going when you ignore it, does it show up at the moment of the task, is anyone on the other side, and does it survive a bad week?
 
 ## Where we're coming from
 
@@ -25,6 +31,13 @@ Two findings shape everything below.
 **Tracking helps, and it helps more when it's on the record.** A 2016 review in *Psychological Bulletin* pooled 138 studies with almost 20,000 people. Getting people to monitor their progress helped them reach their goals, and the effect was bigger when the progress was physically recorded or reported to someone else ([Harkin and colleagues](https://eprints.whiterose.ac.uk/87431/)). Writing it down beats thinking it. Showing someone beats writing it down.
 
 **A witness helps, partly because you'd be embarrassed to bail.** In a field experiment published in *Management Science* in 2024, researchers paired gym-goers with a friend. The people who only earned their small reward when they went together increased their gym visits by 35% ([Berkeley Haas](https://newsroom.haas.berkeley.edu/research/friends-with-health-benefits-how-the-buddy-system-pays-off-when-pursuing-goals/)). Co-author Rachel Gershon described two kinds of accountability at work: people felt responsible for their friend getting the reward, and they worried their friend "would think less of them if they didn't follow through."
+
+```fig-stats
+title: Two findings behind this post
+138 studies | about 20,000 people: monitoring progress helped people reach goals, more so when it was recorded or shared
++35% | gym visits when friends only earned a reward by going together
+source: [Harkin and colleagues](https://eprints.whiterose.ac.uk/87431/); [Berkeley Haas](https://newsroom.haas.berkeley.edu/research/friends-with-health-benefits-how-the-buddy-system-pays-off-when-pursuing-goals/)
+```
 
 Put those together and you get a simple standard. A good accountability tool makes your progress visible, and it makes skipping slightly uncomfortable.
 
@@ -82,6 +95,16 @@ One of our early testers used it for a month and told us it made them a better p
 ## Do this today
 
 Run the five questions on the app you already use. Score it out of five. (Shopping for a new one? Here are [seven habit tracker apps, honestly compared](/blog/best-habit-tracker-app-compared/).)
+
+```fig-checklist
+title: Score your app
+Does "done" cost anything? | More than one tap.
+Does it keep going when you ignore it? | Not a banner you swipe away.
+Does it show up at the moment of the task? | 6:40 a.m., not Sunday night.
+Is anything on the other side? | A person, a photo, a record you can't quietly edit.
+Does it survive a bad week? | One miss shouldn't make you quit.
+score: Score: ___ / 5
+```
 
 If it fails questions 1 and 2, don't delete it. Pick one habit, the one you fudge most, and give it a real witness today. Text a friend a photo when it's done, or set an alarm that wants the photo itself.
 

@@ -49,4 +49,13 @@ Posts are written and approved in the content dashboard (admin.cayken.io); the c
 
 - Repo secrets: `MARKETING_API_URL` (iWill's `/functions/v1/marketing-api`) and `MARKETING_API_KEY` (in `D:\iwill-keys\marketing.env`). Without them the workflow still builds but pulls nothing.
 - A post dated in the future stays hidden until its day (`date` in the front matter).
+### Pictures, figures and structure in posts
+
+- **Cover**: `assets/blog/<slug>.jpg` (1200×630) is the share picture, the picture at the top of the post and on the blog's cards. Make it with `node covers.mjs` (this Windows machine: headless Edge + ffmpeg), from the post's front matter: `kicker` (the big words, `*word*` gets the yellow highlight), `topic` (the pill, also shown above the title and on cards) and `screen` (an app screen in `assets/`, e.g. `alarm.jpg`). Commit the jpg. A post without one uses `assets/share.jpg`.
+- **Short answer**: a blockquote that starts with bold text (`> **The short answer:** …`) becomes a mint callout. Put one after the intro.
+- **In this post**: made from the H2s when a post has 4 or more.
+- **Figures**: fenced blocks ```fig-<kind>``` (bars, range, timeline, flow, columns, matrix, stats, steps, phones, note, checklist, month), plain HTML and CSS that follow dark mode and phone widths. The format of each is at the top of `blog-figures.mjs`; the posts in `posts/` have one of each to copy. Only chart numbers the post itself cites, with a `source:`.
+- **updated**: `updated: YYYY-MM-DD` in the front matter shows "Updated …" and sets dateModified for Google.
+- Posts written in the content bank (admin.cayken.io) can use all of this too, as long as the body keeps the fig blocks. While the Daily build has no MARKETING_API secrets, `posts/` is the source.
+
 - Google Analytics 4: set `"ga4": "G-..."` in `site.json`.

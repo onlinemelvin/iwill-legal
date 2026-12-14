@@ -3,12 +3,18 @@ title: "Alarmy alternative: when you've learned to beat the mission"
 description: "Looking for an Alarmy alternative? An honest look at why mission alarms stop working for some heavy sleepers, what to try instead, and when Alarmy is still the better pick."
 date: 2026-12-14
 keyword: "alarmy alternative"
+topic: "Mornings"
+kicker: "When you can beat the *mission* half asleep"
+screen: "camera.jpg"
+updated: "2026-12-14"
 ---
 Alarmy is the biggest name in alarms that make you do something before they'll stop. It has over 250,000 ratings on the App Store, averaging 4.8, and for a lot of people it works. You solve the math, shake the phone or do the squats, and by the end you're awake.
 
 If you're reading this, it probably stopped working for you. Maybe you can now do the math with your eyes half closed. Maybe you found a way around it. Over in r/GetOutOfBed, one person titled their post ["Apparently I'm a maths genius at 7am. Still can't get out of bed."](https://www.reddit.com/r/GetOutOfBed/comments/1xfz1an/) and another asked ["Found a workaround to Alarmy, what do I do now?"](https://www.reddit.com/r/GetOutOfBed/comments/1yenguk/)
 
 That isn't a flaw in one app. It's how mission alarms in general can fail, and knowing why makes it much easier to pick what to try next.
+
+> **The short answer:** Mission alarms can stop working once the task becomes automatic: sleepy you finishes the math or the shake and falls back asleep. Choose an off switch that's hard to do on autopilot and ends with you out of the bedroom.
 
 ## Why mission alarms stop working
 
@@ -33,6 +39,16 @@ So when you look for an alternative, two questions matter more than the feature 
 | Photo of the task done, checked by AI (iWill) | A photo that shows you up and doing the thing | Depends on what you pick | Harder, because the photo has to show something real |
 | A person | A call, a knock, a check-in | Usually | They notice if you fake it |
 
+```fig-matrix
+title: The two questions, mapped
+x: Does it end with you out of the bedroom?
+y: Hard to do on autopilot?
+no-no | Mission alarm: math, memory, shake, squats | Wakes you up, often still by the bed
+yes-no | Scan-a-code; Matching a photo you took in advance | Works until sleepy you moves the code or the shot becomes routine
+yes-yes | Photo of the task done, checked by AI; A person who checks | Pick a task outside the bedroom
+caption: Our reading of the table above. Where each approach lands depends on how you set it up.
+```
+
 These are approaches, not a ranking of apps. Alarmy itself has a photo mission, and plenty of apps mix several of these. The point is to choose an off switch that sleepy you can't run on autopilot.
 
 ## The cheap fix, before any app
@@ -50,6 +66,12 @@ If that alone works, you don't need a new app. If you walk straight back to bed,
 Disclosure: we make iWill, so take this section with that in mind.
 
 iWill came from the same frustration. Instead of a mission, the alarm keeps ringing until you send a photo that shows the task actually done, and an AI checks that photo. For waking up, the photo might be you at the bathroom sink, the kitchen with the lights on, or the view from your front door. You choose the task when you set the alarm.
+
+```fig-phones
+/assets/alarm.jpg | It keeps ringing | iWill's alarm screen: get out of bed, photo check
+/assets/camera.jpg | Photo from iWill's own camera | iWill's camera asking for a photo of the task
+/assets/proof.jpg | AI checks the scene | iWill confirming the task is done
+```
 
 What's different from matching a photo you took in advance:
 

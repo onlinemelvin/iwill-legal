@@ -3,12 +3,18 @@ title: "The habit tracker that asks for proof"
 description: "Habit trackers work because tracking works, but a tap-to-tick box is easy to fool. Here's what the research really says, and why photo proof beats promises."
 date: 2026-12-07
 keyword: "habit tracker"
+topic: "Habit tracking"
+kicker: "A tick is a promise. A *photo* is proof."
+screen: "camera.jpg"
+updated: "2026-12-14"
 ---
 You know the move. It's 7:40 a.m., you open your habit tracker, and you tick "read 10 pages" because you're definitely going to read at lunch. Lunch happens. Reading doesn't. The tick stays.
 
 Nobody saw it. Nobody's checking. And the streak looks gorgeous.
 
 This post is about that little tick: why tracking habits works, why a tap-to-tick tracker is so easy to fool yourself with, and what to use instead.
+
+> **The short answer:** Tracking works: a review of 138 studies found that monitoring your progress helps you reach goals, especially when it's recorded and shared. But a tap costs nothing, and people overreport what they do. A photo of the finished task keeps the record honest.
 
 ## Tracking works (this part is real)
 
@@ -20,6 +26,15 @@ The effect was moderate. (If you like numbers, d = 0.40. If you don't: a real nu
 
 1. Monitoring helped more when the information was **physically recorded**, not just noticed.
 2. It helped more when progress was **reported to someone or made public**.
+
+```fig-steps
+title: What made progress monitoring work better
+Noticing it | "I think I've been pretty good."
+Recording it | Physically written down or logged: a bigger effect.
+Showing someone | Reported or made public: also a bigger effect.
+caption: Overall effect d = 0.40, from 138 studies with nearly 20,000 people. The steps show the direction of the findings, not their exact sizes.
+source: [Harkin et al., *Psychological Bulletin*](https://eprints.whiterose.ac.uk/id/eprint/87431/)
+```
 
 So a tracker does something useful. It turns "I think I've been pretty good" into a record. As long as the record is true.
 
@@ -45,6 +60,12 @@ A tick says "I intend to be someone who does this." A photo says "here it is."
 - **It's physical.** Physically recording progress made monitoring more effective in the Harkin analysis, and a photo is as physical as a phone record gets.
 - **A miss stays a miss.** A day with no photo is information. A fake tick is noise, and enough noise makes the whole record worthless.
 - **You can share it.** Reporting progress to someone was linked to bigger effects, and "look, I did it" lands better with a picture. (We go deeper on the witness part in [what an accountability app should actually do](/blog/accountability-app/).)
+
+```fig-columns
+title: A tap and a photo, side by side
+tap | A tap | Can happen before the task; Same thumb movement whether you did it or not; A fake tick looks like a real one | Easy to fool yourself
+camera | A photo | Can only exist after the task; Physical evidence of the thing; A day with no photo is an honest gap | Costs just a little more than a tap
+```
 
 There are limits. A determined person can fake a photo. Proof doesn't need to be courtroom-grade, though. It needs to cost a bit more than a thumb twitch, so the easy path and the honest path become the same path.
 
@@ -81,6 +102,12 @@ You can do this with your camera roll and a dedicated album. Or you can make you
 ## Where iWill comes in
 
 We built iWill around this idea. You set an alarm for your habit, and it rings like a real alarm until you take a photo that proves you did the thing. Tapping "done" doesn't count. That's mildly annoying at 7:40 a.m., which is sort of the point.
+
+```fig-phones
+/assets/alarm.jpg | The alarm rings | iWill's alarm screen ringing at 6:30
+/assets/camera.jpg | You take the photo | iWill's camera asking for a photo: make my bed
+/assets/proof.jpg | AI checks it, ringing stops | iWill confirming the task is done
+```
 
 It also keeps the record for you: every photo lands in your history, so a week of made beds is something you can scroll back through. And if you want a human witness as well, you can invite an accountability buddy. They hear about it when you miss, they get a weekly wrap-up, they never see your photos, and they don't need the app.
 

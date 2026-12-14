@@ -3,12 +3,18 @@ title: "The alarm that makes you get out of bed: 7 types compared"
 description: "Which alarm actually makes you get out of bed? An honest comparison of across-the-room, wake-up lights, puzzle, scan and photo alarms, and what each does."
 date: 2026-12-12
 keyword: "alarm that makes you get out of bed"
+topic: "Mornings"
+kicker: "Can you turn it off *from your pillow*?"
+screen: "alarm.jpg"
+updated: "2026-12-14"
 ---
 You know the move. The alarm goes off, your hand finds the phone with your eyes still closed, and the room goes quiet again. Nobody made a decision. Your thumb handled it.
 
 That's the trouble with most alarms. They're good at waking you up and bad at getting you up, and those are two separate jobs. If you want an alarm that makes you get out of bed, look for one thing: **the off switch can't be reachable from your pillow.**
 
 Everything below is graded on that test.
+
+> **The short answer:** Choose an alarm you can't turn off from bed. A phone across the room, a code to scan in another room, or a photo task at the kitchen sink all make you stand up. Wake-up lights, puzzles and shake alarms wake you up but let you stay put.
 
 ## The honest comparison
 
@@ -21,6 +27,13 @@ Everything below is graded on that test.
 | Scan-a-code alarm | Scan a code you stuck somewhere | Only if the code lives far from bed | Sleepy you can move the code |
 | Photo-proof alarm (like iWill) | Take a photo that proves you did the task | Depends on the task you pick | Pick a task you can do in bed and it's easy |
 | A person | They knock, call or check in | Usually | Their patience has limits |
+
+```fig-columns
+title: Where the off switch lives
+bed | From your pillow | Wake-up light; Puzzle or shake alarm | Awake, still in bed
+alarm | Across the room | Phone or clock across the room; Clock that rolls away | Up, but facing the bed
+door | One doorway away | Code on the bathroom mirror; Photo task at the kitchen sink; Phone charging in the hallway | Already out of the room
+```
 
 These are categories, not brands. Plenty of apps and gadgets mix and match features, so check what any specific one actually asks you to do before you pay for it.
 
@@ -63,6 +76,11 @@ For getting up, the whole trick is the task you choose. Pick one you can't do fr
 - a glass of water, filled at the kitchen sink
 - your running shoes, sitting by the front door
 - the coffee maker, switched on
+
+```fig-phones
+/assets/alarm.jpg | It rings until you prove it | iWill's alarm screen: get out of bed, photo check
+/assets/camera.jpg | The photo is the off switch | iWill's camera asking for a photo of the task
+```
 
 The weak spot is honest and simple. If you pick a task you can do lying down, you've built a very elaborate snooze button.
 

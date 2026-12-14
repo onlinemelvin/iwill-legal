@@ -3,6 +3,10 @@ title: "How to keep a New Year's resolution past January"
 description: "Most resolutions don't die on January 1. They leak out over the month. What a study of 1,066 people found works, and a four-step plan you can start tonight."
 date: 2026-12-13
 keyword: "how to keep new years resolutions"
+topic: "Resolutions"
+kicker: "Make it to *February*"
+screen: "progress-poster.jpg"
+updated: "2026-12-14"
 ---
 It's mid-December, so the list is already forming somewhere in the back of your head. Gym. Water. Read more. Phone less. Become, broadly speaking, a different person by the second week of January.
 
@@ -12,11 +16,25 @@ That voice is overconfident. In a Swedish study of 1,066 people, 55% said they w
 
 So resolutions work more often than their reputation suggests. What's worth knowing is when they go wrong, and why.
 
+> **The short answer:** Resolutions don't fail on January 1. They leak away over the first month. Make yours something to start rather than stop, small enough to check every day, tied to a set time and place, shared with one person, and planned for the day you miss.
+
 ## Resolutions don't fail on New Year's Day. They leak.
 
 Nobody wakes up on January 3 and decides to quit. It's quieter than that. You skip one day because you're tired, then a second because the first one already broke the streak, and by February the resolution is something you used to do.
 
 An earlier study, cited in the Swedish paper, followed resolvers for two years. After one week, 77% were still going. After a month, 55%. After three months, 43%. At two years, 19%. The steepest part of that slide is the first month.
+
+```fig-bars
+title: Resolvers still keeping their resolution
+unit: %
+max: 100
+After 1 week | 77
+After 1 month | 55
+After 3 months | 43
+After 2 years | 19
+caption: The steepest drop comes in the first month.
+source: an earlier two-year study, cited in [Oscarsson et al., 2020](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0234097)
+```
 
 Strava once went through 31.5 million workouts uploaded in January and named the second Friday of the month as the day motivation drops off ([BikeRadar](https://www.bikeradar.com/news/today-is-the-day-we-lose-motivation-strava-says)). In 2027, that's January 8. Put it in your calendar, if only out of spite.
 
@@ -25,6 +43,16 @@ Everything below is about getting through those first few weeks.
 ## 1. Make it something you start, not something you stop
 
 This is the clearest finding in the Swedish study. People whose resolution was about doing something new kept it 58.9% of the time. People whose resolution was about quitting or avoiding something kept it 47.1% of the time.
+
+```fig-bars
+title: Still successful after a year, by kind of resolution
+unit: %
+max: 100
+highlight: Something to start
+Something to start | 58.9 | "Eat fruit several times a day"
+Something to stop or avoid | 47.1 | "Stop eating sweets"
+source: [Oscarsson et al., 2020](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0234097), 1,066 people
+```
 
 The researchers' own example: instead of "I'll stop eating sweets," try "I'll eat fruit several times a day" ([Stockholm University](https://www.su.se/english/news/articles/2022-02-07-how-to-succeed-in-keeping-your-new-years-resolution)). Same goal underneath. One hands you something to do. The other hands you something to fight all day long.
 
@@ -74,6 +102,15 @@ It also helps to know that January 1 isn't your only shot. Wharton researchers f
 Here's what I'd do this year. Skip the list of eight resolutions. Pick one, phrase it as something you'll do, shrink it, tie it to a cue, and aim for January only. A month is short enough to believe in and long enough to matter.
 
 Then make every day checkable, so "I sort of did it" doesn't count.
+
+```fig-month
+title: Your January, one proof a day
+month: 2027-01
+mark: 1 | Day 1. Start small.
+mark: 8 | The second Friday, when Strava saw motivation drop off.
+mark: 9 | The day after a miss. Never miss twice.
+mark: 31 | Day 31: a month of proof.
+```
 
 That's the idea behind the New Year Proof Challenge, coming in iWill's next update. You pick one habit and prove it every day in January. iWill rings like a real alarm until you take a photo that proves you did the thing (tapping "done" doesn't count), and the challenge shows your month as a calendar: days proven, days to go and your best run. It's free.
 
