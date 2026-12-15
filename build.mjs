@@ -216,7 +216,7 @@ function badges(base, links) {
   const play = site.playLive
     ? `<a class="badge badge-play" href="${esc(links.play)}"><img src="${base}assets/google-play-badge.png" alt="Get it on Google Play" width="207" height="80"></a>`
     : `<span class="soon" aria-label="Coming soon to Google Play"><span class="badge-play"><img src="${base}assets/google-play-badge.png" alt="" width="207" height="80"></span><span>Coming soon</span></span>`;
-  return `<div class="badges">${apple}${play}</div><p class="android-note">iWill is on iPhone now. The Android version is coming soon to Google Play.</p>`;
+  return `<div class="badges">${apple}${play}</div>${site.playLive ? '' : '<p class="android-note">iWill is on iPhone now. The Android version is coming soon to Google Play.</p>'}`;
 }
 
 // Sections fade up as they scroll into view; counters count up; videos only play while on screen.
@@ -629,7 +629,7 @@ ${others.length ? `<div class="more"><h2>Read next</h2><ul class="grid-posts">${
 }
 fs.writeFileSync(
   'blog/index.html',
-  head({ title: 'The iWill blog: waking up, habits and doing what you said', description: 'Practical ideas for getting out of bed, building habits that stick and keeping promises to yourself, from the makers of iWill.', base: '../', extra: `<link rel="canonical" href="https://${site.domain}/blog/">`, blog: true }) +
+  head({ title: 'The iWill blog: waking up, habits and doing what you said', description: 'Practical ideas for getting out of bed, building habits that stick and keeping promises to yourself, from the makers of iWill.', base: '../', extra: `<link rel="canonical" href="https://${site.domain}/blog/"><meta property="og:url" content="https://${site.domain}/blog/">`, blog: true }) +
     `${topBar('../')}<main class="blog"><span class="eyebrow">The iWill blog</span><h1>Do the thing you said you would</h1><p class="lede">Waking up, building habits and keeping promises to yourself.</p>${
       posts.length
         ? `<a class="feat" href="${posts[0].slug}/">${coverImg(posts[0], '../', true)}<div><em>${esc(posts[0].topic || 'Latest')}</em><b>${esc(posts[0].title)}</b><span>${esc(posts[0].description)}</span></div></a>${
@@ -646,7 +646,7 @@ fs.writeFileSync(
     title: `${author.name}, ${author.role || 'author'} · iWill`,
     description: (author.bio?.[0] ?? '').slice(0, 155),
     base: '../',
-    extra: `<link rel="canonical" href="${authorUrl}"><script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'ProfilePage', mainEntity: authorLd }).replace(/</g, '\\u003c')}</script>`,
+    extra: `<link rel="canonical" href="${authorUrl}"><meta property="og:url" content="${authorUrl}"><script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'ProfilePage', mainEntity: authorLd }).replace(/</g, '\\u003c')}</script>`,
   }) +
     `${topBar('../')}<main class="doc"><div class="author-head">${avatar('../', 72)}<div><h1>Hi, I'm ${esc(author.name)}</h1>${
       author.role ? `<p class="post-meta">${esc(author.role.startsWith('iWill') ? author.role : author.role[0].toUpperCase() + author.role.slice(1))}</p>` : ''
