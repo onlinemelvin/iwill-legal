@@ -27,3 +27,5 @@ while (i < lines.length) {
 const url = `https://getiwill.app/blog/${slug}/`;
 const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${esc(title)}</title><meta name="robots" content="noindex"></head><body><article><h1>${esc(title)}</h1><img src="https://getiwill.app/assets/blog/${slug}.jpg" alt="${esc(title)}">${out.join('\n')}</article></body></html>\n`;
 fs.mkdirSync(`m/${slug}`, { recursive: true }); fs.writeFileSync(`m/${slug}/index.html`, html); console.log('wrote', `m/${slug}/index.html`, html.length);
+// After Medium has imported it: replace m/<slug>/index.html with a redirect to the blog post (the
+// "Originally published at" line on Medium links here), and set the canonical in Medium's story settings.
