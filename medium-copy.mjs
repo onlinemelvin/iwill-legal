@@ -1,5 +1,5 @@
 // node medium-copy.mjs <slug>: writes m/<slug>/index.html in the site repo, a plain copy for Medium's import tool
-// (noindex, canonical to the blog post; tables become lists; figures dropped except the cover).
+// (noindex; no canonical tag, or Medium imports the blog page instead: set the canonical in Medium's story settings; tables become lists; figures dropped except the cover).
 import fs from 'node:fs';
 const slug = process.argv[2];
 const raw = fs.readFileSync(`posts/${slug}.md`, 'utf8').replace(/\r\n/g, '\n');
@@ -25,5 +25,5 @@ while (i < lines.length) {
   out.push(`<p>${inline(l)}</p>`); i++;
 }
 const url = `https://getiwill.app/blog/${slug}/`;
-const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${esc(title)}</title><meta name="robots" content="noindex"><link rel="canonical" href="${url}"></head><body><article><h1>${esc(title)}</h1><img src="https://getiwill.app/assets/blog/${slug}.jpg" alt="${esc(title)}">${out.join('\n')}</article></body></html>\n`;
+const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${esc(title)}</title><meta name="robots" content="noindex"></head><body><article><h1>${esc(title)}</h1><img src="https://getiwill.app/assets/blog/${slug}.jpg" alt="${esc(title)}">${out.join('\n')}</article></body></html>\n`;
 fs.mkdirSync(`m/${slug}`, { recursive: true }); fs.writeFileSync(`m/${slug}/index.html`, html); console.log('wrote', `m/${slug}/index.html`, html.length);
