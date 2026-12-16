@@ -17,7 +17,9 @@ while (i < lines.length) {
   if (l.startsWith('> ')) { out.push(`<blockquote><p>${inline(l.slice(2))}</p></blockquote>`); i++; continue; }
   if (l.startsWith('|')) {
     const rows = []; while (i < lines.length && lines[i].startsWith('|')) { rows.push(lines[i].split('|').slice(1, -1).map((c) => c.trim())); i++; }
-    const head = rows[0]; const items = rows.slice(2).map((r) => `**${r[0]}** (${r[1]}). ${head[2]}: ${r[2].charAt(0).toLowerCase() + r[2].slice(1)}. ${head[3]}: ${r[3].charAt(0).toLowerCase() + r[3].slice(1)}.`);
+    // Each row becomes one item: the first cell in bold, then "Heading: value" for the other cells.
+    const head = rows[0]; const low = (s) => s;
+    const items = rows.slice(2).map((r) => `**${r[0]}**. ${r.slice(1).map((c, k) => `${head[k + 1] ? `${head[k + 1]}: ` : ''}${low(c)}`).join('. ')}.`.replace(/\.\.$/, '.'));
     flush('ul', items); continue;
   }
   if (/^- /.test(l)) { const it = []; while (i < lines.length && /^- /.test(lines[i])) { it.push(lines[i].slice(2)); i++; } flush('ul', it); continue; }
