@@ -47,7 +47,7 @@ The challenge is built for that first month:
 
 {{challenge-images}}
 
-"Everyone starts January with a list. We wanted to ask for one thing, every day for 31 days, with proof," said the founder of iWill. "One habit you can see you kept is worth more than ten you meant to keep."
+"Everyone starts January with a list. We wanted to ask for one thing, every day for 31 days, with proof," the iWill team said. "One habit you can see you kept is worth more than ten you meant to keep."
 
 iWill is built for people who know what they should do and still put it off, including people with ADHD who need more than a notification. Reminders and history stay on the phone. Each proof photo is sent only to check the task in front of you and isn't kept. The check is done by Claude, an AI from Anthropic. The app has no ads.
 
