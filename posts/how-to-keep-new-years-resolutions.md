@@ -6,7 +6,7 @@ keyword: "how to keep new years resolutions"
 topic: "Resolutions"
 kicker: "Make it to *February*"
 screen: "progress-poster.jpg"
-updated: "2026-12-14"
+updated: "2026-12-16"
 ---
 It's mid-December, so the list is already forming somewhere in the back of your head. Gym. Water. Read more. Phone less. Become, broadly speaking, a different person by the second week of January.
 
@@ -36,7 +36,7 @@ caption: The steepest drop comes in the first month.
 source: an earlier two-year study, cited in [Oscarsson et al., 2020](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0234097)
 ```
 
-Strava once went through 31.5 million workouts uploaded in January and named the second Friday of the month as the day motivation drops off ([BikeRadar](https://www.bikeradar.com/news/today-is-the-day-we-lose-motivation-strava-says)). In 2027, that's January 8. Put it in your calendar, if only out of spite.
+Strava once went through 31.5 million workouts uploaded in January and named the second Friday of the month as the day motivation drops off ([BikeRadar](https://www.bikeradar.com/news/today-is-the-day-we-lose-motivation-strava-says)). Strava calls it Quitter's Day, and the exact day moves from year to year, but it keeps landing in the second or third week of January. Put that stretch in your calendar, if only out of spite.
 
 Everything below is about getting through those first few weeks.
 
@@ -91,9 +91,9 @@ That person doesn't have to be a coach. A friend who'll ask "did you go?" is ple
 
 ## 5. Plan for the day you miss
 
-You will miss a day. Probably around January 8.
+You will miss a day. Probably somewhere in the second week.
 
-What counts is what happens on the 9th. In habit research, missing one day didn't really set people back, while missing lots of days did ([more on that here](/blog/how-long-does-it-take-to-build-a-habit/)). A popular rule of thumb: never miss twice.
+What counts is what happens the day after. In habit research, missing one day didn't really set people back, while missing lots of days did ([more on that here](/blog/how-long-does-it-take-to-build-a-habit/)). A popular rule of thumb: never miss twice.
 
 It also helps to know that January 1 isn't your only shot. Wharton researchers found that students' gym visits went up at the start of a new week, a new month and a new semester, not just a new year ([Dai, Milkman and Riis, 2014](https://knowledge.wharton.upenn.edu/article/need-fresh-start-heres-begin/)). Slipped on a Thursday? Monday is a fresh start too.
 
@@ -107,18 +107,18 @@ Then make every day checkable, so "I sort of did it" doesn't count.
 title: Your January, one proof a day
 month: 2027-01
 mark: 1 | Day 1. Start small.
-mark: 8 | The second Friday, when Strava saw motivation drop off.
+mark: 8 | The second Friday. In 2018 that was the day Strava saw motivation drop off.
 mark: 9 | The day after a miss. Never miss twice.
 mark: 31 | Day 31: a month of proof.
 ```
 
-That's the idea behind the New Year Proof Challenge, coming in iWill's next update. You pick one habit and prove it every day in January. iWill rings like a real alarm until you take a photo that proves you did the thing (tapping "done" doesn't count), and the challenge shows your month as a calendar: days proven, days to go and your best run. It's free.
+That's the idea behind the [New Year Proof Challenge](/blog/new-year-proof-challenge/), which is in iWill now. You pick one habit and prove it every day in January. iWill rings like a real alarm until you take a photo that proves you did the thing (tapping "done" doesn't count), and the challenge shows your month as a calendar: days proven, days to go and your best run. It's free.
 
 Whatever you use, do this tonight:
 
 1. Write down one resolution as something you'll start.
 2. Shrink it until you could do it on your worst day.
 3. Finish the sentence: "After I ___, I will ___."
-4. Text one person and ask them to check on you on January 8.
+4. Text one person and ask them to check on you in the second week of January.
 
 iWill is free on [iPhone](https://apps.apple.com/app/apple-store/id6840056035?pt=129882775&ct=blog&mt=8) and [Android](https://play.google.com/store/apps/details?id=app.iwill.habits&referrer=utm_source%3Dblog%26utm_medium%3Dpost%26utm_campaign%3Dhow-to-keep-new-years-resolutions).

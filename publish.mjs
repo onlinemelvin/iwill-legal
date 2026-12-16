@@ -43,8 +43,12 @@ if (cmd === 'fetch') {
     fs.writeFileSync(`posts/${p.slug}.md`, `---\n${front.join('\n')}\n---\n${p.body.trim()}\n`);
     wanted.add(`${p.slug}.md`);
   }
-  // Posts taken back in the dashboard (no longer published or approved) leave the site.
-  for (const f of fs.readdirSync('posts')) if (f.endsWith('.md') && !wanted.has(f)) fs.rmSync(`posts/${f}`);
+  // Posts taken back in the dashboard (no longer published or approved) leave the site. Only files
+  // this command wrote at some point are removed: posts written by hand in posts/ stay.
+  const BANK = '.bank-posts.json';
+  const fromBank = new Set(fs.existsSync(BANK) ? JSON.parse(fs.readFileSync(BANK, 'utf8')) : []);
+  for (const f of fs.readdirSync('posts')) if (f.endsWith('.md') && fromBank.has(f) && !wanted.has(f)) fs.rmSync(`posts/${f}`);
+  fs.writeFileSync(BANK, JSON.stringify([...wanted].sort(), null, 1));
   const fresh = posts.filter((p) => p.status === 'approved').map((p) => ({ id: p.id, slug: p.slug }));
   fs.writeFileSync(STATE, JSON.stringify(fresh));
   console.log(`${posts.length} post(s) on the site, ${fresh.length} new today (${today})`);

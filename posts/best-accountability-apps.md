@@ -2,6 +2,7 @@
 title: "The best accountability apps, compared by what keeps you honest"
 description: "Seven accountability apps compared: photo proof, money on the line, a referee, friends, a game party, live co-working. Prices store-checked December 2026."
 date: 2026-12-15
+updated: "2026-12-16"
 keyword: "best accountability apps"
 topic: "Accountability"
 kicker: "Pick your *witness*"
@@ -20,7 +21,7 @@ Here's the idea behind the whole list. An accountability app is only as good as 
 | App | What keeps you honest | Works on | Price (US) | Best for |
 |---|---|---|---|---|
 | iWill | An alarm that keeps ringing until a photo proves you did it | iPhone, Android | Free; Pro $4.99/mo, $29.99/yr or $59.99 once | Small daily habits you keep skipping |
-| Forfeit | A stake you lose if you don't send proof in time | iPhone, iPad, Android, Mac, web | Free download; $10.99/mo subscription, plus your stakes | People who need real stakes |
+| Forfeit | A stake you lose if you don't send proof in time | iPhone, iPad, Android, Mac, web | Free download; Premium $7.99 or Pro $12.99 subscription, plus your stakes | People who need real stakes |
 | Beeminder | A pledge you pay if you go off track | Web, Android, iPhone | Free goals; pledges from $5; premium from $8/mo | Data-minded people with measurable goals |
 | stickK | A commitment contract and a referee | Web, iPhone | Free download; stakes optional | One big goal, like quitting something |
 | HabitShare | Friends who can see your habits | iPhone, Android | Free | Tracking with friends, for free |
@@ -49,7 +50,7 @@ I built it because I kept snoozing water reminders. Every app believed me when I
 
 [Forfeit](https://www.forfeit.app/) is built on habit contracts. You set a task, a deadline and a stake. Then you send evidence: a photo checked by AI, a timelapse checked by a person, a GPS check-in, an Apple Health or Strava activity, a friend's word, and more. If you miss, "we take a stake from your card the moment you miss," in Forfeit's words, and for now that money is kept by Forfeit. You can appeal if life got in the way, unless you chose hard mode. It also has a wake-up option with calls and escalating consequences.
 
-It's free to download, with a subscription of $10.99 a month in the US. The money you put on a goal is separate.
+It's free to download. Its US App Store listing shows subscriptions such as Forfeit Premium ($7.99) and Forfeit Pro ($12.99), checked December 16, 2026. The money you put on a goal is separate.
 
 **Skip it if:** the idea of losing money makes you avoid setting goals at all, or you'd rather not pay a subscription and stakes. It's the strongest push on this list, and the subscription plus stakes add up.
 
