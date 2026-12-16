@@ -10,6 +10,8 @@ Everything you need to write about iWill: facts, text you can quote, screenshots
 
 **Press contact:** [hello@getiwill.app](mailto:hello@getiwill.app). Ask for anything that's missing, or for free iWill Pro to review the app.
 
+**Jump to:** [Fact sheet](#fact-sheet) · [News](#news-the-new-year-proof-challenge) · [About iWill](#about-iwill) · [Images and download](#images)
+
 ## Fact sheet
 
 | | |
@@ -42,6 +44,8 @@ The challenge is built for that first month:
 - **iWill rings at the time you set**, even when the app is closed. For a habit with photo proof, the alarm keeps ringing until you take a photo of the habit done, such as the made bed or the empty glass. An AI check confirms the photo in a few seconds.
 - **Every day you do it fills in a 31-day strip** on the app's Today screen. The challenge screen shows January as a calendar, with days proven, days to go and your best run.
 - **In the first week of February**, iWill shows how your January went.
+
+{{challenge-images}}
 
 "Everyone starts January with a list. We wanted to ask for one thing, every day for 31 days, with proof," said the founder of iWill. "One habit you can see you kept is worth more than ten you meant to keep."
 

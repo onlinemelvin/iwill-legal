@@ -689,7 +689,13 @@ if (fs.existsSync('press.md')) {
         `<li><a href="../assets/press/${f}" target="_blank" rel="noopener"><img src="${thumb(f)}" alt="${esc(caption)}" loading="lazy"></a><span>${esc(caption)}</span></li>`,
     ).join('')}</ul>` +
     `<p><a class="press-zip" href="../assets/press/iwill-press-kit.zip" download>Download every image (zip)</a> <span class="post-meta">· <a href="../assets/press/icon-512.png">icon 512</a> · <a href="../assets/press/icon-256.png">icon 256</a></span></p>`;
-  const body = marked.parse(fs.readFileSync('press.md', 'utf8').replace(/<!--[\s\S]*?-->/, '')).replace(/<p>\{\{images\}\}<\/p>/, grid);
+  // The release shows the challenge's two screenshots right under its list.
+  const challengeGrid = `<ul class="press-grid press-pair">${PRESS_IMAGES.filter(([f]) => f.startsWith('challenge-'))
+    .map(([f, caption]) => `<li><a href="../assets/press/${f}" target="_blank" rel="noopener"><img src="${thumb(f)}" alt="${esc(caption)}" loading="lazy"></a><span>${esc(caption)}</span></li>`)
+    .join('')}</ul>`;
+  const body = marked.parse(fs.readFileSync('press.md', 'utf8').replace(/<!--[\s\S]*?-->/, '')).replace(/<p>\{\{images\}\}<\/p>/, grid).replace(/<p>\{\{challenge-images\}\}<\/p>/, challengeGrid)
+    // Ids on the section headings, for the "Jump to" links at the top.
+    .replace(/<h2>([^<]+)<\/h2>/g, (_, t) => `<h2 id="${t.toLowerCase().replace(/&#39;|'/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}">${t}</h2>`);
   fs.mkdirSync('press', { recursive: true });
   fs.writeFileSync(
     'press/index.html',
@@ -698,7 +704,7 @@ if (fs.existsSync('press.md')) {
       description: 'Facts, quotable text, raw screenshots and the press contact for iWill, the habit app that keeps ringing until you send a photo. News: the New Year Proof Challenge, January 2027.',
       base: '../',
       path: 'press/',
-      extra: `<style>.press-grid{list-style:none;padding:0!important;margin:18px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}.press-grid li{margin:0!important}.press-grid img{width:100%;border-radius:14px;border:1px solid var(--line);background:var(--bg)}.press-grid span{display:block;font-size:13px;color:var(--soft);line-height:1.35;margin-top:6px}.press-zip{display:inline-block;font-weight:800;text-decoration:none;background:var(--ink);color:var(--bg);border-radius:999px;padding:10px 18px;margin-right:6px}.doc td:first-child{white-space:nowrap}</style>`,
+      extra: `<style>.press-grid{list-style:none;padding:0!important;margin:18px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}.press-grid li{margin:0!important}.press-grid img{width:100%;border-radius:14px;border:1px solid var(--line);background:var(--bg)}.press-grid span{display:block;font-size:13px;color:var(--soft);line-height:1.35;margin-top:6px}.press-zip{display:inline-block;font-weight:800;text-decoration:none;background:var(--ink);color:var(--bg);border-radius:999px;padding:10px 18px;margin-right:6px}.doc td:first-child{white-space:nowrap}.press-pair{grid-template-columns:repeat(2,minmax(0,220px))}</style>`,
     }) + `${topBar('../')}<main class="doc">${body}</main>${footer('../')}`,
   );
 }
