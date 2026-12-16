@@ -686,12 +686,12 @@ if (fs.existsSync('press.md')) {
   const grid =
     `<ul class="press-grid">${PRESS_IMAGES.map(
       ([f, caption]) =>
-        `<li><a href="../assets/press/${f}" target="_blank" rel="noopener"><img src="${thumb(f)}" alt="${esc(caption)}" loading="lazy"></a><span>${esc(caption)}</span></li>`,
+        `<li><a href="../assets/press/${f}" target="_blank" rel="noopener"><img src="${thumb(f)}" alt="${esc(caption)}"></a><span>${esc(caption)}</span></li>`,
     ).join('')}</ul>` +
     `<p><a class="press-zip" href="../assets/press/iwill-press-kit.zip" download>Download every image (zip)</a> <span class="post-meta">· <a href="../assets/press/icon-512.png">icon 512</a> · <a href="../assets/press/icon-256.png">icon 256</a></span></p>`;
   // The release shows the challenge's two screenshots right under its list.
   const challengeGrid = `<ul class="press-grid press-pair">${PRESS_IMAGES.filter(([f]) => f.startsWith('challenge-'))
-    .map(([f, caption]) => `<li><a href="../assets/press/${f}" target="_blank" rel="noopener"><img src="${thumb(f)}" alt="${esc(caption)}" loading="lazy"></a><span>${esc(caption)}</span></li>`)
+    .map(([f, caption]) => `<li><a href="../assets/press/${f}" target="_blank" rel="noopener"><img src="${thumb(f)}" alt="${esc(caption)}"></a><span>${esc(caption)}</span></li>`)
     .join('')}</ul>`;
   const body = marked.parse(fs.readFileSync('press.md', 'utf8').replace(/<!--[\s\S]*?-->/, '')).replace(/<p>\{\{images\}\}<\/p>/, grid).replace(/<p>\{\{challenge-images\}\}<\/p>/, challengeGrid)
     // Ids on the section headings, for the "Jump to" links at the top.
