@@ -195,7 +195,7 @@ function head({ title, description, base, noindex = false, extra = '', analytics
 ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<meta name="apple-itunes-app" content="app-id=${site.appStoreId}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}">
 <meta property="og:image" content="https://${site.domain}/${image}"><meta property="og:type" content="${type}"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F4FBF9">
+<meta name="theme-color" content="#F4FBF9">${site.pinterestVerify ? `<meta name="p:domain_verify" content="${site.pinterestVerify}"/>` : ''}
 <link rel="icon" type="image/png" href="${base}assets/favicon.png"><link rel="apple-touch-icon" href="${base}assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
 <script>${DEVICE}</script>${analytics ? GA4 + PH : ''}${extra}

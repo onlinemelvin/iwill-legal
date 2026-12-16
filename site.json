@@ -24,5 +24,6 @@
   "posthog": {
     "key": "phc_vV67UenxNjaZiUuNeGRnfYigauwr8hsu3qRek3KqtnXq",
     "host": "https://us.i.posthog.com"
-  }
+  },
+  "pinterestVerify": "87f9e816c08d7e9b531c42a4ee134f2b"
 }
