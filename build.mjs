@@ -594,7 +594,14 @@ fs.mkdirSync('blog', { recursive: true });
 for (const p of posts) {
   const url = `https://${site.domain}/blog/${p.slug}/`;
   const image = p.cover ?? 'assets/share.jpg';
+  // A "## Frequently asked questions" section of "### Question" + answer paragraphs becomes FAQPage data.
+  const faqPart = p.body.split(/^## Frequently asked questions\s*$/m)[1]?.split(/^## /m)[0] ?? '';
+  const plain = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*_`]/g, '').replace(/\s+/g, ' ').trim();
+  const faq = [...faqPart.matchAll(/^### (.+)\n+([\s\S]*?)(?=^### |(?![\s\S]))/gm)].map(([, q, a]) => [plain(q), plain(a)]).filter(([, a]) => a);
   const jsonld = JSON.stringify([
+    ...(faq.length
+      ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }]
+      : []),
     {
       '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description,
       datePublished: p.date, dateModified: p.updated ?? p.date, mainEntityOfPage: url, image: `https://${site.domain}/${image}`,

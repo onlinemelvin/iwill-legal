@@ -6,7 +6,7 @@ keyword: "accountability app"
 topic: "Accountability"
 kicker: "Someone, or something, *checks*"
 screen: "proof.jpg"
-updated: "2026-12-14"
+updated: "2026-12-15"
 ---
 A lot of so-called accountability apps are a to-do list with a guilt trip. You set a goal, you tap a checkbox, a little flame grows. On the day you don't feel like it, you tap the checkbox anyway. Or you don't open the app at all, and nobody ever finds out.
 
@@ -94,7 +94,7 @@ One of our early testers used it for a month and told us it made them a better p
 
 ## Do this today
 
-Run the five questions on the app you already use. Score it out of five. (Shopping for a new one? Here are [seven habit tracker apps, honestly compared](/blog/best-habit-tracker-app-compared/).)
+Run the five questions on the app you already use. Score it out of five. (Shopping for a new one? Here are [the best accountability apps, compared](/blog/best-accountability-apps/), and [eight habit tracker apps](/blog/best-habit-tracker-app-compared/).)
 
 ```fig-checklist
 title: Score your app
