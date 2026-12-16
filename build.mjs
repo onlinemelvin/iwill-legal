@@ -207,7 +207,7 @@ function topBar(base) {
 }
 
 function footer(base) {
-  return `<div class="wrap"><footer><span class="by">© ${new Date().getFullYear()} iWill, by CayKen</span><a href="${base}blog/">Blog</a><a href="${base}about/">About</a><a href="${base}privacy/">Privacy</a><a href="${base}terms/">Terms</a><a href="${base}delete-data/">Delete your data</a><a href="https://www.trustpilot.com/review/getiwill.app" rel="noopener">Trustpilot</a><a href="mailto:${site.contact}">Contact</a></footer></div></body></html>`;
+  return `<div class="wrap"><footer><span class="by">© ${new Date().getFullYear()} iWill, by CayKen</span><a href="${base}blog/">Blog</a><a href="${base}about/">About</a><a href="${base}press/">Press</a><a href="${base}privacy/">Privacy</a><a href="${base}terms/">Terms</a><a href="${base}delete-data/">Delete your data</a><a href="https://www.trustpilot.com/review/getiwill.app" rel="noopener">Trustpilot</a><a href="mailto:${site.contact}">Contact</a></footer></div></body></html>`;
 }
 
 /** The two store badges, tagged for this page's source. */
@@ -444,7 +444,7 @@ fs.writeFileSync(
 const slugs = new Set();
 for (const c of creators) {
   if (!/^[a-z0-9-]{2,40}$/.test(c.slug)) throw new Error(`creators.json: "${c.slug}" must be 2-40 lowercase letters, digits or dashes`);
-  if (['assets', 'privacy', 'terms', 'delete-data', 'blog', 'posts', 'about', 'user', 'buddy'].includes(c.slug) || slugs.has(c.slug)) throw new Error(`creators.json: "${c.slug}" is taken`);
+  if (['assets', 'privacy', 'terms', 'delete-data', 'blog', 'posts', 'about', 'press', 'user', 'buddy'].includes(c.slug) || slugs.has(c.slug)) throw new Error(`creators.json: "${c.slug}" is taken`);
   slugs.add(c.slug);
   if (c.code !== undefined) {
     if (!/^[A-Z0-9]{3,16}$/.test(c.code)) throw new Error(`creators.json: code "${c.code}" must be 3-16 capital letters or digits`);
@@ -662,13 +662,52 @@ fs.writeFileSync(
     }${posts.length ? `<div class="more"><h2>My latest posts</h2><ul class="posts">${posts.slice(0, 6).map((o) => postItem(o, '../blog/')).join('')}</ul></div>` : ''}</main>${footer('../')}`,
 );
 
+// The press kit (getiwill.app/press/), from press.md. {{images}} becomes this grid: each picture
+// shows a small JPEG from assets/press/thumbs/ and links to the full file in assets/press/.
+// After changing those files, remake assets/press/iwill-press-kit.zip (see README).
+const PRESS_IMAGES = [
+  ['01-alarm-rings.png', 'The alarm rings and asks for proof'],
+  ['02-take-the-photo.png', 'Taking the proof photo'],
+  ['03-ai-check-done.png', 'The AI check confirms it'],
+  ['04-today.png', 'Today: the day’s habits'],
+  ['05-progress.png', 'Progress: streaks and the last 12 months'],
+  ['06-month-calendar.png', 'A habit’s month calendar'],
+  ['07-proof-journal.png', 'The proof journal'],
+  ['08-accountability-buddy.png', 'What an accountability buddy sees'],
+  ['09-new-habit.png', 'Setting up a new habit'],
+  ['icon-1024.png', 'App icon, 1024 × 1024 (also 512 and 256)'],
+  ['logo-mark.png', 'Logo mark, transparent PNG'],
+];
+if (fs.existsSync('press.md')) {
+  const url = `https://${site.domain}/press/`;
+  const thumb = (f) => `../assets/press/thumbs/${f.replace(/\.png$/, '.jpg')}`;
+  const grid =
+    `<ul class="press-grid">${PRESS_IMAGES.map(
+      ([f, caption]) =>
+        `<li><a href="../assets/press/${f}" target="_blank" rel="noopener"><img src="${thumb(f)}" alt="${esc(caption)}" loading="lazy"></a><span>${esc(caption)}</span></li>`,
+    ).join('')}</ul>` +
+    `<p><a class="press-zip" href="../assets/press/iwill-press-kit.zip" download>Download every image (zip)</a> <span class="post-meta">· <a href="../assets/press/icon-512.png">icon 512</a> · <a href="../assets/press/icon-256.png">icon 256</a></span></p>`;
+  const body = marked.parse(fs.readFileSync('press.md', 'utf8').replace(/<!--[\s\S]*?-->/, '')).replace(/<p>\{\{images\}\}<\/p>/, grid);
+  fs.mkdirSync('press', { recursive: true });
+  fs.writeFileSync(
+    'press/index.html',
+    head({
+      title: 'iWill press kit: facts, screenshots and the New Year Proof Challenge',
+      description: 'Facts, quotable text, raw screenshots and the press contact for iWill, the habit app that keeps ringing until you send a photo. News: the New Year Proof Challenge, January 2027.',
+      base: '../',
+      path: 'press/',
+      extra: `<style>.press-grid{list-style:none;padding:0!important;margin:18px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}.press-grid li{margin:0!important}.press-grid img{width:100%;border-radius:14px;border:1px solid var(--line);background:var(--bg)}.press-grid span{display:block;font-size:13px;color:var(--soft);line-height:1.35;margin-top:6px}.press-zip{display:inline-block;font-weight:800;text-decoration:none;background:var(--ink);color:var(--bg);border-radius:999px;padding:10px 18px;margin-right:6px}.doc td:first-child{white-space:nowrap}</style>`,
+    }) + `${topBar('../')}<main class="doc">${body}</main>${footer('../')}`,
+  );
+}
+
 // Remove pages of posts that were taken out (or moved back to a later date).
 const madePosts = fs.existsSync('.posts') ? JSON.parse(fs.readFileSync('.posts', 'utf8')) : [];
 for (const old of madePosts) if (!posts.some((p) => p.slug === old) && fs.existsSync(`blog/${old}`)) fs.rmSync(`blog/${old}`, { recursive: true });
 fs.writeFileSync('.posts', JSON.stringify(posts.map((p) => p.slug)));
 
 // For search engines: every public page, and where the sitemap is.
-const pages = ['', 'blog/', ...posts.map((p) => `blog/${p.slug}/`), 'about/', 'privacy/', 'terms/'];
+const pages = ['', 'blog/', ...posts.map((p) => `blog/${p.slug}/`), 'about/', ...(fs.existsSync('press.md') ? ['press/'] : []), 'privacy/', 'terms/'];
 fs.writeFileSync(
   'sitemap.xml',
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages
