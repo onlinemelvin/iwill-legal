@@ -36,7 +36,7 @@ Everything you need to write about iWill: facts, text you can quote, screenshots
 
 iWill, the habit app that rings like an alarm until you take a photo proving you did the habit, is starting its first New Year Proof Challenge on January 1, 2027. The rule is short: pick one habit for the new year and prove it every day in January. The challenge is free, and people can pick their habit now.
 
-Most New Year's resolutions don't fail on January 1. They fade during the month. In a two-year study of people who made resolutions, cited by Swedish researchers in 2020, 77% were still going after one week and 55% after one month ([Oscarsson et al., PLOS ONE, 2020](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0234097)). Strava looked at 31.5 million workouts uploaded in January and named the second Friday of the month as the day motivation drops off. In 2027 that day is January 8.
+Most New Year's resolutions don't fail on January 1. They fade during the month. In a two-year study of people who made resolutions, cited by Swedish researchers in 2020, 77% were still going after one week and 55% after one month ([Oscarsson et al., PLOS ONE, 2020](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0234097)). Strava's data points the same way: each year it names a "Quitter's Day" in the second or third week of January, when activity drops off (in 2018 it was the second Friday, from 31.5 million January workouts).
 
 The challenge is built for that first month:
 
