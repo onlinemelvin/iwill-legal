@@ -76,7 +76,7 @@ Around that alarm, iWill keeps track of what you actually did. A month calendar 
 
 ## Images
 
-Raw screenshots from an iPhone at full resolution (1170 × 2532), with no frames or captions, plus the app icon and logo. Click an image to open the full-size file.
+Raw screenshots from an iPhone at full resolution (1170 × 2532), with no frames or captions, plus the app icon and logo. The first two show the New Year Proof Challenge as it looks on January 22. Click an image to open the full-size file.
 
 {{images}}
 

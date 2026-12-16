@@ -666,6 +666,8 @@ fs.writeFileSync(
 // shows a small JPEG from assets/press/thumbs/ and links to the full file in assets/press/.
 // After changing those files, remake assets/press/iwill-press-kit.zip (see README).
 const PRESS_IMAGES = [
+  ['challenge-calendar.png', 'New Year Proof Challenge: January so far'],
+  ['challenge-today-card.png', 'The challenge card on Today'],
   ['01-alarm-rings.png', 'The alarm rings and asks for proof'],
   ['02-take-the-photo.png', 'Taking the proof photo'],
   ['03-ai-check-done.png', 'The AI check confirms it'],
