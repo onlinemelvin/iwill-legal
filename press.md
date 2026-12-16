@@ -20,7 +20,7 @@ Everything you need to write about iWill: facts, text you can quote, screenshots
 | **Platforms** | iPhone (iOS 26 or later) and Android (7.0 or later) |
 | **Released** | App Store: November 27, 2026. Google Play: December 6, 2026. |
 | **Languages** | 17: English, Arabic, Chinese (Simplified and Traditional), Dutch, French, German, Hebrew, Indonesian, Italian, Japanese, Korean, Polish, Portuguese, Spanish, Swedish and Turkish |
-| **Developer** | CayKen, a one-person independent studio in the United States |
+| **Developer** | CayKen, an independent studio in the United States |
 | **Download** | [App Store](https://apps.apple.com/app/id6840056035) · [Google Play](https://play.google.com/store/apps/details?id=app.iwill.habits) |
 | **Website** | [getiwill.app](https://getiwill.app/) |
 
@@ -82,7 +82,7 @@ Raw screenshots from an iPhone at full resolution (1170 × 2532), with no frames
 
 ## About the developer
 
-iWill is made by CayKen, a one-person independent studio in the United States. CayKen also makes Haven, a family organizer. iWill launched on the App Store on November 27, 2026 and on Google Play on December 6, 2026.
+iWill is made by CayKen, an independent studio in the United States. CayKen also makes Haven, a family organizer. iWill launched on the App Store on November 27, 2026 and on Google Play on December 6, 2026.
 
 ## Contact
 
