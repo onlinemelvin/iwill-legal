@@ -207,7 +207,7 @@ function topBar(base) {
 }
 
 function footer(base) {
-  return `<div class="wrap"><footer><span class="by">© ${new Date().getFullYear()} iWill, by CayKen</span><a href="${base}blog/">Blog</a><a href="${base}about/">About</a><a href="${base}press/">Press</a><a href="${base}privacy/">Privacy</a><a href="${base}terms/">Terms</a><a href="${base}delete-data/">Delete your data</a><a href="https://www.trustpilot.com/review/getiwill.app" rel="noopener">Trustpilot</a><a href="mailto:${site.contact}">Contact</a></footer></div></body></html>`;
+  return `<div class="wrap"><footer><span class="by">© ${new Date().getFullYear()} iWill, by CayKen</span><a href="${base}blog/">Blog</a><a href="${base}about/">About</a><a href="${base}press/">Press</a><a href="${base}privacy/">Privacy</a><a href="${base}terms/">Terms</a><a href="${base}delete-data/">Delete your data</a><a href="https://www.trustpilot.com/review/getiwill.app" rel="noopener">Trustpilot</a><a href="https://gohaven.app/">Haven, our family app</a><a href="mailto:${site.contact}">Contact</a></footer></div></body></html>`;
 }
 
 /** The two store badges, tagged for this page's source. */
