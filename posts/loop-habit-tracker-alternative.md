@@ -2,37 +2,38 @@
 title: "Loop Habit Tracker alternative: is Loop still alive, and what else to try"
 description: "Looking for a Loop Habit Tracker alternative? What we found on Loop's Play listing and GitHub today, how to export your data, and five apps worth a look."
 date: 2026-12-19
-updated: "2026-12-19"
+updated: "2026-12-21"
 keyword: "loop habit tracker alternative"
 topic: "Alternatives"
-kicker: "Loop is quiet, not *gone*"
+kicker: "Loop is still *alive*"
 screen: "proof.jpg"
 ---
 Disclosure: we make iWill, one of the apps below. Every app here, ours included, gets an honest "skip it if".
 
 Loop Habit Tracker is one of those apps people defend in the comments. It's free, it has no ads, it doesn't want an account, and its code is public. On Google Play it has a 4.7-star rating from 63.9K reviews and more than 5 million downloads.
 
-So if you're looking for an alternative, there's a reason. Maybe the Play listing hasn't changed in over a year. Maybe you're moving to an iPhone. Or Loop works fine and you still skip the habit.
+So if you're looking for an alternative, there's a reason. Maybe you heard Loop had gone quiet. Maybe you're moving to an iPhone. Or Loop works fine and you still skip the habit.
 
-> **The short answer:** Loop isn't abandoned. Its Google Play listing was last updated on September 14, 2025, but the open-source project released version 2.3.2 on GitHub in October 2026 and kept getting code changes that month. If Loop does what you need on Android, keep it. If you're leaving, export your data first, then pick by reason: HabitKit for the closest feel, (Not Boring) Habits on iPhone, or iWill if you tick the box and skip the habit.
+> **The short answer:** Loop isn't abandoned. The open-source project released version 2.3.2 on GitHub in October 2026, and its Google Play listing showed an update on December 19, 2026, after more than a year without one. If Loop does what you need on Android, keep it. If you're leaving, export your data first, then pick by reason: HabitKit for the closest feel, (Not Boring) Habits on iPhone, or iWill if you tick the box and skip the habit.
 
-**How we checked:** Loop's dates come from its US Google Play listing, its [GitHub repository](https://github.com/iSoron/uhabits) and F-Droid. Prices, platforms and features of the other apps come from their US App Store listings and Google Play pages. All checked on December 19, 2026. Prices change, so check before you pay.
+**How we checked:** Loop's dates come from its US Google Play listing, its [GitHub repository](https://github.com/iSoron/uhabits) and F-Droid. Prices, platforms and features of the other apps come from their US App Store listings and Google Play pages. All checked on December 19, 2026; Loop's Play listing rechecked December 21. Prices change, so check before you pay.
 
 ## Is Loop Habit Tracker still being updated?
 
-Yes, just not on Google Play lately.
+Yes. After a quiet year on Google Play, the listing showed an update on December 19, 2026.
 
 ```fig-timeline
 title: Loop's recent dates
 Aug 14, 2025 | check | Version 2.3.1 released on GitHub
-Sep 14, 2025 | bell | Google Play listing last updated (its notes stop at 2.3.1) | strong
+Sep 14, 2025 | bell | Google Play listing updated (its notes stop at 2.3.1)
 Oct 17, 2026 | check | Version 2.3.2 released on GitHub, with four bug fixes | strong
 Oct 22, 2026 | check | Latest code change: habit categories, not yet in a release
-caption: Checked December 19, 2026. F-Droid lists version 2.3.2; Google Play doesn't have it yet.
+Dec 19, 2026 | bell | Google Play listing updated (seen December 21) | strong
+caption: Checked December 19, 2026; Google Play rechecked December 21. F-Droid lists version 2.3.2.
 source: [Loop's GitHub releases](https://github.com/iSoron/uhabits/releases)
 ```
 
-In our [table of 43 habit apps](/blog/habit-apps-still-updated/), Loop sat in the "a year or more without an update" group on Google Play. That's true of the listing, not the project. Code changes from after the 2.3.2 release fix habit scores for non-daily habits, fix missing days in CSV exports and add habit categories. The repository isn't archived, and its README says Loop is "developed entirely by volunteers". Loop 2.3, the version on Google Play, added support for Android 15 and 16.
+In our [table of 43 habit apps](/blog/habit-apps-still-updated/), Loop sat in the "a year or more without an update" group on Google Play when we first checked. That was true of the listing, not the project, and the listing has since been updated. Code changes from after the 2.3.2 release fix habit scores for non-daily habits, fix missing days in CSV exports and add habit categories. The repository isn't archived, and its README says Loop is "developed entirely by volunteers". Loop 2.3, the version on Google Play, added support for Android 15 and 16.
 
 If you want 2.3.2 now, the README lists two other sources: [F-Droid](https://f-droid.org/app/org.isoron.uhabits) and the APK on the GitHub releases page, which won't update itself. Export a full backup before you switch sources (steps below).
 
@@ -120,7 +121,7 @@ Starting fresh on January 1? The free [New Year Proof Challenge](/blog/new-year-
 
 ### Is Loop Habit Tracker dead?
 
-No. Its Google Play listing was last updated on September 14, 2025, but the open-source project released version 2.3.2 on GitHub on October 17, 2026, and code changes continued after that.
+No. The open-source project released version 2.3.2 on GitHub on October 17, 2026, code changes continued after that, and the Google Play listing showed an update on December 19, 2026.
 
 ### Is Loop Habit Tracker available on iPhone?
 

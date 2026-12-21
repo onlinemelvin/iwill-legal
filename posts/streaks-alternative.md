@@ -46,7 +46,7 @@ It's on iPhone and Android, and free for up to four habits. Pro unlocks unlimite
 
 In a set of studies published in the *Journal of Consumer Research*, people were less likely to keep up a behavior after their streak broke, and the effect was weaker when they could "repair" the broken streak ([Silverman and Barasch, 2023](https://www.colorado.edu/business/faculty-research/2023/04/19/or-track-how-broken-streaks-affect-consumer-decisions)). A score that bends instead of snapping is a built-in repair.
 
-**Skip it if:** you also use an iPhone. Loop is Android only, and with no account, there's no syncing between devices. Its last Play Store update was in September 2025.
+**Skip it if:** you also use an iPhone. Loop is Android only, and with no account, there's no syncing between devices. Its Play Store listing was updated on December 19, 2026.
 
 ## Which Streaks alternative logs habits for you on Android? Habitify
 

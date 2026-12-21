@@ -1,8 +1,8 @@
 ---
 title: "Which habit tracker apps are still being updated? 43 checked"
-description: "We read the last-update date of 43 habit and alarm apps on the App Store and Google Play. 33 are active. Five have gone a year or more without an update."
+description: "We read the last-update date of 43 habit and alarm apps on the App Store and Google Play. 34 are active. Four have gone a year or more without an update."
 date: 2026-12-17
-updated: "2026-12-17"
+updated: "2026-12-21"
 keyword: "habit tracker apps still updated"
 topic: "Habits"
 kicker: "Is anyone still *home*?"
@@ -16,7 +16,7 @@ An app can sit in the store for years after its last update. It still downloads.
 
 So we looked up one plain fact for 43 habit and alarm apps: the date of the last update on each store.
 
-> **The short answer:** Of 43 apps checked on December 17, 2026, 33 had an update in the previous 60 days on at least one store, including Habitica, Streaks, Habitify, Finch and Alarmy. Five had gone 12 months or more without an update on every store that lists them: Avocation, I Can't Wake Up!, Habit Rabbit, Rabit and (on Google Play) Loop Habit Tracker. Two of the 33 are up to date on one store and quiet on the other: HabitShare and Way of Life.
+> **The short answer:** Of 43 apps checked on December 17, 2026 (Loop rechecked December 21), 34 had an update in the previous 60 days on at least one store, including Habitica, Streaks, Habitify, Finch and Alarmy. Four had gone 12 months or more without an update on every store that lists them: Avocation, I Can't Wake Up!, Habit Rabbit and Rabit. Two of the 33 are up to date on one store and quiet on the other: HabitShare and Way of Life.
 
 **How we checked:** iPhone dates are the "current version release date" from Apple's US App Store lookup API. Android dates are the "Updated on" line of each US Google Play listing. Both were read on December 17, 2026. "n/a" means the app has no listing on that store, or we didn't find one. Dates change, so look at the store page before you decide.
 
@@ -30,7 +30,7 @@ Where it matters most is in apps that depend on the phone's own plumbing: alarms
 
 ## Which apps had an update in the last 60 days?
 
-Thirty-three of them. Here are 31, sorted by name, not by quality. The other two are up to date on one store only, and they have their own section further down.
+Thirty-four of them, counting Loop, whose Google Play listing showed an update on December 19 (rechecked December 21). Here are 32, sorted by name, not by quality. The other two are up to date on one store only, and they have their own section further down.
 
 | App | iPhone: last update | Android: last update |
 |---|---|---|
@@ -53,6 +53,7 @@ Thirty-three of them. Here are 31, sorted by name, not by quality. The other two
 | Habitify | Dec 9, 2026 | Dec 14, 2026 |
 | HabitKit | Dec 10, 2026 | Dec 9, 2026 |
 | HabitNow | n/a | Nov 6, 2026 |
+| Loop Habit Tracker | n/a | Dec 19, 2026 |
 | **iWill (ours)** | Dec 17, 2026 | Dec 16, 2026 |
 | (Not Boring) Habits | Dec 10, 2026 | n/a |
 | Productive | Dec 14, 2026 | Dec 14, 2026 |
@@ -86,19 +87,18 @@ Beeminder is mostly a website, and its Android app is one way in among several, 
 
 ## Which apps have gone a year or more without an update?
 
-Five, on every store that lists them. They're all still available to download.
+Four, on every store that lists them. They're all still available to download.
 
 | App | iPhone: last update | Android: last update | Time since the newer date |
 |---|---|---|---|
 | Avocation | Jun 26, 2023 | Apr 15, 2023 | About 3 years 6 months |
 | I Can't Wake Up! | n/a | Jul 7, 2023 | About 3 years 5 months |
-| Loop Habit Tracker | n/a | Sep 14, 2025 | About 15 months |
 | Habit Rabbit | Nov 18, 2025 | Nov 14, 2025 | About 13 months |
 | Rabit | Oct 23, 2024 | Nov 20, 2025 | About 13 months |
 
 Two things to know before you read too much into this table.
 
-**Loop Habit Tracker is a special case.** Loop is open source, and its code is public. The Google Play listing says September 14, 2025, but the project published version 2.3.2 on [its GitHub releases page](https://github.com/iSoron/uhabits/releases) on October 17, 2026. So the work hasn't stopped; the store listing just hasn't caught up. It's a good example of why one date isn't the whole story.
+**Update, December 21: Loop Habit Tracker has left this table.** When we first checked on December 17, Loop's Google Play listing still said September 14, 2025, even though the open-source project had published version 2.3.2 on [its GitHub releases page](https://github.com/iSoron/uhabits/releases) on October 17, 2026. On December 21 the Play listing showed an update on December 19, 2026. It's a good example of why one date isn't the whole story.
 
 **Rabit's two listings show different developer names**, one on the App Store and another on Google Play. We've listed them together because they share the name, but we couldn't confirm they're run by the same team.
 
@@ -152,7 +152,7 @@ Yes. Alarmy's App Store listing showed an update on December 12, 2026 and its Go
 
 ### Has Loop Habit Tracker been abandoned?
 
-Not according to its code. The Google Play listing was last updated on September 14, 2025, but the open-source project published version 2.3.2 on GitHub on October 17, 2026.
+No. Its Google Play listing showed an update on December 19, 2026, and the open-source project published version 2.3.2 on GitHub on October 17, 2026.
 
 ### How often should a habit app be updated?
 
