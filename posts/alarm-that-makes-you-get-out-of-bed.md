@@ -94,7 +94,7 @@ People are hard to argue with at 6:30, which is the point. They're also people, 
 
 Start with how your mornings actually go wrong, because that changes the answer.
 
-**You don't hear the alarm at all.** That's a volume and placement problem first. If you regularly sleep through loud alarms even after a full night's sleep, it's worth mentioning to a doctor.
+**You don't hear the alarm at all.** That's a volume and placement problem first. If you regularly sleep through loud alarms even after a full night's sleep, it's worth mentioning to a doctor. For alarms built for deep sleepers, see [alarm apps for heavy sleepers](/blog/alarm-app-for-heavy-sleepers/).
 
 **You hear it, turn it off, and drift back.** This is the most common one, and it's the one this whole post is about. You need an off switch outside the bed: a phone across the room, a code in another room, or a photo task somewhere you have to walk to.
 

@@ -51,7 +51,7 @@ Less than you've been told, probably. A Stockholm lab study found that regular s
 
 ### 1. Make snooze physically harder
 
-Move the alarm across the room. If you have to stand and walk to reach it, the “tap and roll over” deal is off. You can still walk back to bed, but now it's a choice you make standing up.
+Move the alarm across the room. If you have to stand and walk to reach it, the “tap and roll over” deal is off. You can still walk back to bed, but now it's a choice you make standing up. If you're trying to [wake up earlier this year](/blog/wake-up-early-resolution/), this one change does most of the work.
 
 ### 2. Decide the night before, and make it tiny
 
@@ -63,7 +63,7 @@ Delete the stack. Mass General Brigham sleep researcher Rebecca Robbins suggests
 
 ### 4. Make the alarm demand proof
 
-If you've tried everything and still snooze, use an alarm you can't silence with a tap. Some apps make you solve math problems or scan a barcode in another room. iWill, the app we make, keeps ringing until you take a photo that proves you did what you planned, like your made bed or a full glass of water on the counter. Tapping “done” doesn't count.
+If you've tried everything and still snooze, use an alarm you can't silence with a tap. Some apps make you solve math problems or scan a barcode in another room. iWill, the app we make, keeps ringing until you take a photo that proves you did what you planned, like your made bed or a full glass of water on the counter. Tapping “done” doesn't count. We compared the options in [alarm apps for heavy sleepers](/blog/alarm-app-for-heavy-sleepers/) and [the alarm that makes you get out of bed](/blog/alarm-that-makes-you-get-out-of-bed/).
 
 We built it this way because it changes the deal. Snoozing is easy when the alarm takes your word for it. When it wants a photo of a made bed, the quickest way to make the noise stop is to get up and make the bed. (More on that idea in [the habit tracker that asks for proof](/blog/habit-tracker-that-asks-for-proof/).)
 

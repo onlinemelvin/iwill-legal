@@ -68,7 +68,7 @@ Thirty-three of them. Here are 31, sorted by name, not by quality. The other two
 
 A note on our own row. iWill launched in late 2026, so of course it's been updated lately. Being new is its own risk: there's no track record yet, and far fewer reviews than anything else here. Weigh that the same way you'd weigh a quiet app.
 
-A few rows are worth a second look. Coach.me is current on iPhone, but its Android listing was last updated in March. stickK and Atoms are the other way round: Android this autumn, iPhone in February. If you use both kinds of phone, or might switch, check both columns.
+A few rows are worth a second look. Coach.me is current on iPhone, but its Android listing was last updated in March. [stickK](/blog/stickk-alternative/) and Atoms are the other way round: Android this autumn, iPhone in February. If you use both kinds of phone, or might switch, check both columns.
 
 ## Which apps were updated this year, but not lately?
 

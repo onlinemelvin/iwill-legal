@@ -96,7 +96,7 @@ Both are free to download with paid upgrades. Prices change, so check the store 
 
 ## Pick by how your mornings go wrong
 
-- **You do the mission and fall back asleep:** you need an off switch outside the bedroom. Move the phone, or use a photo task in another room.
+- **You do the mission and fall back asleep:** you need an off switch outside the bedroom (more in [alarm apps for heavy sleepers](/blog/alarm-app-for-heavy-sleepers/)). Move the phone, or use a photo task in another room.
 - **You found a workaround:** pick something that's hard to fake, like a photo that has to show something real, or a person who checks.
 - **You get up but crash later:** that's a sleep problem, not an alarm problem. Look at your bedtime first, and talk to a doctor if you're exhausted after a full night.
 

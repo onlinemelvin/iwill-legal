@@ -16,7 +16,7 @@ Disclosure: we make iWill, one of the apps below. We've tried to be fair, includ
 
 **How we checked:** Sleep as Android's [Google Play page](https://play.google.com/store/apps/details?id=com.urbandroid.sleep&hl=en_US&gl=US) and [official docs](https://sleep.urbandroid.org/docs/), the Google Play pages of Alarmy and Sleep Cycle, and a US App Store search, all checked on December 18, 2026.
 
-> **The short answer:** If you want sleep tracking, a smart wake-up window or watch support, stay with Sleep as Android. On iPhone, where we found no Sleep as Android app, Sleep Cycle is the closest match. If you keep switching alarms off half asleep, Alarmy is the best-known mission alarm on both phones. If you want the alarm tied to a habit, iWill rings until a photo shows it done.
+> **The short answer:** If you want sleep tracking, a smart wake-up window or watch support, stay with Sleep as Android. On iPhone, where we found no Sleep as Android app, Sleep Cycle is the closest match. If you keep switching alarms off half asleep, Alarmy is the best-known mission alarm on both phones. If you want the alarm tied to a habit, iWill rings until a photo shows it done, like [an alarm that makes you get out of bed](/blog/alarm-that-makes-you-get-out-of-bed/).
 
 ## What does Sleep as Android actually do?
 

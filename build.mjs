@@ -207,7 +207,7 @@ function topBar(base) {
 }
 
 function footer(base) {
-  return `<div class="wrap"><footer><span class="by">© ${new Date().getFullYear()} iWill, by CayKen</span><a href="${base}blog/">Blog</a><a href="${base}about/">About</a><a href="${base}press/">Press</a><a href="${base}privacy/">Privacy</a><a href="${base}terms/">Terms</a><a href="${base}delete-data/">Delete your data</a><a href="https://www.trustpilot.com/review/getiwill.app" rel="noopener">Trustpilot</a><a href="https://gohaven.app/">Haven, our family app</a><a href="mailto:${site.contact}">Contact</a></footer></div></body></html>`;
+  return `<div class="wrap"><footer><span class="by">© ${new Date().getFullYear()} iWill, by <a href="https://cayken.io/">CayKen</a></span><a href="${base}blog/">Blog</a><a href="${base}about/">About</a><a href="${base}press/">Press</a><a href="${base}privacy/">Privacy</a><a href="${base}terms/">Terms</a><a href="${base}delete-data/">Delete your data</a><a href="https://www.trustpilot.com/review/getiwill.app" rel="noopener">Trustpilot</a><a href="https://gohaven.app/">Haven, our family app</a><a href="mailto:${site.contact}">Contact</a></footer></div></body></html>`;
 }
 
 /** The two store badges, tagged for this page's source. */
@@ -256,6 +256,43 @@ function rated(base) {
 }
 
 const HABITS = ['Get out of bed', 'Make my bed', 'Drink a glass of water', 'Work out', 'Stretch for 5 minutes', 'Take my vitamins', 'Read 10 pages', 'Walk the dog', 'Study for an hour', 'Floss', 'Meditate', 'Go to bed on time'];
+
+// The home page's "Guides" list: the posts closest to page 1 in Google and the ones for our
+// main searches (Search Console, 2026-12-21). A link from the home page is the strongest
+// internal link the site can give. Titles and descriptions come from each post's front matter.
+const HOME_GUIDES = [
+  'alarm-that-makes-you-get-out-of-bed',
+  'alarm-app-for-heavy-sleepers',
+  'habit-tracker-that-asks-for-proof',
+  'best-accountability-apps',
+  'best-habit-tracker-app-compared',
+  'drink-water-reminder-app',
+  'stickk-alternative',
+  'new-year-proof-challenge',
+];
+function homeGuides(base) {
+  const field = (src, name) => {
+    const m = src.match(new RegExp(`^${name}:\\s*(".*")\\s*$`, 'm'));
+    return m ? JSON.parse(m[1]) : null;
+  };
+  const items = HOME_GUIDES.flatMap((slug) => {
+    if (!fs.existsSync(`posts/${slug}.md`)) return [];
+    const src = fs.readFileSync(`posts/${slug}.md`, 'utf8').split(/^---\s*$/m)[1] ?? '';
+    const title = field(src, 'title');
+    if (!title || field(src, 'draft') === 'true') return [];
+    return [`<li><a href="${base}blog/${slug}/"><b>${esc(title)}</b><span>${esc(field(src, 'description') ?? '')}</span></a></li>`];
+  });
+  return items.length
+    ? `<section>
+    <span class="eyebrow reveal">Guides</span>
+    <h2 class="reveal">From the iWill blog</h2>
+    <ul class="posts guides reveal">${items.join('')}</ul>
+    <p class="fine"><a href="${base}blog/">All posts</a></p>
+  </section>
+
+  `
+    : '';
+}
 
 const FAQ = [
   ['Is iWill free?', 'Yes. The free plan covers alarms for all your habits, photo proof on one of them, and this week’s progress. iWill Pro adds photo proof on every habit, your full history, the calendars and heatmaps, the widget, an accountability buddy and more.'],
@@ -383,7 +420,7 @@ function landing({ base, links, welcome = '' }) {
     </div>
   </section>
 
-  <section>
+  ${homeGuides(base)}<section>
     <div class="cta reveal">
       <h2>Do the thing you said you would</h2>
       <p>Start with one small habit tomorrow morning.</p>

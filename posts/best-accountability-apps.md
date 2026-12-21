@@ -64,7 +64,7 @@ It's free to download. Its US App Store listing shows subscriptions such as Forf
 
 [stickK](https://apps.apple.com/us/app/stickk-goals-accountability/id776128765) was created by behavioral economists from Yale and turns a goal into a commitment contract. You set the goal and the timeline, and you invite a referee, a friend or coworker who verifies your reports. ("We'll take their word over yours, so pick wisely!") Stakes are optional. If you fail, the money goes to a friend, a charity, or an "anti-charity," a cause you oppose. That last one is its most popular option.
 
-**Skip it if:** you want daily nudges at the moment of the habit. stickK is about reporting progress to your referee, daily, weekly or at the end, not about reminders that ring.
+**Skip it if:** you want daily nudges at the moment of the habit. stickK is about reporting progress to your referee, daily, weekly or at the end, not about reminders that ring. If that's what you're missing, see our [stickK alternative](/blog/stickk-alternative/) guide.
 
 ## Which accountability app is best with friends, for free? HabitShare
 

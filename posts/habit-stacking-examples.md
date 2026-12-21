@@ -43,7 +43,7 @@ Borrow these or use them as a pattern. Each new habit is deliberately small.
 
 - After I sit down at my desk, I will write today's most important task on a sticky note.
 - After a meeting ends, I will write down the next step before I open anything else.
-- After I get back from lunch, I will refill my water bottle.
+- After I get back from lunch, I will refill my water bottle. (If you forget this one, a [drink water reminder app](/blog/drink-water-reminder-app/) can ring for it.)
 - After I close my laptop for the day, I will write tomorrow's first task.
 
 ### Evening

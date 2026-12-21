@@ -127,7 +127,7 @@ If you want company, the [New Year Proof Challenge](/blog/new-year-proof-challen
 
 ### What is a good 30-day challenge for beginners?
 
-Pick something that takes under ten minutes and fits an existing routine: make your bed, drink water with each meal, or read ten pages before bed.
+Pick something that takes under ten minutes and fits an existing routine: make your bed, [drink water with each meal](/blog/drink-water-reminder-app/), or read ten pages before bed.
 
 ### Should I do more than one 30-day challenge at once?
 

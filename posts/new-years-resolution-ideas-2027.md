@@ -142,7 +142,7 @@ For company in the first month, the [New Year Proof Challenge](/blog/new-year-pr
 
 ### What are good New Year's resolution ideas for 2027?
 
-Small, specific habits: 10 pages after dinner, water with every meal, a 20-minute walk after lunch, a made bed. Pick one you actually care about.
+Small, specific habits: 10 pages after dinner, [water with every meal](/blog/drink-water-reminder-app/), a 20-minute walk after lunch, a made bed. Pick one you actually care about.
 
 ### What is the difference between a resolution and a habit?
 
