@@ -18,7 +18,7 @@ So we looked up one plain fact for 43 habit and alarm apps: the date of the last
 
 > **The short answer:** Of 43 apps checked on December 17, 2026 (Loop rechecked December 21), 34 had an update in the previous 60 days on at least one store, including Habitica, Streaks, Habitify, Finch and Alarmy. Four had gone 12 months or more without an update on every store that lists them: Avocation, I Can't Wake Up!, Habit Rabbit and Rabit. Two of the 34 are up to date on one store and quiet on the other: HabitShare and Way of Life.
 
-**How we checked:** iPhone dates are the "current version release date" from Apple's US App Store lookup API. Android dates are the "Updated on" line of each US Google Play listing. Both were read on December 17, 2026. "n/a" means the app has no listing on that store, or we didn't find one. Dates change, so look at the store page before you decide.
+**How we checked:** iPhone dates are the "current version release date" from Apple's US App Store lookup API. Android dates are the "Updated on" line of each US Google Play listing. Both were read on December 17, 2026. "n/a" means the app has no listing on that store, or we didn't find one. Dates change, so look at the store page before you decide. The full table is free to download and reuse as a dataset (CSV, CC BY 4.0): [doi.org/10.5281/zenodo.25503524](https://doi.org/10.5281/zenodo.25503524).
 
 ## What does an update date tell you, and what doesn't it?
 
