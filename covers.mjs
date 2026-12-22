@@ -18,6 +18,27 @@ const args = process.argv.slice(2);
 const all = args.includes('--all');
 const only = args.filter((a) => !a.startsWith('--'));
 
+// COVERS_CDP=<port>: take the screenshot in an Edge already running with --remote-debugging-port,
+// for when headless Edge writes nothing (it did on 2026-12-22 while other Edge windows were open).
+const CDP = process.env.COVERS_CDP;
+async function cdpShot(url, png) {
+  const base = `http://127.0.0.1:${CDP}`;
+  const t = await (await fetch(`${base}/json/new?about:blank`, { method: 'PUT' })).json();
+  const ws = new WebSocket(t.webSocketDebuggerUrl);
+  await new Promise((r) => (ws.onopen = r));
+  let n = 0;
+  const pending = new Map();
+  ws.onmessage = (e) => { const m = JSON.parse(e.data); if (pending.has(m.id)) { pending.get(m.id)(m); pending.delete(m.id); } };
+  const send = (method, params = {}) => new Promise((r) => { const i = ++n; pending.set(i, r); ws.send(JSON.stringify({ id: i, method, params })); });
+  await send('Emulation.setDeviceMetricsOverride', { width: 1200, height: 630, deviceScaleFactor: 1, mobile: false });
+  await send('Page.navigate', { url });
+  await new Promise((r) => setTimeout(r, 3000));
+  const shot = await send('Page.captureScreenshot', { format: 'png', clip: { x: 0, y: 0, width: 1200, height: 630, scale: 1 } });
+  fs.writeFileSync(png, Buffer.from(shot.result.data, 'base64'));
+  ws.close();
+  await fetch(`${base}/json/close/${t.id}`);
+}
+
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const front = (file) => {
   const m = fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n').match(/^---\n([\s\S]*?)\n---/);
@@ -59,7 +80,8 @@ for (const f of fs.readdirSync('posts').filter((f) => f.endsWith('.md'))) {
   const html = path.join(tmp, `${slug}.html`);
   const png = path.join(tmp, `${slug}.png`);
   fs.writeFileSync(html, page({ kicker: fm.kicker || fm.title, topic: fm.topic, screen: fm.screen }));
-  execFileSync(EDGE, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--allow-file-access-from-files', '--force-device-scale-factor=1', '--window-size=1200,630', '--virtual-time-budget=6000', `--screenshot=${png}`, `file:///${html.replace(/\\/g, '/')}`], { stdio: 'ignore' });
+  if (CDP) await cdpShot(`file:///${html.replace(/\\/g, '/')}`, png);
+  else execFileSync(EDGE, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--allow-file-access-from-files', '--force-device-scale-factor=1', '--window-size=1200,630', '--virtual-time-budget=6000', `--screenshot=${png}`, `file:///${html.replace(/\\/g, '/')}`], { stdio: 'ignore' });
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', png, '-q:v', '3', out]);
   console.log(`made ${out}`);
   made++;
