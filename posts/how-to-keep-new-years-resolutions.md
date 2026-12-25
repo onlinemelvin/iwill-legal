@@ -6,7 +6,7 @@ keyword: "how to keep new years resolutions"
 topic: "Resolutions"
 kicker: "Make it to *February*"
 screen: "progress-poster.jpg"
-updated: "2026-12-16"
+updated: "2026-12-25"
 ---
 It's mid-December, so the list is already forming somewhere in the back of your head. Gym. Water. Read more. Phone less. Become, broadly speaking, a different person by the second week of January.
 
@@ -36,7 +36,7 @@ caption: The steepest drop comes in the first month.
 source: an earlier two-year study, cited in [Oscarsson et al., 2020](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0234097)
 ```
 
-Strava once went through 31.5 million workouts uploaded in January and named the second Friday of the month as the day motivation drops off ([BikeRadar](https://www.bikeradar.com/news/today-is-the-day-we-lose-motivation-strava-says)). Strava calls it Quitter's Day, and the exact day moves from year to year, but it keeps landing in the second or third week of January. Put that stretch in your calendar, if only out of spite.
+Strava once went through 31.5 million workouts uploaded in January and named the second Friday of the month as the day motivation drops off ([BikeRadar](https://www.bikeradar.com/news/today-is-the-day-we-lose-motivation-strava-says)). Strava calls it Quitter's Day, and the exact day moves from year to year, but it keeps landing in the second or third week of January. For 2027, Strava names Tuesday, January 12 ([Endurance.biz](https://endurance.biz/2026/industry-news/strava-x-runna-data-pinpoints-second-tuesday-of-january-as-quitters-day/)). Put that stretch in your calendar, if only out of spite.
 
 Everything below is about getting through those first few weeks.
 
@@ -107,8 +107,8 @@ Then make every day checkable, so "I sort of did it" doesn't count.
 title: Your January, one proof a day
 month: 2027-01
 mark: 1 | Day 1. Start small.
-mark: 8 | The second Friday. In 2018 that was the day Strava saw motivation drop off.
 mark: 9 | The day after a miss. Never miss twice.
+mark: 12 | Strava's Quitter's Day for 2027: the second Tuesday.
 mark: 31 | Day 31: a month of proof.
 ```
 

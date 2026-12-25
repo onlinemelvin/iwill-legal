@@ -120,8 +120,9 @@ Quitter's Day is Strava's name for the day in January when people are most likel
 - **2018: Friday, January 12.** Strava looked at 31.5 million activities uploaded that January and named the second Friday ([BikeRadar](https://www.bikeradar.com/news/today-is-the-day-we-lose-motivation-strava-says)).
 - **2019: Thursday, January 17** ([Endurance.biz](https://endurance.biz/2020/industry-news/january-19th-2020-dubbed-quitters-day-by-strava/)).
 - **2020: Sunday, January 19,** based on more than 822 million activities uploaded during 2019 (same source).
+- **2027: Tuesday, January 12.** In a December 18, 2026 release with its running app Runna, Strava says Quitter's Day "falls on the second Tuesday of January". This time it explained the method: it looked at how often people uploaded activities in the first two weeks of January 2026, and counted the first gap longer than a person's usual rhythm as a routine break ([Endurance.biz](https://endurance.biz/2026/industry-news/strava-x-runna-data-pinpoints-second-tuesday-of-january-as-quitters-day/)).
 
-Strava hasn't published a detailed method, and we couldn't find its original announcements on its own site, so those links are press coverage. Be wary of any fixed rule like "always the second Friday", and wait for Strava's own announcement for this year's date.
+So the "second Friday" rule you'll see repeated in many articles is out of date: Strava's own 2027 date is a Tuesday. We couldn't find the original announcements on Strava's site, so these links are press coverage.
 
 ## Do gyms really get busier in January?
 
@@ -170,7 +171,7 @@ Exercise. In YouGov's US poll for 2026, exercising more was the top pick at 25%,
 
 ### When do most people give up on their resolutions?
 
-The steepest drop is in the first month: in Norcross's study, 77% were still going after a week and 55% after a month. Strava's Quitter's Day fell between January 12 and January 19 in 2018-2020, and the date changes each year.
+The steepest drop is in the first month: in Norcross's study, 77% were still going after a week and 55% after a month. Strava's Quitter's Day fell between January 12 and January 19 in 2018-2020; for 2027, Strava names Tuesday, January 12.
 
 ### Do New Year's resolutions actually work?
 
