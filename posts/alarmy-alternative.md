@@ -49,7 +49,7 @@ yes-yes | Photo of the task done, checked by AI; A person who checks | Pick a ta
 caption: Our reading of the table above. Where each approach lands depends on how you set it up.
 ```
 
-These are approaches, not a ranking of apps. Alarmy itself has a photo mission, and plenty of apps mix several of these. The point is to choose an off switch that sleepy you can't run on autopilot.
+These are approaches, not a ranking of apps. Alarmy itself has a photo mission (we compare it with other [photo alarm apps](/blog/alarm-clock-that-makes-you-take-a-picture/)), and plenty of apps mix several of these. The point is to choose an off switch that sleepy you can't run on autopilot.
 
 ## The cheap fix, before any app
 

@@ -1,8 +1,8 @@
 ---
-title: "The best accountability apps, compared by what keeps you honest"
-description: "Seven accountability apps compared: photo proof, money on the line, a referee, friends, a game party, live co-working. Prices store-checked December 2026."
+title: "Best accountability apps for 2027: free, money, group and photo-proof picks"
+description: "The best accountability apps compared: free picks, money on the line (commitment contracts), group and couples apps, and photo proof. Store-checked December 2026."
 date: 2026-12-15
-updated: "2026-12-16"
+updated: "2026-12-25"
 keyword: "best accountability apps"
 topic: "Accountability"
 kicker: "Pick your *witness*"
@@ -22,7 +22,7 @@ Here's the idea behind the whole list. An accountability app is only as good as 
 |---|---|---|---|---|
 | iWill | An alarm that keeps ringing until a photo proves you did it | iPhone, Android | Free; Pro $4.99/mo, $29.99/yr or $59.99 once | Small daily habits you keep skipping |
 | Forfeit | A stake you lose if you don't send proof in time | iPhone, iPad, Android, Mac, web | Free download; Premium $7.99 or Pro $12.99 subscription, plus your stakes | People who need real stakes |
-| Beeminder | A pledge you pay if you go off track | Web, Android, iPhone | Free goals; pledges from $5; premium from $8/mo | Data-minded people with measurable goals |
+| Beeminder | A pledge you pay if you go off track | Web, Android (iPhone app not on the US App Store, Dec 25) | Free goals; pledges from $5; premium from $8/mo | Data-minded people with measurable goals |
 | stickK | A commitment contract and a referee | Web, iPhone | Free download; stakes optional | One big goal, like quitting something |
 | HabitShare | Friends who can see your habits | iPhone, Android | Free | Tracking with friends, for free |
 | Habitica | A party of friends in a role-playing game | iPhone, Android, web | Free; optional subscription | Gamers |
@@ -46,7 +46,7 @@ I built it because I kept snoozing water reminders. Every app believed me when I
 
 **Skip it if:** your goal can't be photographed ("call my mom", "be patient"), or it's one big goal rather than a daily habit. It's also new: it launched in December 2026, so it has far fewer reviews than most apps here.
 
-## Which accountability app is best if money motivates you? Forfeit
+## Which money accountability app is best? Forfeit
 
 [Forfeit](https://www.forfeit.app/) is built on habit contracts. You set a task, a deadline and a stake. Then you send evidence: a photo checked by AI, a timelapse checked by a person, a GPS check-in, an Apple Health or Strava activity, a friend's word, and more. If you miss, "we take a stake from your card the moment you miss," in Forfeit's words, and for now that money is kept by Forfeit. You can appeal if life got in the way, unless you chose hard mode. It also has a wake-up option with calls and escalating consequences.
 
@@ -84,6 +84,14 @@ It's free to download. Its US App Store listing shows subscriptions such as Forf
 
 **Skip it if:** your habit happens away from a desk, like a workout, water or getting out of bed. It's for focused work, not daily habits.
 
+## Quick picks by what you searched for
+
+- **Best free accountability app:** HabitShare is free. Habitica is free with an optional subscription. Focusmate gives you 3 free sessions a week, and iWill's free plan includes photo proof on one reminder.
+- **Best money accountability app (commitment contract app):** Forfeit if you want to send proof and lose a stake when you don't, Beeminder for measurable goals with pledges, stickK for one big goal with a referee. Our [stickK alternative](/blog/stickk-alternative/), [Forfeit alternative](/blog/forfeit-alternative/) and [Beeminder alternative](/blog/beeminder-alternative/) pages compare them in more depth.
+- **Best group accountability app:** Habitica if your group likes games (parties fight bosses together), HabitShare to share chosen habits with friends for free, and Squad for 10 to 30-day group challenges. We compare six of them in [habit tracker with friends](/blog/habit-tracker-with-friends/).
+- **Best accountability app for couples:** HabitShare lets each of you pick which habits the other can see, and Streaks (Apple devices only) can share a habit with someone who also uses Streaks. iWill's buddy works if only one of you wants the app: your partner gets a note when you skip, and never sees your photos.
+- **Best accountability app for iPhone:** every app in the table runs on iPhone except Beeminder (not listed on the US App Store when we checked) and Focusmate, which works in a browser. iWill needs iOS 26.
+
 ## Pick by the witness you'll actually respond to
 
 | If you'd do it because... | Try |
@@ -102,6 +110,10 @@ Not sure? The research points two ways. Progress that's recorded or reported to 
 ### What is the best accountability app?
 
 It depends on what keeps you honest. iWill is best for small daily habits you keep skipping, because an alarm keeps ringing until a photo proves you did it. Forfeit and Beeminder are best if losing money motivates you. stickK suits one big goal with a referee, HabitShare and Habitica suit friends, and Focusmate suits work sessions.
+
+### What is a commitment contract app?
+
+An app where you set a goal and agree to a penalty, usually money, if you miss it. stickK is the best-known example, with optional stakes and a referee; Forfeit and Beeminder charge you when you miss or go off track. iWill has no money stakes: the alarm wants a photo instead.
 
 ### Is there a free accountability app?
 

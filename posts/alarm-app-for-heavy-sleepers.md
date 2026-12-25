@@ -1,12 +1,12 @@
 ---
-title: "Alarm apps for heavy sleepers: pick by how you sleep through it"
+title: "Best alarm apps for heavy sleepers: free picks for iPhone and Android"
 description: "The best alarm app for a heavy sleeper depends on which kind you are: you don't hear it, or you turn it off and go back to sleep. An honest comparison of Alarmy, Sleep as Android, iWill and your phone's own clock."
 date: 2026-12-15
 keyword: "alarm app for heavy sleepers"
 topic: "Mornings"
 kicker: "Which kind of *heavy sleeper* are you?"
 screen: "alarm.jpg"
-updated: "2026-12-15"
+updated: "2026-12-25"
 ---
 "Heavy sleeper" covers two different mornings. In one, the alarm rings for ten minutes and you never hear it. In the other, you hear it fine, turn it off, and wake up an hour later with no memory of doing so.
 
@@ -80,5 +80,23 @@ A QR code or NFC tag stuck to the bathroom mirror passes the second test. A phot
 ## Price
 
 Your phone’s clock is free. Alarmy and iWill are free to download with paid upgrades, and Sleep as Android is free to try. Prices change, so check the store page. iWill's free plan includes photo proof on one reminder, which is enough for a wake-up alarm. iWill Pro ($4.99 a month, $29.99 a year, or $59.99 once) adds photo proof on every reminder, an accountability buddy and your full history.
+
+## Frequently asked questions
+
+### What is the best alarm app for heavy sleepers?
+
+It depends on why you sleep through alarms. If you don't hear it, fix volume, placement and timing first; Sleep as Android's smart wake-up helps on Android. If you hear it and switch it off half asleep, pick an alarm with an off switch that needs a waking brain: Alarmy's missions, a QR code or NFC tag away from the bed, or iWill's photo of the task done.
+
+### What is the best free alarm app for heavy sleepers?
+
+Your phone's own clock is free, and often enough once the phone charges out of reach. Alarmy and iWill are free to download with paid upgrades, and Sleep as Android is free to try. iWill's free plan includes photo proof on one reminder, which covers a wake-up alarm.
+
+### What is the best alarm app for heavy sleepers on iPhone?
+
+Alarmy and iWill both run on iPhone (iWill needs iOS 26 or later). Sleep as Android is Android only.
+
+### Is there an alarm that makes you get out of bed?
+
+Yes: any alarm whose off switch lives outside the bedroom. A QR code on the bathroom mirror or a photo of you at the kitchen sink both work. We compare the options in [the alarm that makes you get out of bed](/blog/alarm-that-makes-you-get-out-of-bed/) and [alarm clocks that make you take a picture](/blog/alarm-clock-that-makes-you-take-a-picture/).
 
 If you've already beaten the math and the shaking, iWill is free on [iPhone](https://apps.apple.com/app/apple-store/id6840056035?pt=129882775&ct=blog&mt=8) and [Android](https://play.google.com/store/apps/details?id=app.iwill.habits&referrer=utm_source%3Dblog%26utm_medium%3Dpost%26utm_campaign%3Dheavy-sleepers).

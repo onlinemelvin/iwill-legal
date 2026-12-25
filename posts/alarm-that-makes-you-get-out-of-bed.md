@@ -67,6 +67,8 @@ The weak spot is you, at 11 p.m., deciding the code would be "more convenient" o
 
 ## Photo-proof alarms: you decide what "up" means
 
+Several apps now have an alarm clock that makes you take a picture, and they differ a lot in what the photo proves; we compare six in [alarm clock that makes you take a picture](/blog/alarm-clock-that-makes-you-take-a-picture/).
+
 This is our category, so take this section with the right pinch of salt. We make iWill: it rings like a real alarm until you [take a photo that proves you did the thing](/blog/habit-tracker-that-asks-for-proof/). Tapping "done" doesn't count.
 
 I built it because I was struggling to drink water. I tried different apps that had reminders, but I kept snoozing them. Mornings have the exact same problem. A reminder you can dismiss from bed is really just a suggestion.

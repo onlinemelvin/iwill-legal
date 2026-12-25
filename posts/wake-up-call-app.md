@@ -99,7 +99,7 @@ What it doesn't do: phone you, talk to you or track your sleep. It needs iOS 26 
 ## Which wake-up call should you pick?
 
 - **You sleep through alarms entirely:** a call that keeps coming back, like Snoozester's SecureAwake, or a real person.
-- **You wake up but go back to sleep:** you need an off switch outside the bedroom. A scan or photo mission in another room, or iWill with a task at the sink. Here's [why you keep hitting snooze](/blog/why-you-keep-hitting-snooze/) in the first place.
+- **You wake up but go back to sleep:** you need an off switch outside the bedroom. A scan or [photo alarm](/blog/alarm-clock-that-makes-you-take-a-picture/) in another room, or iWill with a task at the sink. Here's [why you keep hitting snooze](/blog/why-you-keep-hitting-snooze/) in the first place.
 - **You're traveling:** the hotel front desk.
 - **You want nicer mornings:** a smart speaker routine. Great for mood, weak for discipline.
 - **You need someone to care:** a friend with clear rules, or a buddy who sees your week.

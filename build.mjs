@@ -269,6 +269,8 @@ const HOME_GUIDES = [
   'drink-water-reminder-app',
   'stickk-alternative',
   'new-year-proof-challenge',
+  'alarm-clock-that-makes-you-take-a-picture',
+  'new-years-resolution-statistics',
 ];
 function homeGuides(base) {
   const field = (src, name) => {
@@ -456,7 +458,27 @@ const HOME_LD = JSON.stringify([
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     publisher: { '@type': 'Organization', name: 'CayKen' },
   },
-  { '@context': 'https://schema.org', '@type': 'WebSite', name: 'iWill', url: `https://${site.domain}/` },
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: 'iWill', alternateName: ['iWill app', 'getiwill'], url: `https://${site.domain}/` },
+  // The brand as an entity, tied to its official profiles, so a search for "iWill" can find this site.
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'iWill',
+    alternateName: 'iWill app',
+    url: `https://${site.domain}/`,
+    logo: `https://${site.domain}/assets/logo.png`,
+    email: 'hello@getiwill.app',
+    sameAs: [
+      `https://apps.apple.com/app/id${site.appStoreId}`,
+      `https://play.google.com/store/apps/details?id=${site.playPackage}`,
+      'https://www.pinterest.com/getiwill/',
+      'https://www.youtube.com/@getiwill',
+      'https://dev.to/getiwill',
+      'https://www.trustpilot.com/review/getiwill.app',
+      'https://doi.org/10.5281/zenodo.25503524',
+    ],
+    parentOrganization: { '@type': 'Organization', name: 'CayKen' },
+  },
   {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -468,7 +490,7 @@ const HOME_LD = JSON.stringify([
 fs.writeFileSync(
   'index.html',
   head({
-    title: 'iWill: Habit tracker & alarm that won’t stop until you do it',
+    title: 'iWill app: Habit tracker & alarm that won’t stop until you do it',
     description: HOME_DESCRIPTION,
     base: './',
     path: '',

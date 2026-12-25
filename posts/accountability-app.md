@@ -1,16 +1,18 @@
 ---
-title: "What an accountability app should actually do"
-description: "Most accountability apps are a checklist with a guilt trip. Here's what one should actually do, what the research says, and a 5-question test for your app."
+title: "What is an accountability app? What it should actually do (a 5-question test)"
+description: "What is an accountability app, and what should one actually do? The research behind accountability, four kinds of apps, and a 5-question test for yours."
 date: 2026-12-10
-keyword: "accountability app"
+keyword: "what is an accountability app"
 topic: "Accountability"
 kicker: "Someone, or something, *checks*"
 screen: "proof.jpg"
-updated: "2026-12-15"
+updated: "2026-12-25"
 ---
 A lot of so-called accountability apps are a to-do list with a guilt trip. You set a goal, you tap a checkbox, a little flame grows. On the day you don't feel like it, you tap the checkbox anyway. Or you don't open the app at all, and nobody ever finds out.
 
 That isn't accountability. Accountability means someone, or something, is going to check, and you know it ahead of time.
+
+So what is an accountability app? It's an app that puts a witness between you and your goal: a friend who sees your progress, money you lose if you skip, a live partner on video, or a check on proof such as a photo. If you just want names, our [best accountability apps](/blog/best-accountability-apps/) guide compares seven by what keeps you honest. This page is about what makes one work.
 
 So before you download anything, here's what an accountability app should actually do, what the research says about why, and a five-question test you can run on any app already on your phone. Yes, ours included.
 

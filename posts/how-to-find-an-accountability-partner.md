@@ -108,7 +108,7 @@ Week one runs on enthusiasm. Week two gets quiet. In 2018, Strava looked at 31.5
 
 A text thread and the agreement above will do the job.
 
-Apps help when the problem is forgetting: you forget to report, or your partner forgets to ask. If that's you, we compared [the best accountability apps](/blog/best-accountability-apps/) and wrote about [what an accountability app should actually do](/blog/accountability-app/).
+Apps help when the problem is forgetting: you forget to report, or your partner forgets to ask. If that's you, we compared [the best accountability apps](/blog/best-accountability-apps/) and wrote about [what an accountability app should actually do](/blog/accountability-app/). If you'd rather track together in one app, here's [which habit trackers work with friends](/blog/habit-tracker-with-friends/).
 
 ## Where iWill fits
 

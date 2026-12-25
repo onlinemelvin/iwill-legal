@@ -1,12 +1,12 @@
 ---
-title: "New Year's resolution statistics for 2027: what the research actually says"
-description: "How many people make resolutions, which ones, how long they last and what helps. Every number links to its study or survey, plus where "92% fail" came from."
+title: "New Year's resolution statistics 2027: success rate, top resolutions, when people quit"
+description: "New Year's resolution statistics: how many people make them, the most common ones, the success rate, when people quit. Every number links to its source."
 date: 2026-12-16
 keyword: "new years resolution statistics"
 topic: "Resolutions"
 kicker: "What the *numbers* really say"
 screen: "progress-poster.jpg"
-updated: "2026-12-16"
+updated: "2026-12-25"
 ---
 Every January the same numbers do the rounds. 92% of resolutions fail. Most people quit by the second Friday. Gyms are packed until February, then empty.
 

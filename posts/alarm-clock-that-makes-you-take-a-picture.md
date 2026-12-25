@@ -1,12 +1,12 @@
 ---
-title: "Alarm clock that makes you take a picture: 6 apps, and what the photo proves"
+title: "Alarm clock that makes you take a picture: 6 photo alarm apps compared"
 description: "Want an alarm clock that makes you take a picture to turn it off? We compared Alarmy, Wayk, Sleep as Android, iWill and more on what each photo actually proves."
 date: 2026-12-19
 keyword: "alarm clock that makes you take a picture"
 topic: "Mornings"
 kicker: "The photo is the *off switch*"
 screen: "camera.jpg"
-updated: "2026-12-19"
+updated: "2026-12-25"
 ---
 You've done the math problems and shaken the phone until your arm hurt. Now you've read that the best alarm makes you take a picture, because you can't photograph the bathroom sink from under the duvet.
 

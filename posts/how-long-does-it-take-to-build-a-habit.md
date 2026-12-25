@@ -66,7 +66,7 @@ The kind of habit matters too. In the review, drinking water became habitual mor
 
 The 21-day myth sets you up for an all-or-nothing streak, so one bad Wednesday feels like starting over.
 
-Lally's study found that "missing one opportunity to perform the behavior did not materially affect the habit formation process" ([James Clear](https://jamesclear.com/new-habit)). One skipped day is a blip, not a reset.
+Lally's study found that "missing one opportunity to perform the behavior did not materially affect the habit formation process" ([James Clear](https://jamesclear.com/new-habit)). One skipped day is a blip, not a reset. (Here's [what to do the day after you break a streak](/blog/what-to-do-when-you-break-a-streak/).)
 
 The small print: lots of missed repeats, even spread out, did seem to lower how automatic the habit eventually became ([BPS Research Digest](https://bps.org.uk/research-digest/how-form-habit)). The pattern matters more than any single day.
 

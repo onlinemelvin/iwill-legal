@@ -94,7 +94,7 @@ mark: 31 | Day 31: a month of proof.
 
 ## Tonight, in five minutes
 
-1. Choose your one habit and shrink it until you could do it on your worst day.
+1. Choose your one habit and shrink it until you could do it on your worst day. Not sure which? A quick [year-end review](/blog/year-end-reflection-questions/) usually points to it.
 2. Pick a time and a place: "After I ___, I will ___."
 3. Decide what the photo will show.
 4. Set it up in iWill, or print the tracker.
