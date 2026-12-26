@@ -115,6 +115,8 @@ The honest summary: depending on the study and how you define success, somewhere
 
 ## When is Quitter's Day?
 
+(How to get past it is in our [Quitter's Day guide](/blog/quitters-day/).)
+
 Quitter's Day is Strava's name for the day in January when people are most likely to drop their fitness resolutions. It comes from Strava's own data on activities its users upload, not from a survey, and the date moves every year:
 
 - **2018: Friday, January 12.** Strava looked at 31.5 million activities uploaded that January and named the second Friday ([BikeRadar](https://www.bikeradar.com/news/today-is-the-day-we-lose-motivation-strava-says)).

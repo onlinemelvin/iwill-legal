@@ -36,7 +36,7 @@ caption: The steepest drop comes in the first month.
 source: an earlier two-year study, cited in [Oscarsson et al., 2020](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0234097)
 ```
 
-Strava once went through 31.5 million workouts uploaded in January and named the second Friday of the month as the day motivation drops off ([BikeRadar](https://www.bikeradar.com/news/today-is-the-day-we-lose-motivation-strava-says)). Strava calls it Quitter's Day, and the exact day moves from year to year, but it keeps landing in the second or third week of January. For 2027, Strava names Tuesday, January 12 ([Endurance.biz](https://endurance.biz/2026/industry-news/strava-x-runna-data-pinpoints-second-tuesday-of-january-as-quitters-day/)). Put that stretch in your calendar, if only out of spite.
+Strava once went through 31.5 million workouts uploaded in January and named the second Friday of the month as the day motivation drops off ([BikeRadar](https://www.bikeradar.com/news/today-is-the-day-we-lose-motivation-strava-says)). Strava calls it Quitter's Day, and the exact day moves from year to year, but it keeps landing in the second or third week of January. For 2027, Strava names Tuesday, January 12 ([Endurance.biz](https://endurance.biz/2026/industry-news/strava-x-runna-data-pinpoints-second-tuesday-of-january-as-quitters-day/)). Put that stretch in your calendar, if only out of spite, and read our [Quitter's Day 2027 plan](/blog/quitters-day/) before it arrives.
 
 Everything below is about getting through those first few weeks.
 

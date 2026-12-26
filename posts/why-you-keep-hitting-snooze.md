@@ -26,7 +26,7 @@ source: [Mass General Brigham](https://news.massgeneralbrigham.org/en/dont-hit-s
 
 **The person who sets the alarm isn't the person who hears it.** At 11 p.m. you're thinking about tomorrow: the workout, the early start, the quiet hour before everyone else is up. At 6:30 a.m. you're thinking about the warm bed. The evening you makes the plan. The morning you gets the vote, and the morning you votes for nine more minutes.
 
-**The morning you isn't fully awake.** For a while after waking, your brain runs on what sleep scientists call sleep inertia: “grogginess, disorientation, drowsiness, and cognitive impairment,” in the [Sleep Foundation's words](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia), lasting anywhere from 15 to 60 minutes. That's the brain you're asking to make a tough decision.
+**The morning you isn't fully awake.** For a while after waking, your brain runs on what sleep scientists call sleep inertia: “grogginess, disorientation, drowsiness, and cognitive impairment,” in the [Sleep Foundation's words](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia), lasting anywhere from 15 to 60 minutes. That's the brain you're asking to make a tough decision. (If it's not the snooze button but the alarm itself you sleep through, see [how to wake up a heavy sleeper](/blog/how-to-wake-up-a-heavy-sleeper/).)
 
 **Snooze costs nothing in the moment.** One tap and the noise stops. No effort, no consequence you can feel right then. Anything that easy and that rewarding gets repeated.
 

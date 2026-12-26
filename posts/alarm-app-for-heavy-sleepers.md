@@ -71,6 +71,8 @@ A QR code or NFC tag stuck to the bathroom mirror passes the second test. A phot
 
 ## A setup that works for most heavy sleepers
 
+The app is only half of it; the reasons you sleep through alarms, and the fixes that don't need an app, are in [how to wake up a heavy sleeper](/blog/how-to-wake-up-a-heavy-sleeper/).
+
 - **Phone charges outside the bedroom,** or at least out of arm's reach.
 - **One alarm, not five.** A row of alarms teaches you that the first four don't count. Here's [why you keep hitting snooze](/blog/why-you-keep-hitting-snooze/).
 - **An off switch that needs you standing somewhere else:** a code on the bathroom mirror, or a photo in the kitchen.

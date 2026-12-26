@@ -134,7 +134,7 @@ It helps but isn't required. Reliable replies matter more.
 
 ### How often should accountability partners check in?
 
-For a daily habit, a tiny daily check-in plus a short review every week or two. In the Dominican University study, the group sending weekly progress reports to a friend did best.
+For a daily habit, a tiny daily check-in plus a short review every week or two. In the Dominican University study, the group sending weekly progress reports to a friend did best. Doing this with three or four people? See [how to run an accountability group](/blog/accountability-group/).
 
 ### What if my accountability partner stops replying?
 

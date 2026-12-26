@@ -207,7 +207,7 @@ function topBar(base) {
 }
 
 function footer(base) {
-  return `<div class="wrap"><footer><span class="by">© ${new Date().getFullYear()} iWill, by CayKen</span><a href="${base}blog/">Blog</a><a href="${base}about/">About</a><a href="${base}press/">Press</a><a href="${base}privacy/">Privacy</a><a href="${base}terms/">Terms</a><a href="${base}delete-data/">Delete your data</a><a href="https://www.trustpilot.com/review/getiwill.app" rel="noopener">Trustpilot</a><a href="https://gohaven.app/">Haven, our family app</a><a href="mailto:${site.contact}">Contact</a></footer></div></body></html>`;
+  return `<div class="wrap"><footer><span class="by">© ${new Date().getFullYear()} iWill, by <a href="https://cayken.io/">CayKen</a></span><a href="${base}blog/">Blog</a><a href="${base}about/">About</a><a href="${base}press/">Press</a><a href="${base}privacy/">Privacy</a><a href="${base}terms/">Terms</a><a href="${base}delete-data/">Delete your data</a><a href="https://www.trustpilot.com/review/getiwill.app" rel="noopener">Trustpilot</a><a href="https://gohaven.app/">Haven, our family app</a><a href="mailto:${site.contact}">Contact</a></footer></div></body></html>`;
 }
 
 /** The two store badges, tagged for this page's source. */
@@ -456,7 +456,7 @@ const HOME_LD = JSON.stringify([
     applicationCategory: 'LifestyleApplication',
     installUrl: [`https://apps.apple.com/app/id${site.appStoreId}`, `https://play.google.com/store/apps/details?id=${site.playPackage}`],
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-    publisher: { '@type': 'Organization', name: 'CayKen' },
+    publisher: { '@type': 'Organization', name: 'CayKen', url: 'https://cayken.io/' },
   },
   { '@context': 'https://schema.org', '@type': 'WebSite', name: 'iWill', alternateName: ['iWill app', 'getiwill'], url: `https://${site.domain}/` },
   // The brand as an entity, tied to its official profiles, so a search for "iWill" can find this site.
@@ -477,7 +477,7 @@ const HOME_LD = JSON.stringify([
       'https://www.trustpilot.com/review/getiwill.app',
       'https://doi.org/10.5281/zenodo.25503524',
     ],
-    parentOrganization: { '@type': 'Organization', name: 'CayKen' },
+    parentOrganization: { '@type': 'Organization', name: 'CayKen', url: 'https://cayken.io/' },
   },
   {
     '@context': 'https://schema.org',
@@ -632,7 +632,7 @@ const author = site.author ?? { name: 'iWill', role: '', bio: [], links: [] };
 const authorUrl = `https://${site.domain}/about/`;
 const authorLd = {
   '@type': 'Person', name: author.name, url: authorUrl, jobTitle: author.role || undefined,
-  worksFor: { '@type': 'Organization', name: 'CayKen' }, sameAs: author.links?.length ? author.links.map((l) => l.url) : undefined,
+  worksFor: { '@type': 'Organization', name: 'CayKen', url: 'https://cayken.io/' }, sameAs: author.links?.length ? author.links.map((l) => l.url) : undefined,
   image: author.photo ? `https://${site.domain}/${author.photo}` : undefined,
 };
 const avatar = (base, size) =>
