@@ -20,7 +20,7 @@ Everything you need to write about iWill: facts, text you can quote, screenshots
 | **In one sentence** | A habit app that rings like an alarm and keeps ringing until you send a photo that proves you did the habit. |
 | **Price** | Free. iWill Pro is optional: $4.99 a month, $29.99 a year or $59.99 once (US prices). |
 | **Platforms** | iPhone (iOS 26 or later) and Android (7.0 or later) |
-| **Released** | App Store: November 27, 2026. Google Play: December 6, 2026. |
+| **Released** | App Store: November 29, 2026. Google Play: December 6, 2026. |
 | **Languages** | 17: English, Arabic, Chinese (Simplified and Traditional), Dutch, French, German, Hebrew, Indonesian, Italian, Japanese, Korean, Polish, Portuguese, Spanish, Swedish and Turkish |
 | **Developer** | CayKen, an independent studio in the United States |
 | **Download** | [App Store](https://apps.apple.com/app/id6840056035) · [Google Play](https://play.google.com/store/apps/details?id=app.iwill.habits) |
@@ -63,7 +63,7 @@ iWill is built for people who know what they should do and still put it off, inc
 
 **The full story:** Most habit apps trust you to tap "done". That works until the morning you don't feel like it, and a reminder is easy to dismiss when nobody checks.
 
-iWill treats a habit like an alarm. At the time you set, it rings, even when the app is closed. Stopping the alarm doesn't end it. For habits with photo proof, you have a couple of minutes to show the habit done. Take a photo of the made bed or the filled water bottle, and an AI check confirms it in a few seconds. If no photo comes, the alarm rings again.
+iWill treats a habit like an alarm. At the time you set, it rings, even when the app is closed. Stopping the alarm doesn't end it. For habits with photo proof, you have two minutes to show the habit done. Take a photo of the made bed or the filled water bottle, and an AI check confirms it in a few seconds. If no photo comes, the alarm rings again.
 
 Around that alarm, iWill keeps track of what you actually did. A month calendar for each habit shows the days you did it. A private proof journal keeps your photos on your phone, three in a row, each with its day and time. An accountability buddy, a friend you invite, can see your week and cheer you on with a tap without installing the app.
 
@@ -86,7 +86,7 @@ Raw screenshots from an iPhone at full resolution (1170 × 2532), with no frames
 
 ## About the developer
 
-iWill is made by CayKen, an independent studio in the United States. CayKen also makes Haven, a family organizer. iWill launched on the App Store on November 27, 2026 and on Google Play on December 6, 2026.
+iWill is made by CayKen, an independent studio in the United States. CayKen also makes Haven, a family organizer. iWill launched on the App Store on November 29, 2026 and on Google Play on December 6, 2026.
 
 ## Contact
 

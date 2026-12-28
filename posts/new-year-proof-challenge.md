@@ -42,7 +42,7 @@ One habit, because a single small habit you keep beats a list you meant to keep.
 
 1. **Pick one habit now.** Open the challenge from the card on the Today screen and choose a habit. You can pick it any time before January.
 2. **iWill rings at your time**, even when the app is closed. With photo proof on, the alarm keeps ringing until you take a photo of the habit done. An AI check confirms it in a few seconds.
-3. **Every day you do it fills in a 31-day strip** on your Today screen. The challenge screen shows January as a calendar, with days proven, days to go and your best run.
+3. **Every day you do it fills in a 31-day strip** on your Today screen. A day counts once the habit is done that day: by photo, or by tap for a habit without photo proof. The challenge screen shows January as a calendar, with days proven, days to go and your best run.
 4. **In the first week of February**, iWill shows how your January went.
 
 The challenge is free for everyone. The free plan includes photo proof on one habit, which is exactly what a one-habit challenge needs. Want a friend in on it? iWill Pro adds an accountability buddy who sees your week and hears about it when you skip (they don't need the app and never see your photos).
@@ -116,10 +116,10 @@ Nothing dramatic. The day stays empty and your best run is still there. Do it th
 
 ### Who sees my photos?
 
-Nobody. In iWill, each proof photo is sent only to check that one task and isn't kept; your history stays on your phone. An accountability buddy sees whether you did the habit, never the photo.
+No person. In iWill, each proof photo goes to iWill's server and to the AI check (Claude, from Anthropic) only to check that one task, and it isn't stored; your history stays on your phone. An accountability buddy sees whether you did the habit, never the photo.
 
 ### Can I do the challenge without the app?
 
-Yes. Print the [tracker](/assets/new-year-proof-challenge-tracker.pdf), take your daily photo with your phone's camera and tick the box. The app just makes the photo the only way to stop the reminder.
+Yes. Print the [tracker](/assets/new-year-proof-challenge-tracker.pdf), take your daily photo with your phone's camera and tick the box. The app just makes the photo the way to stop the alarm.
 
 iWill is free on [iPhone](https://apps.apple.com/app/apple-store/id6840056035?pt=129882775&ct=blog&mt=8) and [Android](https://play.google.com/store/apps/details?id=app.iwill.habits&referrer=utm_source%3Dblog%26utm_medium%3Dpost%26utm_campaign%3Dnew-year-proof-challenge). Pick your habit tonight, and we'll see you on January 31.

@@ -23,7 +23,7 @@ What you might not like is the rest of the deal: money on each goal that comes o
 
 If you miss, the consequence kicks in. The headline one is money. In Forfeit's own words, "We take a stake from your card the moment you miss. You set the amount." For now, that money is kept by Forfeit. But money isn't the only option: the site also lists texting a contact, calling a contact, emailing a contact, blocking apps and locking your Mac.
 
-You can appeal a miss, and the site says "a real person on our team reviews every appeal within 12 hours," unless you chose the Hard setting, where there's no way out by design. An AI coach called Overlord can call you for wake-ups and check-ins. It runs on iPhone, iPad, Android, Mac and the web, and people like it: 4.8 stars from about 390 ratings on the US App Store, 4.5 from about 430 on Google Play.
+You can appeal a miss: the site says an AI checks your appeal against rules you wrote yourself, and you can ask for a real human, "who answers within 12 hours," unless you chose the Hard setting, where there's no way out by design. An AI coach called Overlord can call you for wake-ups and check-ins. It runs on iPhone, iPad, Android, Mac and the web, and people like it: 4.8 stars from about 390 ratings on the US App Store, 4.5 from about 430 on Google Play.
 
 ## Why money stakes don't suit everyone
 
@@ -65,7 +65,7 @@ iWill rings like an alarm at the time you set, even when the app is closed. For 
 /assets/proof.jpg | Checked in seconds | iWill confirming the photo shows the task done
 ```
 
-So the pressure is the alarm, not the money. If you want a person too, invite an accountability buddy: they see what you did and skipped this week, don't need the app and never see your photos. Each proof photo is sent only to check that task and isn't kept. No ads. For real emergencies, Emergency Silence quiets everything for 1 hour.
+So the pressure is the alarm, not the money. If you want a person too, invite an accountability buddy: they see what you did and skipped this week, don't need the app and never see your photos. Each proof photo is sent only to check that task and isn't kept. No ads. For real emergencies, Emergency Silence quiets everything for 1 hour, up to 3 times a month, and never marks the habit done.
 
 The free plan includes photo proof on one reminder. iWill Pro ($4.99 a month, $29.99 a year or $59.99 once in the US) adds photo proof on every reminder, full history, month calendars, planned rest days, the buddy, a proof journal and custom alarm sounds. More on the idea in [a habit tracker that asks for proof](/blog/habit-tracker-that-asks-for-proof/).
 
@@ -97,7 +97,7 @@ Yes. iWill asks for a photo of the habit done and keeps ringing until it gets on
 
 ### How much does Forfeit cost?
 
-Forfeit is free to download. Its US App Store listing shows subscriptions such as Forfeit Premium ($7.99) and Forfeit Pro ($12.99), checked on December 16, 2026 (its website's FAQ still says $10.99 a month, so check the store before you pay). Any money you stake on a goal is separate and is only taken if you miss.
+Forfeit is free to download, but its pricing page says new accounts choose Premium or Pro to start using it. Its US App Store listing shows subscriptions such as Forfeit Premium ($7.99) and Forfeit Pro ($12.99), checked on December 28, 2026, while its website lists Premium at $5.99 a month or $49.99 a year and Pro at $10.99 a month or $79.99 a year, so check the price where you'll pay. Any money you stake on a goal is separate and is only taken if you miss.
 
 ### Does Forfeit keep the money if you fail?
 

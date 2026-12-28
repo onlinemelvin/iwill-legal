@@ -96,7 +96,7 @@ iWill can take the checking job off your partner, so neither of you has to be th
 
 Then you can make your partner your accountability buddy. They see what you did and skipped this week, and if you skip, they hear about it by email (or in the free app, if they install it). They never see your photos, and they don't need the app. The buddy is part of iWill Pro ($4.99 a month, $29.99 a year or $59.99 once). The free plan covers photo proof on one reminder, so if you both want the alarm, you each install it.
 
-What it doesn't do: no shared couple habits, no joint scoreboard and no chat. It's one person, one habit, one buddy. A goal you can't photograph, like "argue less," is a poor fit; keep that one for the Sunday review. It needs iOS 26 on iPhone, and it's new with few reviews.
+What it doesn't do: no shared couple habits, no joint scoreboard and no chat. Each of you has your own habits on your own phone, and the buddy watches from the side. A goal you can't photograph, like "argue less," is a poor fit; keep that one for the Sunday review. It needs iOS 26 on iPhone, and it's new with few reviews.
 
 Want a ready-made January? Do the free [New Year Proof Challenge](/blog/new-year-proof-challenge/) together: each of you picks one habit and proves it every day from January 1 to 31. Prefer paper? Print two copies of the [January habit tracker](/blog/habit-tracker-printable-2027/) and stick them side by side on the fridge.
 

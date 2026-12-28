@@ -49,7 +49,7 @@ There's good evidence that the "someone on the other side" part matters. A meta-
 |---|---|---|---|---|
 | iWill | An alarm that rings until a photo of the habit is checked | iPhone (iOS 26+), Android | Free; Pro $4.99/mo, $29.99/yr or $59.99 once | Your goal can't be photographed |
 | Habitify | Automatic logging from health and fitness apps | iPhone, iPad, Mac, Apple Watch, Android | Free; Pro $8.99/mo, $49.99/yr or $119.99 once | Your habit doesn't show up in any app's data |
-| stickK | A referee you invite, plus optional money at stake | Web, iPhone | Free; stakes optional | You want a nudge at the moment of the habit |
+| stickK | A referee you invite, plus optional money at stake | Web, iPhone, Android | Free; stakes optional | You want a nudge at the moment of the habit |
 | A friend | A photo you text them | Any phone | Free | You don't have someone who'll ask |
 
 **Habitify** is a plain tracker with a nice trick: with your permission, it logs progress from Apple Health, Google Health, Fitbit, Strava, Screen Time and RescueTime. A walk or a run counts because your phone or watch saw it. No birb, no story, just a calendar and streaks.

@@ -65,8 +65,8 @@ title: Your bed-making January
 month: 2027-01
 mark: 1 | Day 1. Make it before you look at your phone.
 mark: 4 | First workday morning. Same moment, less time.
-mark: 9 | First Saturday lie-in. Make it when you get up, whenever that is.
-mark: 18 | Halfway point. If it's automatic, add one tiny thing after it.
+mark: 9 | Saturday lie-in. Make it when you get up, whenever that is.
+mark: 16 | Halfway point. If it's automatic, add one tiny thing after it.
 mark: 31 | A month of made beds.
 ```
 

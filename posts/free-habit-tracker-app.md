@@ -13,7 +13,7 @@ You want to track a habit in January without paying for it. Fair. So you install
 
 "Free" means three different things in the app stores. Some apps are free with nothing held back. Some are free up to a limit. Some are free with optional extras. It helps to know which one you're getting before you put a year of streaks into it.
 
-> **The short answer:** Two apps here are completely free, with no purchases at all: Loop Habit Tracker, which is Android only, and HabitShare, whose iPhone app hasn't been updated since 2023. Habitica is free to play, with an optional subscription. HabitKit and Habitify are free for a few habits. iWill's free plan gives you a photo-proof alarm on one reminder; the buddy and full history are paid.
+> **The short answer:** Two apps here are completely free, with no purchases at all: Loop Habit Tracker, which is Android only, and HabitShare, whose iPhone app hasn't been updated since 2023. Habitica is free to play, with an optional subscription. HabitKit and Habitify are free for a few habits. iWill's free plan rings every habit as an alarm, with photo proof on one of them; the buddy and full history are paid.
 
 **How we checked:** prices, limits, ratings and update dates come from each app's US App Store listing (Apple's lookup API), its US Google Play listing and its official website, checked on December 27, 2026. Free plans change often, so look inside the app before you commit.
 
@@ -21,7 +21,7 @@ You want to track a habit in January without paying for it. Fair. So you install
 
 ```fig-columns
 check | Free, nothing held back | No purchases at all; No limit on habits; Nothing to upgrade to | Loop, HabitShare
-bell | Free up to a limit | A few habits free; Pay for more habits or features; Fine for one or two habits | HabitKit, Habitify, iWill
+bell | Free up to a limit | A few habits (or a key feature) free; Pay for more habits or features; Fine for one or two habits | HabitKit, Habitify, iWill
 sun | Free with optional extras | Core app is free; A subscription adds extras; You can ignore it | Habitica, Finch
 ```
 
@@ -37,7 +37,7 @@ The middle column isn't a trick. If you want one or two habits, a capped free pl
 | HabitKit | A few habits, with streaks, calendar, notes, reminders and backups | Pro: unlimited habits, charts, widgets (monthly, yearly or once) | iPhone, Android | None |
 | Habitify | 3 habits, per its pricing page | Plus or Pro: unlimited habits, automatic logging | iPhone, Mac, Android | None listed |
 | Finch | The self-care pet, goals and check-ins | Optional Finch Plus | iPhone, Android | None listed |
-| iWill | Photo proof on one reminder | Pro: $4.99/mo, $29.99/yr or $59.99 once | iPhone (iOS 26+), Android 7.0+ | None |
+| iWill | Every habit as an alarm; photo proof on one; this week's history | Pro: $4.99/mo, $29.99/yr or $59.99 once | iPhone (iOS 26+), Android 7.0+ | None |
 
 "None listed" means the store listing shows no ads label and the app's own description doesn't mention ads.
 
@@ -85,11 +85,11 @@ Disclosure again: this is our app, so weigh this section accordingly.
 
 Most free trackers trust your tap on "done." iWill doesn't. A habit rings like an alarm at the time you set, even when the app is closed, and with photo proof on, it keeps ringing until you take a photo of the habit done: the made bed, the empty glass, the shoes by the door. An AI check confirms it in a few seconds. The photo is sent only to check that task and isn't kept.
 
-**Free:** photo proof on one reminder, which covers one habit or a wake-up alarm. No ads. The [New Year Proof Challenge](/blog/new-year-proof-challenge/) is free for everyone too: pick one habit and prove it every day from January 1 to 31.
+**Free:** every habit rings as a real alarm, with snooze and Emergency Silence, and habits without photo proof are finished with a tap. Photo proof is free on one habit, such as your hardest one or a wake-up alarm. Habits can ring as often as every 4 hours, or at up to 3 set times a day, and history shows this week and your current streak. No ads. The [New Year Proof Challenge](/blog/new-year-proof-challenge/) is free for everyone too: pick one habit and prove it every day from January 1 to 31.
 
 **iWill Pro** ($4.99 a month, $29.99 a year or $59.99 once): photo proof on every reminder, full history, month calendars, planned rest days, an accountability buddy, a proof journal and custom alarm sounds. The buddy doesn't need the app. If you skip, they hear about it by email, or in the free app if they install it.
 
-**Skip it if:** you want ten habits free, your habit can't be photographed ("be more patient"), or you'd rather log quietly before bed. It needs iOS 26 on iPhone, and it launched in November and December 2026, so it has few reviews. There's no sleep tracking, no money stakes, no social feed and no game.
+**Skip it if:** you want photo proof on ten habits free, your habit can't be photographed ("be more patient"), or you'd rather log quietly before bed. It needs iOS 26 on iPhone, and it launched in November and December 2026, so it has few reviews. There's no sleep tracking, no money stakes, no social feed and no game.
 
 ## Which free habit tracker should you pick?
 
@@ -119,6 +119,6 @@ Most here don't. Loop, HabitKit and iWill have none, and HabitShare, Habitify an
 
 ### What's free in iWill?
 
-A photo-proof alarm on one reminder, the New Year Proof Challenge, and no ads. The accountability buddy, full history and photo proof on every reminder are in iWill Pro.
+Every habit as an alarm, photo proof on one habit, this week's history and your current streak, the New Year Proof Challenge, and no ads. The accountability buddy, full history and photo proof on every habit are in iWill Pro.
 
 iWill is free on [iPhone](https://apps.apple.com/app/apple-store/id6840056035?pt=129882775&ct=blog&mt=8) and [Android](https://play.google.com/store/apps/details?id=app.iwill.habits&referrer=utm_source%3Dblog%26utm_medium%3Dpost%26utm_campaign%3Dfree-habit-tracker-app).

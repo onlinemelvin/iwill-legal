@@ -93,7 +93,7 @@ Want a person too? Invite an accountability buddy, who doesn't need the app and 
 
 **Money is probably better if** softer pressure has already failed you, you're quitting something (you can't photograph not smoking), or your goal is a number a scale or tracker can check.
 
-What iWill doesn't do: no stakes or anti-charity, no health data or numeric goals, and a goal you can't photograph is a poor fit. It needs iOS 26 on iPhone, and it's new (launched November 27, 2026), with far fewer reviews than the apps above.
+What iWill doesn't do: no stakes or anti-charity, no health data or numeric goals, and a goal you can't photograph is a poor fit. It needs iOS 26 on iPhone, and it's new (launched on the App Store on November 29, 2026, and on Google Play on December 6), with far fewer reviews than the apps above.
 
 Not sure? iWill's free [New Year Proof Challenge](/blog/new-year-proof-challenge/) runs January 1 to 31: pick one habit and prove it every day. Miss a lot, and maybe money is your witness.
 
