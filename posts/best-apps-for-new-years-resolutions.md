@@ -36,7 +36,7 @@ Disclosure: this is our app.
 
 [iWill](https://getiwill.app/) rings like an alarm at the time you set, even when the app is closed, and keeps ringing until you take a photo that shows the habit done: the made bed, the empty water glass, the open book. An AI check confirms the photo in a few seconds. Tapping "done" doesn't count.
 
-For January, iWill runs the [New Year Proof Challenge](/blog/new-year-proof-challenge/). It's free for everyone, from January 1 to 31, 2027: pick one habit and prove it every day in January. Each proven day fills a 31-day strip on the Today screen, a month calendar shows days proven, days to go and your best run, and a recap arrives in the first week of February. You can pick your habit now.
+For January, iWill runs the [New Year Proof Challenge](/blog/new-year-proof-challenge/). It's free for everyone, from January 1 to 31, 2027: pick one habit and prove it every day in January. Each proven day fills a 31-day strip on the Today screen, a month calendar shows days proven, days to go and your best run, and for the first week of February, Today shows how January went. You can pick your habit now.
 
 ```fig-phones
 /assets/press/thumbs/challenge-today-card.jpg | Pick one habit | iWill's Today screen with the New Year Proof Challenge card

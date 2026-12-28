@@ -79,7 +79,7 @@ iWill moves the commitment from the contract to the moment. Each habit rings lik
 /assets/proof.jpg | Checked in seconds | iWill confirming the photo shows the task done
 ```
 
-Liked having a person involved? Add an accountability buddy, a referee with nothing to do: they see what you did and skipped this week, don't need the app and never see your photos. Each proof photo is sent only to check that task and isn't kept. No ads, and no money changes hands, ever.
+Liked having a person involved? Add an accountability buddy, a referee with nothing to do: they see what you did and skipped this week, don't need the app and never see your photos. Each proof photo is sent only to check that task and isn't kept. No ads, and no money at stake, ever.
 
 The free plan includes photo proof on one reminder. iWill Pro ($4.99 a month, $29.99 a year or $59.99 once in the US) adds photo proof on every reminder, full history, month calendars, planned rest days, the buddy, a proof journal and custom alarm sounds.
 
@@ -89,7 +89,7 @@ What iWill doesn't do:
 - **Not for "stop" goals.** You can't photograph not smoking. A goal that can't be photographed is a poor fit.
 - **No long-term contracts.** It's built for daily and weekly habits, not "finish my thesis by June."
 - **iPhone needs iOS 26.** Android needs 7.0 or later. No web version.
-- **It's new,** launched in November 2026, with far fewer reviews than stickK.
+- **It's new,** launched in late 2026, with far fewer reviews than stickK.
 
 ## When stickK is still the better pick
 

@@ -9,9 +9,9 @@ screen: "progress-poster.jpg"
 ---
 It's the last week of December, so you're probably picking a resolution and quietly wondering how long it'll last. Then someone in your feed tells you the exact day in January you're going to give up. It's called Quitter's Day, and it sounds alarmingly precise.
 
-> **The short answer:** Quitter's Day is Strava's name for the day in January when its users' workout uploads drop off. It's a finding from Strava's own data, not a scientific study, and the date moves: Friday, January 12 in 2018, the second Tuesday in 2025. For 2027, Strava and Runna point to Tuesday, January 12, as reported by Endurance.biz. The pattern is real: resolutions leak away in the first month. Shrink the habit, never miss twice, plan rest days, get one person to notice, and keep proof.
+> **The short answer:** Quitter's Day is Strava's name for the day in January when its users' workout uploads drop off. It's a finding from Strava's own data, not a scientific study, and the date moves: Friday, January 12 in 2018, the second Tuesday in 2025. For 2027, a trade report says Strava and Runna data point to the second week of January again, but there's no fixed date on Strava's own pages, so plan for the whole second and third week. The pattern is real: resolutions leak away in the first month. Shrink the habit, never miss twice, plan rest days, get one person to notice, and keep proof.
 
-**How we checked:** we read each study in its journal or official abstract, read press coverage of Strava's past dates, and traced the 2027 date to a trade report of Strava and Runna's release, checked on December 26, 2026.
+**How we checked:** we read each study in its journal or official abstract, read press coverage of Strava's past dates, and traced the 2027 claims to a trade report of Strava and Runna data that we couldn't find on Strava's own pages, checked on December 26, 2026.
 
 ## Where does Quitter's Day come from?
 
@@ -22,14 +22,14 @@ Strava is an app where people record runs, rides and workouts. In January 2018 i
 2019 | check | Thursday, January 17
 2020 | check | Sunday, January 19, from more than 822 million activities uploaded in 2019
 2025 | check | The second Tuesday, January 14
-2027 | check | Tuesday, January 12 (reported) | strong
+2027 | check | The second week again, per a trade report; no date on Strava's own pages | strong
 caption: The day moves, but it keeps landing in the second or third week of January.
 source: [BikeRadar](https://www.bikeradar.com/news/today-is-the-day-we-lose-motivation-strava-says) (2018), [Endurance.biz](https://endurance.biz/2020/industry-news/january-19th-2020-dubbed-quitters-day-by-strava/) (2019, 2020), [TechRadar](https://www.techradar.com/health-fitness/tired-of-your-busy-january-gym-strava-reveals-the-exact-date-itll-be-quiet-again) (2025), [Endurance.biz](https://endurance.biz/2026/industry-news/strava-x-runna-data-pinpoints-second-tuesday-of-january-as-quitters-day/) (2027)
 ```
 
 So the "second Friday" repeated in lots of articles was Strava's answer once. By 2025 it was saying the second Tuesday.
 
-What about 2027? [Endurance.biz](https://endurance.biz/2026/industry-news/strava-x-runna-data-pinpoints-second-tuesday-of-january-as-quitters-day/) reported on December 18, 2026 that Strava and its running-coach app Runna put Quitter's Day on **Tuesday, January 12, 2027**, the second Tuesday again. We couldn't find the release itself on [Strava's press page](https://press.strava.com/) or [Runna's](https://www.runna.com/press), so treat the exact day loosely and plan for the whole second and third week.
+What about 2027? [Endurance.biz](https://endurance.biz/2026/industry-news/strava-x-runna-data-pinpoints-second-tuesday-of-january-as-quitters-day/) reported on December 18, 2026 that data from Strava and its running-coach app Runna point to the second week of January again. We couldn't find that release on [Strava's press page](https://press.strava.com/) or [Runna's](https://www.runna.com/press), and Strava's own page for advertisers still calls the second Friday "sometimes called Quitter's Day" ([Strava Business](https://business.strava.com/resources/no-off-season)). The day has moved before, so don't plan around one date: plan for the whole second and third week.
 
 ## What Quitter's Day is, and what it isn't
 
@@ -94,7 +94,7 @@ Skip iWill if your goal can't be photographed, or you want money on the line, a 
 
 ### When is Quitter's Day 2027?
 
-Tuesday, January 12, 2027, according to a Strava and Runna release reported by [Endurance.biz](https://endurance.biz/2026/industry-news/strava-x-runna-data-pinpoints-second-tuesday-of-january-as-quitters-day/). We couldn't find the release on Strava's own press page, so take the exact day loosely. Past dates fell in the second or third week of January: the second Friday in 2018, January 19 in 2020, the second Tuesday in 2025.
+There's no fixed date. A trade report by [Endurance.biz](https://endurance.biz/2026/industry-news/strava-x-runna-data-pinpoints-second-tuesday-of-january-as-quitters-day/) says Strava and Runna data point to the second week of January again, but we couldn't find it on Strava's own press page, and the day moves each year. Plan for the whole second and third week. Past dates fell in the second or third week of January: the second Friday in 2018, January 19 in 2020, the second Tuesday in 2025.
 
 ### Is Quitter's Day real?
 

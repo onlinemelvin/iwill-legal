@@ -96,7 +96,7 @@ Photos prove what you did, not how well. In January, showing up is the whole gam
 
 Disclosure: we make iWill, so take this section with that in mind.
 
-iWill rings like an alarm at the time you set, even when the app is closed, and keeps ringing until you take a photo of the habit done. An AI check confirms the photo in a few seconds. For a morning routine, that's the lit kitchen or the made bed, so the alarm only stops once you're up. Proof photos are sent only to check that task and aren't kept. In a real emergency, Emergency Silence quiets everything for 8 hours.
+iWill rings like an alarm at the time you set, even when the app is closed, and keeps ringing until you take a photo of the habit done. An AI check confirms the photo in a few seconds. For a morning routine, that's the lit kitchen or the made bed, so the alarm only stops once you're up. Proof photos are sent only to check that task and aren't kept. In a real emergency, Emergency Silence quiets everything for 1 hour.
 
 The free plan includes photo proof on one habit: pick getting up, since it pulls the rest along. iWill Pro ($4.99 a month, $29.99 a year or $59.99 once) adds photo proof on every habit, month calendars and an accountability buddy who sees your week without needing the app.
 

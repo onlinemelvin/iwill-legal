@@ -111,6 +111,6 @@ Start anyway and leave the earlier circles blank. A run that starts on January 9
 
 ### Do I need the iWill app to do the New Year Proof Challenge?
 
-No. You can do it on paper with this sheet and your phone's normal camera. The app makes the photo the only way to stop the reminder, which helps on the days you'd rather not.
+No. You can do it on paper with this sheet and your phone's normal camera. The app keeps the reminder ringing until you take the photo (short of one snooze or an Emergency Silence), which helps on the days you'd rather not.
 
 iWill is free on [iPhone](https://apps.apple.com/app/apple-store/id6840056035?pt=129882775&ct=blog&mt=8) and [Android](https://play.google.com/store/apps/details?id=app.iwill.habits&referrer=utm_source%3Dblog%26utm_medium%3Dpost%26utm_campaign%3Dhabit-tracker-printable-2027).

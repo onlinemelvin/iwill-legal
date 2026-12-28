@@ -76,7 +76,7 @@ Disclosure again: this one is ours.
 
 [iWill](https://getiwill.app/) rings like an alarm at the time you set, even when the app is closed. For a habit with photo proof, it keeps ringing until you take a photo of it done, like the empty water glass, and an AI check confirms it in a few seconds. An accountability buddy can see what you did and skipped this week; they don't need the app and never see your photos. The free plan includes photo proof on one reminder; Pro adds it on every reminder, plus the buddy and full history. (More in [a habit tracker that asks for proof](/blog/habit-tracker-that-asks-for-proof/).)
 
-What iWill doesn't do: no visual timers or timeline, no game or pet, no breaking tasks into steps. The photo is an extra step, the opposite of one-tap logging, and a goal you can't photograph is a poor fit. It needs iOS 26 on iPhone, and it's new (launched November 2026), so it has few reviews.
+What iWill doesn't do: no visual timers or timeline, no game or pet, no breaking tasks into steps. The photo is an extra step, the opposite of one-tap logging, and a goal you can't photograph is a poor fit. It needs iOS 26 on iPhone, and it's new (launched in late 2026), so it has few reviews.
 
 **Skip it if:** loud reminders stress you more than they help.
 

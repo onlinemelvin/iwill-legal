@@ -6,7 +6,7 @@ keyword: "alarm app for heavy sleepers"
 topic: "Mornings"
 kicker: "Which kind of *heavy sleeper* are you?"
 screen: "alarm.jpg"
-updated: "2026-12-25"
+updated: "2026-12-28"
 ---
 "Heavy sleeper" covers two different mornings. In one, the alarm rings for ten minutes and you never hear it. In the other, you hear it fine, turn it off, and wake up an hour later with no memory of doing so.
 
@@ -48,7 +48,7 @@ This is the more common kind, and it's where alarm apps differ most. The idea is
 
 Two questions sort these better than any feature list:
 
-1. **Can you do it without really waking up?** Anything you repeat every morning gets easier. People in r/GetOutOfBed joke about becoming maths geniuses at 7am and still not getting up.
+1. **Can you do it without really waking up?** Anything you repeat every morning gets easier. People in r/GetOutOfBed joke about becoming maths geniuses at 7am and still not getting up ([we quote them here](/blog/alarmy-alternative/)).
 2. **Does it end with you out of the bedroom?** Awake in bed is one snooze away from asleep in bed.
 
 A QR code or NFC tag stuck to the bathroom mirror passes the second test. A photo of you at the kitchen sink passes both, as long as the app checks what's in the photo. We go deeper on this in [why mission alarms stop working](/blog/alarmy-alternative/) and in the [7 types of alarm that make you get out of bed](/blog/alarm-that-makes-you-get-out-of-bed/).

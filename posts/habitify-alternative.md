@@ -57,7 +57,7 @@ Disclosure again: this is our app.
 /assets/progress-poster.jpg | An honest month | iWill's month calendar for one habit
 ```
 
-You still get a record: a month calendar for each habit and a private proof journal of your photos, kept on your phone. You can add an accountability buddy who sees your week and hears about it when you skip. They don't need the app, and they never see your photos. Proof photos are sent only to check that one task and aren't kept, and the app has no ads.
+With Pro you still get a record: a month calendar for each habit and a private proof journal of your photos, kept on your phone. You can add an accountability buddy who sees your week and hears about it when you skip. They don't need the app, and they never see your photos. Proof photos are sent only to check that one task and aren't kept, and the app has no ads.
 
 The free plan includes photo proof on one reminder. iWill Pro ($4.99 a month, $29.99 a year or $59.99 once) adds photo proof on every reminder, full history, planned rest days, the buddy, the proof journal and custom alarm sounds.
 

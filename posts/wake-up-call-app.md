@@ -90,7 +90,7 @@ Disclosure again: we make iWill.
 
 iWill is an alarm app, not a phone call. It rings at the time you set, even when the app is closed, and for a habit with photo proof it keeps ringing until you take a photo of the task done. An AI check confirms the photo in a few seconds. Pick a task outside the bedroom, like the bathroom sink or the coffee maker, and sleepy you has to walk there. Proof photos are sent only to check that task and aren't kept.
 
-With iWill Pro you can add an accountability buddy. They see what you did and what you skipped this week, they don't need the app, and they never see your photos. For a real emergency, Emergency Silence quiets everything for 8 hours.
+With iWill Pro you can add an accountability buddy. They see what you did and what you skipped this week, they don't need the app, and they never see your photos. For a real emergency, Emergency Silence quiets everything for 1 hour, up to three times a month, and never marks the task done.
 
 What it doesn't do: phone you, talk to you or track your sleep. It needs iOS 26 on iPhone or Android 7.0 or later, and it's new (launched in late 2026) with few reviews so far. The free plan includes photo proof on one reminder, which is enough for a wake-up alarm. Pro is $4.99 a month, $29.99 a year or $59.99 once.
 

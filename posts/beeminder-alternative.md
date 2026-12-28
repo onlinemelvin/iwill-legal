@@ -91,7 +91,7 @@ What it doesn't do:
 - **No money stakes.** If a pledge is what works on you, iWill won't replace it.
 - **Phone only, iOS 26 on iPhone.** Android needs 7.0 or later. No web app.
 - **A goal you can't photograph is a poor fit.** "Spend less" or "be kinder" won't work.
-- **It's new,** launched in November 2026, with far fewer reviews than Beeminder.
+- **It's new,** launched in late 2026 (November 29 on iPhone, December 6 on Android), with far fewer reviews than Beeminder.
 
 ## When Beeminder is still the better pick
 

@@ -65,7 +65,7 @@ iWill rings like an alarm at the time you set, even when the app is closed. For 
 /assets/proof.jpg | Checked in seconds | iWill confirming the photo shows the task done
 ```
 
-So the pressure is the alarm, not the money. If you want a person too, invite an accountability buddy: they see what you did and skipped this week, don't need the app and never see your photos. Each proof photo is sent only to check that task and isn't kept. No ads. For real emergencies, Emergency Silence quiets everything for 8 hours.
+So the pressure is the alarm, not the money. If you want a person too, invite an accountability buddy: they see what you did and skipped this week, don't need the app and never see your photos. Each proof photo is sent only to check that task and isn't kept. No ads. For real emergencies, Emergency Silence quiets everything for 1 hour.
 
 The free plan includes photo proof on one reminder. iWill Pro ($4.99 a month, $29.99 a year or $59.99 once in the US) adds photo proof on every reminder, full history, month calendars, planned rest days, the buddy, a proof journal and custom alarm sounds. More on the idea in [a habit tracker that asks for proof](/blog/habit-tracker-that-asks-for-proof/).
 

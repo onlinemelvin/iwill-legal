@@ -6,13 +6,13 @@ keyword: "how to keep new years resolutions"
 topic: "Resolutions"
 kicker: "Make it to *February*"
 screen: "progress-poster.jpg"
-updated: "2026-12-25"
+updated: "2026-12-28"
 ---
 It's mid-December, so the list is already forming somewhere in the back of your head. Gym. Water. Read more. Phone less. Become, broadly speaking, a different person by the second week of January.
 
 Right behind the list comes the voice that says: why bother, nobody keeps these anyway.
 
-That voice is overconfident. In a Swedish study of 1,066 people, 55% said they were still keeping their resolution a full year later ([Oscarsson et al., 2020](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0234097)). And in psychologist John Norcross's study, about 40% of resolvers succeeded, while people who wanted the same kind of change but didn't make a resolution managed it only 4% of the time ([ABC News](https://abcnews.go.com/Health/MindMoodNews/years-resolutions-survive-test-time/story?id=9404149)).
+That voice is overconfident. In a Swedish study of 1,066 people, 55% said they were still keeping their resolution a full year later ([Oscarsson et al., 2020](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0234097)). And in psychologist John Norcross's study, 46% of resolvers were still succeeding after six months, while people who wanted the same kind of change but didn't make a resolution managed it only 4% of the time ([Norcross et al., 2002](https://pubmed.ncbi.nlm.nih.gov/11920693/)).
 
 So resolutions work more often than their reputation suggests. What's worth knowing is when they go wrong, and why.
 

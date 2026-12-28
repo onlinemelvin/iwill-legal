@@ -6,7 +6,7 @@ keyword: "what is an accountability app"
 topic: "Accountability"
 kicker: "Someone, or something, *checks*"
 screen: "proof.jpg"
-updated: "2026-12-25"
+updated: "2026-12-28"
 ---
 A lot of so-called accountability apps are a to-do list with a guilt trip. You set a goal, you tap a checkbox, a little flame grows. On the day you don't feel like it, you tap the checkbox anyway. Or you don't open the app at all, and nobody ever finds out.
 
@@ -88,11 +88,11 @@ iWill rings like a real alarm until you take a photo that shows you did the thin
 
 So it passes questions 1, 2 and 3 on purpose, because those were the three that failed me with water. (The reasoning is in [the habit tracker that asks for proof](/blog/habit-tracker-that-asks-for-proof/).)
 
-For question 4, there's the accountability buddy. You invite a friend with a link. If you miss, they hear about it, and on Sunday evening they get a wrap-up of your week. They can send a cheer back. They don't need the app, it's free for them, and they never see your photos, only that a photo was checked. Inviting a buddy is part of iWill Pro.
+For question 4, there's the accountability buddy. You invite a friend with a link. If you miss, they hear about it 4 hours after the habit's time (by email, or as a notification if they install the free app), and on Sunday evening they get a wrap-up of your week. They can send a cheer back. They don't need the app, it's free for them, and they never see your photos, only that a photo check passed. Inviting a buddy is part of iWill Pro.
 
 It isn't the right tool for everything. A photo is a great witness for "I drank the water." It's a terrible one for "I called my mom" or "I was patient with myself today." For those, a person or a plain journal will do a better job, and you should use them.
 
-One of our early testers used it for a month and told us it made them a better person: more consistent with the personal goals they'd set. That's the bar we care about. Not a perfect streak. Just showing up more often than before.
+The bar we care about isn't a perfect streak. It's showing up more often than before.
 
 ## Do this today
 

@@ -67,7 +67,7 @@ This one sounds soft, and it isn't. In a study of first-year university students
 
 ### 7. Tell someone what you'll have done by when
 
-A 2016 meta-analysis of 138 studies with almost 20,000 people found that monitoring progress helped people reach their goals, and it helped more when progress was physically recorded or reported to others ([Harkin and colleagues](https://eprints.whiterose.ac.uk/87431/)). A person on the other side adds pull: in a 2024 field experiment, gym-goers who only earned a small reward when they went with a friend increased their visits by 35% ([Berkeley Haas](https://newsroom.haas.berkeley.edu/research/friends-with-health-benefits-how-the-buddy-system-pays-off-when-pursuing-goals/)). A text like "I'll send you the first page by 5" works. See [what an accountability app should actually do](/blog/accountability-app/) if you want a tool for it.
+A 2016 meta-analysis of 138 studies with almost 20,000 people found that monitoring progress helped people reach their goals, and it helped more when progress was physically recorded or reported to others ([Harkin and colleagues](https://eprints.whiterose.ac.uk/87431/)). A person on the other side adds pull: in a field experiment published in 2024, gym-goers who only earned a small reward when they went with a friend increased their visits by 35% ([Berkeley Haas](https://newsroom.haas.berkeley.edu/research/friends-with-health-benefits-how-the-buddy-system-pays-off-when-pursuing-goals/)). A text like "I'll send you the first page by 5" works. See [what an accountability app should actually do](/blog/accountability-app/) if you want a tool for it.
 
 ### 8. Use a fresh start, but don't wait for one
 

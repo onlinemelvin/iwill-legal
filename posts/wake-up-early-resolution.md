@@ -79,7 +79,7 @@ Take it within a few minutes of the alarm. A photo of the ceiling from your pill
 
 Disclosure: we make iWill, so take this section with that in mind.
 
-iWill rings like an alarm at the time you set, even when the app is closed, and keeps ringing until you take a photo of the task done. An AI check confirms the photo in a few seconds. For waking up, that's the photo of the sink or the kettle from the list above, so the alarm only stops once you're out of bed. If a real emergency means you can't, Emergency Silence quiets everything for 8 hours.
+iWill rings like an alarm at the time you set, even when the app is closed, and keeps ringing until you take a photo of the task done. An AI check confirms the photo in a few seconds. For waking up, that's the photo of the sink or the kettle from the list above, so the alarm only stops once you're out of bed. If a real emergency means you can't, Emergency Silence quiets everything for 1 hour, up to three times a month, and never marks the task done.
 
 The free plan includes photo proof on one habit, which is enough for a wake-up alarm. iWill Pro ($4.99 a month, $29.99 a year or $59.99 once) adds proof on every habit, a month calendar and an accountability buddy who sees what you did and skipped this week.
 

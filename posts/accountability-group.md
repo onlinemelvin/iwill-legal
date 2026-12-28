@@ -105,7 +105,7 @@ iWill is a one-buddy tool, not a group app: no group chat, no shared feed, no gr
 
 It can fit inside a group, though. iWill rings like an alarm at the time you set, and for habits with photo proof it keeps ringing until you take a photo of the habit done; an AI check confirms it in a few seconds. Each member picks one buddy from the group, in pairs or a circle (Ana watches Ben, Ben watches Chloe, Chloe watches Ana). The buddy sees what you did and skipped this week and hears about a skip by email, or in the free app if they install it. They never see your photos. That takes the nudging job off the chat.
 
-The buddy is in iWill Pro ($4.99 a month, $29.99 a year or $59.99 once). It needs iOS 26 on iPhone, it's new with few reviews, and a habit you can't photograph ("be kinder in meetings") is better left to the group.
+Inviting a buddy is part of iWill Pro ($4.99 a month, $29.99 a year or $59.99 once); being someone's buddy is free. It needs iOS 26 on iPhone, it's new with few reviews, and a habit you can't photograph ("be kinder in meetings") is better left to the group.
 
 ## Frequently asked questions
 

@@ -6,7 +6,7 @@ keyword: "best habit tracker app"
 topic: "Habit tracking"
 kicker: "Pick the one that fits how you *quit*"
 screen: "home.jpg"
-updated: "2026-12-15"
+updated: "2026-12-28"
 ---
 Full disclosure before anything else: we make iWill, so it's listed first. That's the only place this list leans our way. Every app below, ours included, gets an honest "skip it if" line, because a comparison written by an app maker is only worth your time if it tells you when to pick someone else.
 
@@ -43,7 +43,7 @@ The free plan includes photo proof on one reminder, which is enough for one habi
 
 The idea came from my own struggle to drink water. I tried different apps that had reminders, but I kept snoozing them. (That story is in [the drink water reminder post](/blog/drink-water-reminder-app/).)
 
-**Skip it if:** your habit can't be photographed ("be more patient" won't fit in a viewfinder), your phone already logs it for you, or you'd rather log quietly before bed. It interrupts you on purpose. That's the point, but it isn't for everyone. It's also new: it launched in December 2026, so it has far fewer reviews than the apps below.
+**Skip it if:** your habit can't be photographed ("be more patient" won't fit in a viewfinder), your phone already logs it for you, or you'd rather log quietly before bed. It interrupts you on purpose. That's the point, but it isn't for everyone. It's also new: it launched in late 2026, so it has far fewer reviews than the apps below.
 
 ## Which habit tracker is best for iPhone and Apple Watch? Streaks
 

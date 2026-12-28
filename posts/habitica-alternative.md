@@ -57,7 +57,7 @@ If you liked Habitica's parties, the nearest thing is the accountability buddy: 
 
 The free plan includes photo proof on one reminder. iWill Pro ($4.99 a month, $29.99 a year or $59.99 once) adds photo proof on every reminder, full history, month calendars, planned rest days, the buddy, a proof journal and custom alarm sounds.
 
-**Skip it if:** you loved the game itself. iWill has no avatar, no pets, no quests and no social feed. It's also a poor fit for goals you can't photograph ("be kinder"), it needs iOS 26 on iPhone (Android 7.0 or later), and it's new (launched November 2026), so it has very few reviews.
+**Skip it if:** you loved the game itself. iWill has no avatar, no pets, no quests and no social feed. It's also a poor fit for goals you can't photograph ("be kinder"), it needs iOS 26 on iPhone (Android 7.0 or later), and it's new (launched in late 2026), so it has very few reviews.
 
 ## Which Habitica alternative is best if money motivates you? Forfeit or Beeminder
 

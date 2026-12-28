@@ -6,7 +6,7 @@ keyword: "alarmy alternative"
 topic: "Mornings"
 kicker: "When you can beat the *mission* half asleep"
 screen: "camera.jpg"
-updated: "2026-12-14"
+updated: "2026-12-28"
 ---
 Alarmy is the biggest name in alarms that make you do something before they'll stop. It has over 250,000 ratings on the App Store, averaging 4.8, and for a lot of people it works. You solve the math, shake the phone or do the squats, and by the end you're awake.
 
@@ -79,7 +79,7 @@ What's different from matching a photo you took in advance:
 - **Photos come from iWill's own camera,** so there's no reusing yesterday's picture.
 - **It works for more than mornings.** The same alarm can make you prove the gym, the walk, the vitamins or the made bed. That's why it's also a [habit tracker that asks for proof](/blog/habit-tracker-that-asks-for-proof/).
 - **You can add a buddy.** A friend can see your week and hears about it when you skip. For many people that does more than any mission. More on that in [what an accountability app should actually do](/blog/accountability-app/).
-- **Real emergencies are covered.** Emergency Silence quiets everything for 8 hours, and the next time you reach for it, it asks why you needed it before.
+- **Real emergencies are covered.** Emergency Silence quiets everything for 1 hour, up to 3 times a month (it never marks the task done), and the next time you reach for it, it asks why you needed it before.
 
 ## When Alarmy is still the better pick
 

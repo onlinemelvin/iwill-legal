@@ -6,7 +6,7 @@ keyword: "habit tracker"
 topic: "Habit tracking"
 kicker: "A tick is a promise. A *photo* is proof."
 screen: "camera.jpg"
-updated: "2026-12-14"
+updated: "2026-12-28"
 ---
 You know the move. It's 7:40 a.m., you open your habit tracker, and you tick "read 10 pages" because you're definitely going to read at lunch. Lunch happens. Reading doesn't. The tick stays.
 
@@ -109,7 +109,7 @@ We built iWill around this idea. You set an alarm for your habit, and it rings l
 /assets/proof.jpg | AI checks it, ringing stops | iWill confirming the task is done
 ```
 
-It also keeps the record for you: every photo lands in your history, so a week of made beds is something you can scroll back through. And if you want a human witness as well, you can invite an accountability buddy. They hear about it when you miss, they get a weekly wrap-up, they never see your photos, and they don't need the app.
+With iWill Pro it also keeps the record for you: every photo that passes lands in a private proof journal on your phone, so a week of made beds is something you can scroll back through. And if you want a human witness as well, you can invite an accountability buddy. They hear about it when you miss, they get a weekly wrap-up, they never see your photos, and they don't need the app.
 
 Not sure a photo tracker is your thing? We put it next to six others in [the best habit tracker apps, honestly compared](/blog/best-habit-tracker-app-compared/).
 

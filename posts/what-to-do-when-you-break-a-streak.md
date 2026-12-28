@@ -96,7 +96,7 @@ Disclosure: we make iWill, so take this section as our description, not a review
 
 iWill rings like an alarm at the time you set, and for a habit with photo proof it keeps ringing until you take a photo of the habit done. Tapping "done" doesn't count. So your streak is a streak of proven days. The first time you reach three in a row, iWill makes a little fuss about it, because the first few days are the hardest.
 
-Miss a day and the current streak goes back to zero. There's no way to patch a missed day after the fact. Your best run stays on record, and with Pro, month calendars show the whole month, so one gap sits among the days you did. Pro also has planned rest days: you plan them ahead, nothing rings, and the day doesn't count as a miss. You can't make a day a rest day once it has started, so the honesty test above is built in.
+Miss a day and the current streak goes back to zero. There's no way to patch a missed day after the fact. With Pro, your best run stays on record and month calendars show the whole month, so one gap sits among the days you did. Pro also has planned rest days: you plan them ahead, nothing rings, and the day doesn't count as a miss. You can't make a day a rest day once it has started, so the honesty test above is built in.
 
 What it doesn't do: it won't help with a goal you can't photograph, and there's no sleep tracking, no money on the line and no social feed. On iPhone it needs iOS 26 or later.
 
