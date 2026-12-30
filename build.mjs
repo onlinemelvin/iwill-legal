@@ -453,8 +453,8 @@ function landing({ base, links, welcome = '' }) {
     </div>
     <div class="plans">
       <div class="plan reveal"><h3>Monthly</h3><div class="price">$4.99 <small>a month</small></div><p>Starts with a free trial. Cancel any time.</p></div>
-      <div class="plan best reveal"><span class="tag">Best value</span><h3>Yearly</h3><div class="price">$29.99 <small>a year</small></div><p>That’s $2.50 a month. Starts with a free trial.</p></div>
-      <div class="plan reveal"><h3>Lifetime</h3><div class="price">$59.99 <small>once</small></div><p>Pay once and keep Pro for good. Nothing renews.</p></div>
+      <div class="plan best reveal"><span class="tag">Most popular</span><h3>Yearly</h3><div class="price">$29.99 <small>a year</small></div><p>That’s $2.50 a month. Starts with a free trial.</p></div>
+      <div class="plan reveal"><span class="tag">Best value</span><h3>Lifetime</h3><div class="price">$59.99 <small>once</small></div><p>Pay once and keep Pro for good. Nothing renews.</p></div>
     </div>
     <p class="fine">Prices in US dollars. The App Store and Google Play show the price in your currency.</p>
   </section>
