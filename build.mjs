@@ -89,13 +89,13 @@ h2{font-weight:800;font-size:clamp(28px,3.6vw,40px);line-height:1.1;letter-spaci
 .bob{animation:bob 6s ease-in-out infinite}
 .chip{position:absolute;white-space:nowrap;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-weight:800;font-size:14px;box-shadow:0 14px 34px -14px rgba(23,25,27,.35)}
 .chip-a{top:14%;left:-64px;animation:bob 7s ease-in-out -2s infinite}.chip-b{bottom:16%;right:-56px;animation:bob 8s ease-in-out -4s infinite}
-.stats{display:flex;flex-wrap:wrap;gap:14px;margin:0 0 20px}.stat{flex:1 1 200px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px 20px}
-.stat b{display:block;font-weight:800;font-size:30px;letter-spacing:-.02em;line-height:1.15}.stat span{color:var(--soft);font-size:15px}.stat .star{color:#e8a700;font-size:24px}
+.stats{display:flex;flex-wrap:wrap;gap:14px;margin:0 0 20px}.stat{flex:1 1 140px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px 20px}
+.stat i{font-style:normal}.stat b{display:block;font-weight:800;font-size:30px;letter-spacing:-.02em;line-height:1.15}.stat span{color:var(--soft);font-size:15px}.stat .star{color:#e8a700;font-size:24px}
 .marquee{overflow:hidden;padding:6px 0 10px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .track{display:flex;gap:12px;width:max-content;animation:slide 48s linear infinite}
 .track span{white-space:nowrap;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:700;font-size:15px;color:var(--soft)}
 .feature{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}.feature h2{margin-bottom:28px}
-.points.one{grid-template-columns:1fr}
+.points.one{grid-template-columns:1fr}.feature.flip{grid-template-columns:1.2fr .8fr}.band-link{margin:24px 0 0;font-weight:800}.band-link a{color:#A0EEDD}.band .phone{background:#000;width:min(270px,72vw)}
 .tiers{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:22px}
 .tier{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:22px}.tier.pro{background:color-mix(in srgb,var(--accent) 26%,var(--card))}
 .tier h3{font-weight:800;font-size:21px;margin:0 0 10px}.tier ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
@@ -166,7 +166,7 @@ footer a{color:var(--soft);text-decoration:none;font-weight:700}footer .by{margi
 .byline{display:flex;align-items:center;gap:10px;margin:4px 0 22px;font-size:15px;color:var(--soft)}.byline a{font-weight:800;color:var(--ink)}
 .avatar{flex:none;display:inline-grid;place-items:center;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;object-fit:cover}
 .author-head{display:flex;align-items:center;gap:18px;margin-bottom:10px}.author-head h1{margin:0}
-@media (max-width:820px){.hero{grid-template-columns:1fr;gap:34px;padding-top:12px}.steps{grid-template-columns:1fr}.points{grid-template-columns:1fr}.plans{grid-template-columns:1fr}.tiers{grid-template-columns:1fr}.feature{grid-template-columns:1fr;gap:28px}.band{grid-template-columns:1fr;padding:32px 22px;gap:28px;border-radius:28px}.chip-a{left:-10px}.chip-b{right:-10px}section{padding:40px 0}.top a.nav{display:none}.doc{margin:10px 16px 48px;padding:22px 18px}.blog{margin:10px 16px 48px}}
+@media (max-width:820px){.hero{grid-template-columns:1fr;gap:34px;padding-top:12px}.steps{grid-template-columns:1fr}.points{grid-template-columns:1fr}.plans{grid-template-columns:1fr}.tiers{grid-template-columns:1fr}.feature,.feature.flip{grid-template-columns:1fr;gap:28px}.band{grid-template-columns:1fr;padding:32px 22px;gap:28px;border-radius:28px}.chip-a{left:-10px}.chip-b{right:-10px}section{padding:40px 0}.top a.nav{display:none}.doc{margin:10px 16px 48px;padding:22px 18px}.blog{margin:10px 16px 48px}}
 `;
 
 /** Marks the page with the phone it's on (is-ios / is-android), so it shows the right badge. */
@@ -229,18 +229,24 @@ els.forEach(function(e){seen.observe(e)});
 var play=new IntersectionObserver(function(list){list.forEach(function(x){var v=x.target;if(x.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.25});
 [].forEach.call(document.querySelectorAll('video'),function(v){play.observe(v)})})();`;
 
-// Numbers shown on the home page (stats.json, refreshed by `node stats.mjs`). Each one only shows
-// once it's worth showing: a store's rating from `minRatings` ratings, a counter from `minCount`.
+// Numbers shown on the home page (stats.json, refreshed by `node stats.mjs`), always rounded down.
+// A store's rating shows its count from `minRatings` ratings, a counter shows from `minCount`.
 const stats = fs.existsSync('stats.json') ? JSON.parse(fs.readFileSync('stats.json', 'utf8')) : {};
 const big = (n) => Number(n).toLocaleString('en-US');
 
+/** 1316 -> "1,300": rounded down, so the page never claims more than is true. Shown with a "+". */
+const floorTo = (n, step) => Math.floor(n / step) * step;
+
 function proof() {
   const items = [];
-  for (const [key, label] of [['habitsDone', 'habits done with iWill'], ['photosChecked', 'photo proofs checked']]) {
-    const n = stats[key];
-    if (n && n >= (stats.minCount ?? 1000)) items.push(`<div class="stat"><b data-count="${n}">${big(n)}</b><span>${label}</span></div>`);
-  }
-  return items.length ? `<div class="stats reveal">${items.join('')}</div>` : '';
+  const add = (n, step, label) => {
+    if (n) items.push(`<div class="stat"><b><i data-count="${floorTo(n, step)}">${big(floorTo(n, step))}</i>+</b><span>${label}</span></div>`);
+  };
+  add(stats.peopleFirst30Days, 100, 'people tried iWill in its first 30 days');
+  if (stats.habitsDone >= (stats.minCount ?? 1000)) add(stats.habitsDone, 100, 'habits done with iWill');
+  add(stats.countries, 10, 'countries where iWill has been used');
+  items.push('<div class="stat"><b><i data-count="17">17</i></b><span>languages in the app</span></div>');
+  return `<div class="stats reveal">${items.join('')}</div>`;
 }
 
 function rated(base) {
@@ -299,15 +305,39 @@ function homeGuides(base) {
 const FAQ = [
   ['Is iWill free?', 'Yes. The free plan covers alarms for all your habits, photo proof on one of them, and this week’s progress. iWill Pro adds photo proof on every habit, your full history, the calendars and heatmaps, the widget, an accountability buddy and more.'],
   ['Does it ring when the app is closed or my phone is locked?', 'Yes. The alarm rings with the app closed and the phone locked, and it keeps ringing until you show you did the thing.'],
-  ['What if I really can’t do it right now?', 'Each alarm has one short snooze. For a real emergency there is Emergency Silence, which stops the ringing and shows in your history as silenced.'],
+  ['What if I really can’t do it right now?', 'Each alarm has one short snooze. For a real emergency there is Emergency Silence: it stops the ringing for an hour, up to three times a month, and shows in your history as silenced.'],
   ['What happens to my photos?', 'A photo is sent for the check and is not kept afterwards. With Pro you can keep a private journal of your proof photos, on your phone only.'],
   ['What does my accountability buddy see?', 'How your week is going: what you did, what’s coming up and what you missed. They get a message when you miss one and a wrap-up on Sunday, and they can send you a cheer. It’s free for them and they don’t need the app.'],
+  ['Which phones and languages does iWill work on?', 'iPhones with iOS 26 or later, and Android phones. The app comes in 17 languages, including Spanish, French, German, Portuguese, Japanese, Korean, Chinese and Arabic.'],
   ['Can I pay once instead of subscribing?', 'Yes. Lifetime is a single payment of $59.99 and nothing renews. Monthly and yearly start with a free trial.'],
 ];
 
 /** A looping, silent screen video in a phone frame; the poster shows until it plays (and for people who turned motion off). */
 function phoneVideo(base, name, poster, alt, extra = '') {
   return `<div class="phone${extra}"><video autoplay muted loop playsinline preload="metadata" poster="${base}assets/${poster}" aria-label="${esc(alt)}" width="540" height="1168"><source src="${base}assets/${name}.mp4" type="video/mp4"></video></div>`;
+}
+
+/** The New Year Proof Challenge, on the home page until January 31, 2027 (the daily build takes it down). */
+function challenge(base) {
+  if (new Date() >= new Date('2027-02-01T05:00:00Z')) return '';
+  return `<section id="challenge">
+    <div class="band reveal">
+      <div>
+        <span class="eyebrow">January 1 to 31 · Free</span>
+        <h2>The New Year Proof Challenge</h2>
+        <p class="sub">Pick one habit. Prove it with a photo every day in January, and watch the month fill in.</p>
+        <ul class="ticks">
+          <li><b>One habit,</b> small enough for your worst day.</li>
+          <li><b>One photo a day.</b> The free plan covers it.</li>
+          <li><b>Join any day in January.</b> From the 1st it’s on the app’s Today screen.</li>
+        </ul>
+        <p class="band-link"><a href="${base}blog/new-year-proof-challenge/">How it works, with a printable tracker</a></p>
+      </div>
+      <div class="phone"><img src="${base}assets/home/challenge.jpg" alt="The New Year Proof Challenge in iWill: a January calendar with 21 days proven" loading="lazy" width="540" height="1169"></div>
+    </div>
+  </section>
+
+  `;
 }
 
 function landing({ base, links, welcome = '' }) {
@@ -321,7 +351,7 @@ function landing({ base, links, welcome = '' }) {
       <h1>The alarm that won’t stop until you <span class="mark">do it</span></h1>
       <p class="lede">Set a reminder for anything: get out of bed, work out, drink water. When it rings, take a photo that proves you did it. Only then does it stop.</p>
       ${badges(base, links)}
-      ${rated(base)}<p class="fine">Free to use. Pro from $2.50 a month with a subscription, or $59.99 once for lifetime.</p>
+      ${rated(base)}<p class="fine">Free on iPhone and Android. Pro from $2.50 a month with a subscription, or $59.99 once for lifetime.</p>
     </div>
     <div class="stage">
       <span class="glow" aria-hidden="true"></span>
@@ -336,13 +366,13 @@ function landing({ base, links, welcome = '' }) {
 <div class="marquee" aria-hidden="true"><div class="track">${[...HABITS, ...HABITS].map((h) => `<span>${esc(h)}</span>`).join('')}</div></div>
 
 <div class="wrap">
-  <section id="how">
+  ${challenge(base)}<section id="how">
     <span class="eyebrow reveal">How it works</span>
     <h2 class="reveal">Three steps, no way around them</h2>
     <div class="steps">
-      <div class="step reveal"><span class="n">1</span><h3>Pick what you’ll do</h3><p>Make your bed, drink water, stretch, work out. Choose when it rings and how you’ll prove it.</p><img src="${base}assets/home.jpg" alt="Today in iWill: the day’s reminders and your streak" loading="lazy" width="540" height="1169"></div>
-      <div class="step reveal"><span class="n">2</span><h3>It rings until you prove it</h3><p>Even with the app closed or the phone locked. Stop it, then take the photo with iWill’s own camera.</p><img src="${base}assets/camera.jpg" alt="iWill asking for a photo: Show us, make my bed" loading="lazy" width="540" height="1169"></div>
-      <div class="step reveal"><span class="n">3</span><h3>Done. Your streak grows</h3><p>The AI check confirms the task, the ringing stops, and your consistency keeps building.</p><img src="${base}assets/proof.jpg" alt="iWill confirming: Done. Nicely handled" loading="lazy" width="540" height="1169"></div>
+      <div class="step reveal"><span class="n">1</span><h3>Pick what you’ll do</h3><p>Make your bed, drink water, stretch, work out. Choose when it rings and how you’ll prove it.</p><img src="${base}assets/home/new-habit.jpg" alt="Adding a habit in iWill: Drink some water, every day at 8:00 AM, with a photo check" loading="lazy" width="540" height="1169"></div>
+      <div class="step reveal"><span class="n">2</span><h3>It rings like an alarm</h3><p>Even with the app closed or the phone locked. You get one short snooze.</p><img src="${base}assets/home/alarm-rings.jpg" alt="The iWill alarm ringing at 6:30 AM: Get out of bed" loading="lazy" width="540" height="1169"></div>
+      <div class="step reveal"><span class="n">3</span><h3>Take the photo. Done</h3><p>An AI check confirms it in a few seconds, the ringing stops and your streak grows. No photo, and it rings again.</p><img src="${base}assets/camera.jpg" alt="iWill asking for a photo: Show us, make my bed" loading="lazy" width="540" height="1169"></div>
     </div>
   </section>
 
@@ -359,6 +389,21 @@ function landing({ base, links, welcome = '' }) {
           <li class="reveal"><b>On your Home Screen</b><span>A widget with your next alarm, your last 7 days and today’s progress.</span></li>
         </ul>
       </div>
+    </div>
+  </section>
+
+  <section id="journal">
+    <div class="feature flip">
+      <div>
+        <span class="eyebrow reveal">Proof journal</span>
+        <h2 class="reveal">Look back at every time you did it</h2>
+        <p class="sub reveal">With iWill Pro, your proof photos become a private journal: the made beds, the walks, the open books, day by day.</p>
+        <ul class="points one">
+          <li class="reveal"><b>Only on your phone</b><span>The journal stays on your device. We don’t keep your photos.</span></li>
+          <li class="reveal"><b>Sorted by habit</b><span>See one habit at a time, with the day and the time of each photo.</span></li>
+        </ul>
+      </div>
+      <div class="phone reveal"><img src="${base}assets/home/proof-journal.jpg" alt="The proof journal in iWill: photos of habits done, grouped by day" loading="lazy" width="540" height="1169"></div>
     </div>
   </section>
 
@@ -404,7 +449,7 @@ function landing({ base, links, welcome = '' }) {
     <h2 class="reveal">Free to start. Pro when you want it all</h2>
     <div class="tiers">
       <div class="tier reveal"><h3>Free</h3><ul><li>Alarms for all your habits</li><li>Photo proof on one habit</li><li>This week’s progress and your streak</li></ul></div>
-      <div class="tier pro reveal"><h3>iWill Pro</h3><ul><li>Photo proof on every habit</li><li>Your full history, stats and patterns</li><li>Month calendars, heatmaps and monthly reports</li><li>Home Screen widget</li><li>Accountability buddy, free for them</li><li>Rest days, alarm sounds and colour themes</li></ul></div>
+      <div class="tier pro reveal"><h3>iWill Pro</h3><ul><li>Photo proof on every habit</li><li>Your full history, stats and patterns</li><li>Month calendars, heatmaps and monthly reports</li><li>Home Screen widget</li><li>Accountability buddy, free for them</li><li>Private proof journal</li><li>Rest days, alarm sounds and colour themes</li></ul></div>
     </div>
     <div class="plans">
       <div class="plan reveal"><h3>Monthly</h3><div class="price">$4.99 <small>a month</small></div><p>Starts with a free trial. Cancel any time.</p></div>

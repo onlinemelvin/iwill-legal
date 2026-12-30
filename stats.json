@@ -7,9 +7,11 @@
   },
   "appStore": {
     "rating": 5,
-    "count": 1
+    "count": 3
   },
-  "habitsDone": 81,
-  "photosChecked": 79,
-  "updated": "2026-12-11"
+  "habitsDone": 2573,
+  "photosChecked": 719,
+  "updated": "2026-12-30",
+  "peopleFirst30Days": 1316,
+  "countries": 96
 }
