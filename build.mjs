@@ -141,6 +141,7 @@ section .cta{background:#17191B;border-color:#17191B;color:#EEF2F1;position:rela
 @keyframes slide{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.bob,.chip,.glow,.track,.band:before,.bc-cheers .on,.bc-sent{animation:none}h1 .mark{animation:none;background-size:100% 100%}.js .reveal{opacity:1;transform:none;transition:none}}
 .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.sale{display:grid;grid-template-columns:1.2fr 1fr;gap:14px 32px;align-items:center;background:#17191B;color:#EEF2F1;border:1px solid #2a3533;border-radius:28px;padding:22px 24px;margin:0 0 22px}.sale>div>b{display:block;font-weight:800;font-size:21px;line-height:1.25;margin-bottom:4px}.sale span,.sale li{color:#b9c3c0;font-size:16px}.sale li b{color:#EEF2F1}.sale a{color:#A0EEDD;font-weight:800}.sale ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .plan{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:22px 22px 24px}
 .plan.best{border:2px solid var(--ink)}
 .plan .tag{display:inline-block;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink);background:color-mix(in srgb,var(--accent) 55%,transparent);border-radius:999px;padding:4px 10px;margin-bottom:10px}
@@ -166,7 +167,7 @@ footer a{color:var(--soft);text-decoration:none;font-weight:700}footer .by{margi
 .byline{display:flex;align-items:center;gap:10px;margin:4px 0 22px;font-size:15px;color:var(--soft)}.byline a{font-weight:800;color:var(--ink)}
 .avatar{flex:none;display:inline-grid;place-items:center;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;object-fit:cover}
 .author-head{display:flex;align-items:center;gap:18px;margin-bottom:10px}.author-head h1{margin:0}
-@media (max-width:820px){.hero{grid-template-columns:1fr;gap:34px;padding-top:12px}.steps{grid-template-columns:1fr}.points{grid-template-columns:1fr}.plans{grid-template-columns:1fr}.tiers{grid-template-columns:1fr}.feature,.feature.flip{grid-template-columns:1fr;gap:28px}.band{grid-template-columns:1fr;padding:32px 22px;gap:28px;border-radius:28px}.chip-a{left:-10px}.chip-b{right:-10px}section{padding:40px 0}.top a.nav{display:none}.doc{margin:10px 16px 48px;padding:22px 18px}.blog{margin:10px 16px 48px}}
+@media (max-width:820px){.sale{grid-template-columns:1fr}.hero{grid-template-columns:1fr;gap:34px;padding-top:12px}.steps{grid-template-columns:1fr}.points{grid-template-columns:1fr}.plans{grid-template-columns:1fr}.tiers{grid-template-columns:1fr}.feature,.feature.flip{grid-template-columns:1fr;gap:28px}.band{grid-template-columns:1fr;padding:32px 22px;gap:28px;border-radius:28px}.chip-a{left:-10px}.chip-b{right:-10px}section{padding:40px 0}.top a.nav{display:none}.doc{margin:10px 16px 48px;padding:22px 18px}.blog{margin:10px 16px 48px}}
 `;
 
 /** Marks the page with the phone it's on (is-ios / is-android), so it shows the right badge. */
@@ -340,6 +341,24 @@ function challenge(base) {
   `;
 }
 
+/**
+ * The New Year sale (domain/sale.ts in the app): 50% off the first year of the yearly plan, through
+ * January 4, 2027. The script hides it on the visitor's own January 5, the daily build removes it.
+ * Not on creator pages, which carry their own code.
+ */
+function sale() {
+  if (new Date() >= new Date('2027-01-05T12:00:00Z')) return '';
+  return `<div class="sale" id="sale">
+      <div><b>New Year sale: 50% off your first year</b><span>Yearly is $14.99 for the first year instead of $29.99, through January 4. It then renews at $29.99 a year unless you cancel. Paid up front, with no free trial. For new and returning subscribers.</span></div>
+      <ul>
+        <li><b>iPhone:</b> <a href="${esc(redeemUrl('NEWYEAR50'))}">use the code NEWYEAR50</a> in the App Store.</li>
+        <li><b>Android:</b> open iWill Pro in the app. Yearly is already half price there.</li>
+      </ul>
+    </div>
+    <script>if(new Date()>=new Date(2027,0,5))document.getElementById('sale').remove()</script>
+    `;
+}
+
 function landing({ base, links, welcome = '' }) {
   return `${topBar(base)}
 <main>
@@ -451,7 +470,7 @@ function landing({ base, links, welcome = '' }) {
       <div class="tier reveal"><h3>Free</h3><ul><li>Alarms for all your habits</li><li>Photo proof on one habit</li><li>This week’s progress and your streak</li></ul></div>
       <div class="tier pro reveal"><h3>iWill Pro</h3><ul><li>Photo proof on every habit</li><li>Your full history, stats and patterns</li><li>Month calendars, heatmaps and monthly reports</li><li>Home Screen widget</li><li>Accountability buddy, free for them</li><li>Private proof journal</li><li>Rest days, alarm sounds and colour themes</li></ul></div>
     </div>
-    <div class="plans">
+    ${welcome ? '' : sale()}<div class="plans">
       <div class="plan reveal"><h3>Monthly</h3><div class="price">$4.99 <small>a month</small></div><p>Starts with a free trial. Cancel any time.</p></div>
       <div class="plan best reveal"><span class="tag">Most popular</span><h3>Yearly</h3><div class="price">$29.99 <small>a year</small></div><p>That’s $2.50 a month. Starts with a free trial.</p></div>
       <div class="plan reveal"><span class="tag">Best value</span><h3>Lifetime</h3><div class="price">$59.99 <small>once</small></div><p>Pay once and keep Pro for good. Nothing renews.</p></div>
