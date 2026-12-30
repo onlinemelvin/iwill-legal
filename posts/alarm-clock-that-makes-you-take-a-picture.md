@@ -6,7 +6,7 @@ keyword: "alarm clock that makes you take a picture"
 topic: "Mornings"
 kicker: "The photo is the *off switch*"
 screen: "camera.jpg"
-updated: "2026-12-25"
+updated: "2026-12-30"
 ---
 You've done the math problems and shaken the phone until your arm hurt. Now you've read that the best alarm makes you take a picture, because you can't photograph the bathroom sink from under the duvet.
 
@@ -17,6 +17,18 @@ Disclosure: we make iWill, one of the apps below. We've tried to be fair, includ
 **How we checked:** each app's US App Store listing (through Apple's search API) and US Google Play page, Alarmy's [official site](https://alar.my/en) and Sleep as Android's [CAPTCHA docs](https://sleep.urbandroid.org/docs/alarms/captcha.html), all checked on December 19, 2026. Prices change, so check the store page before you pay.
 
 > **The short answer:** Alarmy is the biggest alarm clock that makes you take a picture: you photograph a spot you registered, on iPhone or Android. Challenges Alarm Clock (Android) recognises a kind of object. iWill rings until a photo shows the task done, checked by AI. Whichever you pick, put the thing you photograph outside the bedroom.
+
+## What is a picture alarm clock?
+
+A picture alarm clock (or photo alarm) is an alarm app that keeps ringing until you take a photo. You choose what to photograph the night before. In the morning the snooze reflex doesn't help, because the off switch is in another room.
+
+```fig-phones
+/assets/alarm.jpg | It rings | iWill's alarm screen ringing in the morning
+/assets/camera.jpg | You take the picture | iWill's camera asking for a photo of the task
+/assets/proof.jpg | The photo is checked | iWill confirming the photo shows the task done
+```
+
+Those screens are from iWill, our app. Others work in the same order but check different things, and that's where it gets interesting.
 
 ## Fixed spot or task done: what does the photo prove?
 
@@ -103,6 +115,10 @@ Yes. Alarmy's photo mission (iPhone and Android) makes you photograph an object 
 ### Which photo alarm apps work on iPhone?
 
 Of the apps here, Alarmy, Wayk and iWill are on the US App Store. Challenges Alarm Clock, Sleep as Android and AMdroid are Android only. iWill needs iOS 26 or later.
+
+### How do I set a picture alarm?
+
+Pick something outside the bedroom you can photograph in any light, like the kettle or the bathroom sink. In Alarmy you register that photo in advance; in iWill you describe the task. Then test it once in the daytime before you trust it with a Monday.
 
 ### What's the difference between a photo alarm and a QR code alarm?
 

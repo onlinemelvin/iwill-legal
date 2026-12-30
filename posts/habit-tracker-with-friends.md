@@ -6,6 +6,7 @@ keyword: "habit tracker with friends"
 topic: "Accountability"
 kicker: "Build habits *together*"
 screen: "share.jpg"
+updated: "2026-12-30"
 ---
 Disclosure: we make iWill, one of the six apps below. It gets the same "skip it if" treatment as the others, and it isn't built for groups.
 
@@ -42,7 +43,7 @@ Pick the shape first, then the app. A group challenge is pointless with one frie
 
 [HabitShare](https://www.habitshareapp.com/) is the classic. Its site says "By default all habits are private," and then you choose, habit by habit, which friends can see it. Friends can message each other and send high-five gifs. It's "100% free," and it has a 4.6 average from 668 App Store ratings.
 
-**Skip it if:** you're on iPhone and want an app that's still being updated. HabitShare's Android app was updated on November 9, 2026, but its iPhone app hasn't had an update since January 27, 2023. (See [which habit apps are still being updated](/blog/habit-apps-still-updated/).) It also only works if your friends keep opening it.
+**Skip it if:** you're on iPhone and want an app that's still being updated (here are five [HabitShare alternatives](/blog/habitshare-alternative/)). HabitShare's Android app was updated on November 9, 2026, but its iPhone app hasn't had an update since January 27, 2023. (See [which habit apps are still being updated](/blog/habit-apps-still-updated/).) It also only works if your friends keep opening it.
 
 ## Which habit tracker is best for couples on iPhone? Streaks
 

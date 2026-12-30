@@ -1,19 +1,34 @@
 ---
-title: "Habit tracker printable 2027: a free January sheet, and how to make it work"
-description: "A free one-page habit tracker printable for January 2027, plus how to use paper so it sticks: one habit, a clear done, a fixed time and never missing twice."
+title: "2027 habit tracker printable: free January and full-year sheets (PDF)"
+description: "Free 2027 habit tracker printables, no sign-up: a January sheet, a full-year page, a 30-day tracker, 75 Soft and no spend January, plus how to make paper stick."
 date: 2026-12-18
 keyword: "habit tracker printable 2027"
 topic: "Printables"
 kicker: "Print it. Tick it. *Prove* it."
 screen: "progress-poster.jpg"
+updated: "2026-12-30"
 ---
 You've decided 2027 is the year, and you want it on paper, on the fridge, where you can't ignore it. So you find a pretty printable with 30 habit rows, fill in eleven habits on January 1, and stop looking at it by the 9th.
 
-The sheet wasn't the problem. How you used it was. Here's a free one, and the few rules that make paper work.
+The sheet wasn't the problem. How you used it was. Here are five free ones, and the few rules that make paper work.
 
 > **The short answer:** Print one tracker per habit, not one habit per row. Pick one to three habits at most, write down in one line what "done" means, tape the sheet where you'll see it at the moment of the habit, and mark it at the same time every day. When you miss, never miss twice. When the novelty fades around week two, shrink the habit instead of dropping it.
 
-**Download:** [the free January 2027 habit tracker (PDF, one page)](/assets/new-year-proof-challenge-tracker.pdf)
+## Free 2027 habit tracker printables (PDF)
+
+Each one is a single US Letter page, free, with no email or sign-up.
+
+| Printable (PDF) | Best for |
+|---|---|
+| [January 2027 habit tracker](/assets/new-year-proof-challenge-tracker.pdf) | One habit, every day in January |
+| [Full-year 2027 habit tracker](/assets/printables/habit-tracker-2027-full-year.pdf) | One habit, January to December on one page |
+| [30-day challenge tracker](/assets/printables/30-day-challenge-tracker.pdf) | Any challenge, any start date (no dates printed) |
+| [75 Soft tracker](/assets/printables/75-soft-tracker.pdf) | Four daily rules for 75 days ([the rules](/blog/75-soft-challenge/)) |
+| [No spend January calendar](/assets/printables/no-spend-january-2027.pdf) | A month of only planned spending ([how it works](/blog/no-spend-january/)) |
+
+<figure class="fig fig-image"><a href="/assets/printables/habit-tracker-2027-full-year.pdf"><picture><source type="image/webp" srcset="/assets/printables/habit-tracker-2027-full-year.webp"><img src="/assets/printables/habit-tracker-2027-full-year.png" alt="Printable 2027 habit tracker: one row of circles per month, January to December, for one habit" loading="lazy" width="1224" height="1584"></picture></a><figcaption>The full-year 2027 tracker: twelve months on one page. <a href="/assets/printables/habit-tracker-2027-full-year.pdf">Download the PDF</a>.</figcaption></figure>
+
+On A4 paper, choose "fit to page" when you print.
 
 **How we checked:** the research below links to each study or a write-up of it. We opened every link on December 18, 2026.
 
@@ -79,7 +94,7 @@ When you get there, don't add willpower. Remove effort:
 
 ## How do you keep going in February?
 
-Print the sheet again and cross out the dates, or draw a grid: seven columns, five rows, a number and a circle in each box. Two minutes with a ruler. The design doesn't matter. The same habit, the same "done" and the same spot on the wall do.
+Switch to the [full-year 2027 tracker](/assets/printables/habit-tracker-2027-full-year.pdf), which has a row of circles for every month, or start an undated [30-day sheet](/assets/printables/30-day-challenge-tracker.pdf). The design doesn't matter. The same habit, the same "done" and the same spot on the wall do.
 
 February 1 is also a good moment to restart if January went sideways. Wharton researchers found that students' gym visits went up at the start of a new week, month and semester, not just a new year ([Dai, Milkman and Riis, via Knowledge at Wharton](https://knowledge.wharton.upenn.edu/article/need-fresh-start-heres-begin/)). A new sheet is a fresh start you can print.
 
@@ -99,7 +114,11 @@ You can also do both: the sheet on the fridge, the photo on your phone.
 
 ### Is the 2027 habit tracker printable really free?
 
-Yes. It's a one-page PDF you can print as often as you like, with no sign-up.
+Yes, all five are. Each is a one-page PDF you can print as often as you like, with no sign-up.
+
+### Is there a habit tracker for the whole of 2027 on one page?
+
+Yes. The [full-year sheet](/assets/printables/habit-tracker-2027-full-year.pdf) has twelve rows, one per month, with a circle for every day and a total at the end of each row.
 
 ### Can I track more than one habit on it?
 

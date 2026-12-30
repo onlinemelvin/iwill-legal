@@ -1,11 +1,12 @@
 ---
-title: "75 Soft challenge rules: what they are and how to track them"
-description: "The 75 Soft challenge rules most people share, how they differ from 75 Hard, how to track all 75 days, and what to do when you miss a day or two."
+title: "75 Soft challenge rules, with a free printable 75-day tracker"
+description: "The four 75 Soft challenge rules most people share, how they differ from 75 Hard, a free printable 75-day tracker (PDF), and what to do when you miss a day."
 date: 2026-12-18
 keyword: "75 soft challenge rules"
 topic: "Challenges"
 kicker: "75 days, *softer* rules"
 screen: "progress-poster.jpg"
+updated: "2026-12-30"
 ---
 You've seen the 75 Hard posts. Two workouts a day, a gallon of water, no cheat meals, and one slip sends you back to day one. Part of you is inspired. The other part has a job and opinions about drinking a gallon of anything.
 
@@ -87,8 +88,12 @@ A good test: could you photograph it done? The bottle at the refill line, your r
 Keep it boring and visible:
 
 - **Number your days.** Write the count where you'll see it every morning.
-- **One row per rule.** A paper grid with 75 columns and four rows works fine.
+- **Four boxes a day.** Our [free printable 75 Soft tracker (PDF)](/assets/printables/75-soft-tracker.pdf) has all 75 days on one page, with lines at the top for your own version of each rule.
 - **Give each rule a time.** "Sometime today" turns into "tomorrow." Water at breakfast, lunch and 4 p.m. Reading right after dinner.
+
+<figure class="fig fig-image"><a href="/assets/printables/75-soft-tracker.pdf"><picture><source type="image/webp" srcset="/assets/printables/75-soft-tracker.webp"><img src="/assets/printables/75-soft-tracker.png" alt="Printable 75 Soft tracker with 75 numbered days and four boxes a day: eat, move, water, read" loading="lazy" width="1224" height="1584"></picture></a><figcaption>The 75 Soft tracker: four boxes a day, 75 days, one page. <a href="/assets/printables/75-soft-tracker.pdf">Download the PDF</a>.</figcaption></figure>
+
+If you start on January 1, 2027, day 75 is March 16.
 
 ## What should you do when you miss a day?
 
@@ -123,6 +128,10 @@ In the version most people share: eat well and drink alcohol only on social occa
 ### Do you have to restart 75 Soft if you miss a day?
 
 No. In 75 Hard any miss sends you back to day one; in 75 Soft you keep going. It still helps to decide in advance what counts as a miss.
+
+### Is there a 75 Soft tracker I can print?
+
+Yes. Ours is a [free one-page PDF](/assets/printables/75-soft-tracker.pdf) with four boxes for each of the 75 days. No sign-up.
 
 ### Is 75 Soft official?
 

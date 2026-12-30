@@ -1,11 +1,12 @@
 ---
-title: "No spend January: simple rules, what counts, and a 31-day plan"
-description: "How to do a no spend January: rules you can actually follow, what counts as spending, a week-by-week plan for 2027, and a daily photo that keeps you honest."
+title: "No spend January 2027: simple rules, what counts, and a free printable"
+description: "How to do the no spend January challenge: rules you can follow, what counts as spending, a week-by-week plan for 2027 and a free printable calendar (PDF)."
 date: 2026-12-16
 keyword: "no spend january"
 topic: "Money"
 kicker: "Pack the *lunch*"
 screen: "proof.jpg"
+updated: "2026-12-30"
 ---
 December has a way of happening to your bank account. The gifts, the train tickets, the "it's Christmas" takeout, the second "it's Christmas" takeout. Then January arrives, long and gray, and the next payday feels a very long way off.
 
@@ -15,7 +16,7 @@ Hence the no spend January: a month where you only spend on the things you decid
 
 ## What is a no spend January?
 
-It's a 31-day challenge to stop all non-essential spending. Nobody owns the rules, which is both the appeal and the trap. Vague rules ("spend less") are easy to bend. Written rules are easy to check.
+It's a 31-day challenge to stop all non-essential spending. Some people call it no buy January, usually when the focus is on not buying new things. Nobody owns the rules, which is both the appeal and the trap. Vague rules ("spend less") are easy to bend. Written rules are easy to check.
 
 A good test: at 10 p.m., can you say yes or no to "did I stick to it today?" If the answer is "sort of", the rules need tightening.
 
@@ -57,6 +58,10 @@ Days 25–31 | Add up what you moved to savings. Pick the two rules you'll keep 
 caption: Each week adds one thing. January 2027 starts on a Friday, so the first weekend comes immediately.
 ```
 
+Want it on the fridge? Here's the month as a calendar, with lines for your allowed list and a circle for every day.
+
+<figure class="fig fig-image"><a href="/assets/printables/no-spend-january-2027.pdf"><picture><source type="image/webp" srcset="/assets/printables/no-spend-january-2027.webp"><img src="/assets/printables/no-spend-january-2027.png" alt="Printable no spend January 2027 calendar with a circle to tick each day and lines for your allowed spending" loading="lazy" width="1224" height="1584"></picture></a><figcaption>The no spend January calendar, with room for your own rules. <a href="/assets/printables/no-spend-january-2027.pdf">Download the PDF</a>.</figcaption></figure>
+
 The plan works best with a fixed cue. Decide when your daily action happens: "After I put the kettle on at night, I'll pack tomorrow's lunch." A review of 94 studies found that if-then plans like this had a medium-to-large effect on reaching goals ([Gollwitzer and Sheeran, 2006](https://www.socmot.uni-konstanz.de/publications/implementation-intentions-and-goal-achievement-meta-analysis-effects-and-processes)).
 
 ## What to photograph as daily proof
@@ -89,6 +94,14 @@ And if the whole first week goes sideways, start again on a Monday. Wharton rese
 If you're doing [Dry January](/blog/dry-january-tips/) too, the two fit together nicely: the drinks you don't buy are part of the money you save. For the wider picture, see [how to keep a New Year's resolution past January](/blog/how-to-keep-new-years-resolutions/).
 
 ## Frequently asked questions
+
+### Is there a no spend January calendar I can print?
+
+Yes. Ours is a [free one-page PDF for January 2027](/assets/printables/no-spend-january-2027.pdf), with no sign-up.
+
+### Is no buy January the same as no spend January?
+
+Nearly. There's no official version of either. "No buy" usually means no new things, while "no spend" often covers takeout, coffee and outings too. Write your own list and it doesn't matter what you call it.
 
 ### Can I buy groceries during no spend January?
 

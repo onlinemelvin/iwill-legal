@@ -147,7 +147,7 @@ const FIGS = {
 
   // Rising steps, no values: heading | text. For "more of X helps more" findings without numbers.
   steps({ rows }, md) {
-    return `<div class="stairs" style="--n:${rows.length}">${rows
+    return `<div class="stairs${rows.length > 4 ? ' many' : ''}" style="--n:${rows.length}">${rows
       .map(([head, text], i) => `<div class="stair" style="--i:${i + 1}"><b>${md.parseInline(head)}</b>${text ? `<span>${md.parseInline(text)}</span>` : ''}</div>`)
       .join('')}</div>`;
   },
@@ -334,8 +334,9 @@ h2:hover .anchor,h3:hover .anchor{opacity:1}
 .stat span{font-size:14.5px;line-height:1.4;color:var(--soft);display:block}
 /* steps */
 .stairs{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:8px;align-items:end}
-.stair{display:flex;flex-direction:column;justify-content:flex-end;gap:4px;padding:14px;border-radius:14px 14px 4px 4px;min-height:calc(70px + var(--i) * 34px);background:color-mix(in srgb,#2a9d86 calc(var(--i) * 22%),var(--card));font-size:14px;line-height:1.35}
-.stair b{font-size:16px}.stair:last-child{color:#fff}.stair:last-child span{color:#e6fbf5}.stair span{color:var(--soft)}
+.stair{display:flex;flex-direction:column;justify-content:flex-end;gap:4px;padding:14px;border-radius:14px 14px 4px 4px;min-height:calc(70px + var(--i) * 34px);background:color-mix(in srgb,#2a9d86 calc(8% + var(--i) / var(--n) * 34%),var(--card));font-size:14px;line-height:1.35}
+.stair b{font-size:16px}.stair span{color:var(--ink);opacity:.85}
+@media (min-width:641px){.stairs.many{grid-template-columns:repeat(3,1fr);align-items:stretch}.many .stair{min-height:0;justify-content:flex-start;border-radius:14px}}
 @media (max-width:640px){.stairs{grid-template-columns:1fr}.stair{min-height:0;border-radius:12px;margin-left:calc((var(--i) - 1) * 18px)}}
 /* phones */
 .phones{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}

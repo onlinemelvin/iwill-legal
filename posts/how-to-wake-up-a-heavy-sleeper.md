@@ -89,6 +89,8 @@ If you're the one doing the waking, kindness works better than shock.
 
 If you often can't wake them at all, gently suggest they talk to a doctor.
 
+Not in the same house? Here's [how to wake someone up over the phone](/blog/how-to-wake-someone-up-over-the-phone/), including how to get your call past Do Not Disturb.
+
 ## Where iWill fits (and where it doesn't)
 
 Disclosure: we make iWill, so weigh this accordingly.

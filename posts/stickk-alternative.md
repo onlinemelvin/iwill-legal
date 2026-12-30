@@ -6,6 +6,7 @@ keyword: "stickk alternative"
 topic: "Alternatives"
 kicker: "Commit daily, no *contract*"
 screen: "alarm.jpg"
+updated: "2026-12-30"
 ---
 Disclosure: we make iWill, which is one of the alternatives below. stickK gets a fair hearing, including a section on when it's the better choice.
 
@@ -43,6 +44,8 @@ source: [Giné, Karlan and Zinman, 2010](https://www.aeaweb.org/articles?id=10.1
 
 Read the first number again, though. The contract worked, but only about one in nine people wanted it. A larger smoking study found the same pattern: 90% accepted a rewards program, while only 13.7% accepted one that needed a deposit first ([Halpern et al., 2015](https://www.nejm.org/doi/full/10.1056/NEJMoa1414293)).
 
+If you do want money on the line, we compare seven apps in [commitment contract apps](/blog/commitment-contract-app/), including where your money goes when you miss.
+
 So money contracts are a strong tool most people would rather not pick up. If that's you, you're in the majority.
 
 ## Why daily habits need something different
@@ -63,7 +66,7 @@ So for a daily habit, look for three things: it shows up at the time of the habi
 | If you like this part of stickK... | Try |
 |---|---|
 | Someone verifying you | One friend who gets a photo from you every day |
-| Money on the line, with proof | Forfeit (see our [Forfeit alternative](/blog/forfeit-alternative/) page) or Beeminder (see [Beeminder alternative](/blog/beeminder-alternative/)) |
+| Money on the line, with proof | A [commitment contract app](/blog/commitment-contract-app/) like Forfeit (see our [Forfeit alternative](/blog/forfeit-alternative/) page) or Beeminder (see [Beeminder alternative](/blog/beeminder-alternative/)) |
 | Commitment, without money or a referee | iWill: an alarm that keeps ringing until a photo shows the habit done |
 | Just writing it down | A plain habit tracker or a journal |
 

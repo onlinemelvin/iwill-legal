@@ -1,11 +1,12 @@
 ---
-title: "30 day challenge ideas for January: 35 with a clear rule for each"
-description: "35 thirty-day challenge ideas for January across health, mornings, mind, money, home, learning and digital, each with what counts as done and how to prove it."
+title: "January 30 day challenge ideas for 2027: 35 with a clear rule for each"
+description: "35 January challenge ideas for 2027: health, mornings, mind, money, home, learning and digital. Each has a clear rule, plus a free printable 30-day tracker."
 date: 2026-12-18
 keyword: "30 day challenge ideas"
 topic: "Challenges"
 kicker: "Pick *one*. Do it 30 days."
 screen: "camera.jpg"
+updated: "2026-12-30"
 ---
 January is the one month when "I'm doing a 30-day challenge" doesn't get an eye-roll. The trouble is that most challenges are picked in a burst of December optimism ("no sugar, 5 a.m. runs, learn Italian") and dropped by mid-month.
 
@@ -121,13 +122,20 @@ Disclosure: we make iWill.
 
 iWill rings like an alarm at your time and keeps ringing until you take a photo of the challenge done, and an AI check confirms it in a few seconds. The free plan includes photo proof on one habit, which is all a single 30-day challenge needs. It won't track your sleep, take your money when you skip, or give you a feed to post on. A challenge you can't photograph is a poor fit, and on iPhone it needs iOS 26 or later.
 
-If you want company, the [New Year Proof Challenge](/blog/new-year-proof-challenge/) runs January 1 to 31, 2027. It's free: one habit, proven every day in January. Prefer paper? There's a [printable January 2027 tracker (PDF)](/assets/new-year-proof-challenge-tracker.pdf).
+If you want company, the [New Year Proof Challenge](/blog/new-year-proof-challenge/) runs January 1 to 31, 2027. It's free: one habit, proven every day in January. Prefer paper? There's a [printable January 2027 tracker (PDF)](/assets/new-year-proof-challenge-tracker.pdf), and an undated one for any other month:
+
+<figure class="fig fig-image"><a href="/assets/printables/30-day-challenge-tracker.pdf"><picture><source type="image/webp" srcset="/assets/printables/30-day-challenge-tracker.webp"><img src="/assets/printables/30-day-challenge-tracker.png" alt="Printable 30-day challenge tracker with 30 undated circles and lines for the challenge and what counts as done" loading="lazy" width="1224" height="1584"></picture></a><figcaption>The 30-day tracker has no dates, so you can start any day. <a href="/assets/printables/30-day-challenge-tracker.pdf">Download the PDF</a>.</figcaption></figure>
+
 
 ## Frequently asked questions
 
 ### What is a good 30-day challenge for beginners?
 
 Pick something that takes under ten minutes and fits an existing routine: make your bed, [drink water with each meal](/blog/drink-water-reminder-app/), or read ten pages before bed.
+
+### What are good January challenges?
+
+The popular ones each have their own guide: [Dry January](/blog/dry-january-tips/), [no spend January](/blog/no-spend-january/), a [daily walk](/blog/daily-walk-habit/) and [using your phone less](/blog/use-your-phone-less-resolution/). For one longer than a month, there's [75 Soft](/blog/75-soft-challenge/).
 
 ### Should I do more than one 30-day challenge at once?
 

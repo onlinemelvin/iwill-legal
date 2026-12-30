@@ -6,7 +6,7 @@ keyword: "new years resolution statistics"
 topic: "Resolutions"
 kicker: "What the *numbers* really say"
 screen: "progress-poster.jpg"
-updated: "2026-12-28"
+updated: "2026-12-30"
 ---
 Every January the same numbers do the rounds. 92% of resolutions fail. Most people quit by the second Friday. Gyms are packed until February, then empty.
 
@@ -14,7 +14,7 @@ Some of that is true. Some of it traces back to a press release or a page that c
 
 > **The short answer:** About three in ten American adults make a New Year's resolution, and health, exercise and diet top the list. In the best long-term studies, roughly 40-55% of resolvers say they're still on track six to twelve months later, far better than the popular "92% fail" figure, which can't be traced to a peer-reviewed study. Goals framed as something to start do better than goals to stop.
 
-*Updated December 16, 2026. We'll add the 2027 surveys when they're published.*
+*Updated December 30, 2026. We'll add the 2027 surveys when they're published.*
 
 **How we checked:** every number below links to the study or to the survey publisher's own page, with the year and the sample size. We read each source on December 16, 2026. Where a widely repeated number has a weak or unknown source, we say so.
 
@@ -153,7 +153,7 @@ iWill is free on [iPhone](https://apps.apple.com/app/apple-store/id6840056035?pt
 
 ## How to cite this page
 
-"New Year's resolution statistics for 2027: what the research actually says." getiwill.app, updated December 16, 2026. https://getiwill.app/blog/new-years-resolution-statistics/
+"New Year's resolution statistics for 2027: what the research actually says." getiwill.app, updated December 30, 2026. https://getiwill.app/blog/new-years-resolution-statistics/
 
 Better still, cite the original study or survey we link next to each number.
 
@@ -170,6 +170,10 @@ It depends on the study. In Norcross's 1988 study, only 19% of resolvers were st
 ### What is the most common New Year's resolution?
 
 Exercise. In YouGov's US poll for 2026, exercising more was the top pick at 25%, and 79% of Pew's 2024 resolvers had a goal about health, exercise or diet.
+
+### How long does the average New Year's resolution last?
+
+In the study that followed people longest, half had dropped out somewhere between one and three months: 55% were still going after a month and 43% after three ([Norcross and Vangarelli, 1988](https://pubmed.ncbi.nlm.nih.gov/2980864/), 200 people).
 
 ### When do most people give up on their resolutions?
 

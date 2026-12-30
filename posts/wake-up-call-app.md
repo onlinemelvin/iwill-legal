@@ -57,6 +57,8 @@ Alarmy is the big name here. Its missions include math, memory, shake, typing, s
 
 The oldest wake-up call there is: someone who expects you. A running partner at the corner, or a friend who texts at 6:30 and wants a photo of your coffee back.
 
+If you're the friend, here's [how to wake someone up over the phone](/blog/how-to-wake-someone-up-over-the-phone/).
+
 **Good at:** you don't want to let a real person down, and they notice if you fake it.
 
 **Where it fails:** daily morning check-ins are a lot to ask, and they tend to go quiet by week two unless you agree on rules up front. Here's [how to find an accountability partner](/blog/how-to-find-an-accountability-partner/) and keep them.
