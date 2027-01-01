@@ -16,7 +16,7 @@ Disclosure: we make iWill, one of the apps below. We've tried to be fair, includ
 
 **How we checked:** Sleep as Android's [Google Play page](https://play.google.com/store/apps/details?id=com.urbandroid.sleep&hl=en_US&gl=US) and [official docs](https://sleep.urbandroid.org/docs/), the Google Play pages of Alarmy and Sleep Cycle, and a US App Store search, all checked on December 18, 2026.
 
-> **The short answer:** If you want sleep tracking, a smart wake-up window or watch support, stay with Sleep as Android. On iPhone, where we found no Sleep as Android app, Sleep Cycle is the closest match. If you keep switching alarms off half asleep, Alarmy is the best-known mission alarm on both phones. If you want the alarm tied to a habit, iWill rings until a photo shows it done, like [an alarm that makes you get out of bed](/blog/alarm-that-makes-you-get-out-of-bed/).
+> **The short answer:** If you want sleep tracking, a smart wake-up window or watch support, stay with Sleep as Android. On iPhone, where we found no Sleep as Android app, Sleep Cycle is the closest match (here are its [alternatives](/blog/sleep-cycle-alternative/)). If you keep switching alarms off half asleep, Alarmy is the best-known mission alarm on both phones. If you want the alarm tied to a habit, iWill rings until a photo shows it done, like [an alarm that makes you get out of bed](/blog/alarm-that-makes-you-get-out-of-bed/).
 
 ## What does Sleep as Android actually do?
 
@@ -28,7 +28,7 @@ From its Play page and docs:
 - **Anti-cheating:** a Wake-Up Check that rings again if you don't confirm you're awake, power-off and uninstall protection, and an optional small money bet.
 - **Watches and integrations:** Pixel Watch, Galaxy, Garmin, Fitbit, Polar and more, plus Health Connect, Spotify, Philips Hue and Tasker.
 
-On price, its [purchase docs](https://sleep.urbandroid.org/docs/getting_started/plan.html) say you start with a full trial. After that, sleep tracking is limited to every other day and ads appear, while alarms and CAPTCHAs keep working. The full version is a one-time unlock or a monthly or yearly subscription. It was last updated on December 10, 2026.
+On price, its [purchase docs](https://sleep.urbandroid.org/docs/getting_started/plan.html) say you start with a full trial. After that, sleep tracking is off on Tuesdays and Thursdays and ads appear, while alarms and CAPTCHAs keep working. The full version is a one-time unlock or a monthly or yearly subscription. It was last updated on December 10, 2026.
 
 ## Is there a Sleep as Android for iPhone?
 
@@ -102,7 +102,7 @@ We found no Sleep as Android app on the US App Store on December 18, 2026. On iP
 
 ### Is Sleep as Android free?
 
-It's free to try with every feature. After the trial, sleep tracking is limited to every other day and ads appear, while alarms and CAPTCHAs keep working. You can unlock it once or subscribe.
+It's free to try with every feature. After the trial, sleep tracking is off on Tuesdays and Thursdays and ads appear, while alarms and CAPTCHAs keep working. You can unlock it once or subscribe.
 
 ### What's the best Sleep as Android alternative for heavy sleepers?
 

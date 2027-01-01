@@ -18,7 +18,7 @@ That's where 75 Soft comes in: same 75 days, fewer reasons to quit in week two.
 
 ## What are the 75 Soft challenge rules?
 
-First, the honest part: nobody owns 75 Soft. There's no official site, no creator and no official app. It became popular on TikTok and Instagram as a gentler answer to 75 Hard, so every version you find is someone's interpretation.
+First, the honest part: nobody owns 75 Soft. It's [widely credited](https://www.yahoo.com/lifestyle/75-soft-challenge-gentler-version-193108507.html) to fitness influencer Stephen Gallagher, who posted it on TikTok in 2021, but we found no official rulebook. It spread as a gentler answer to 75 Hard, so most versions you find are someone's interpretation. (Here are [75 Hard, 75 Soft and 75 Medium side by side](/blog/75-hard-vs-75-soft-vs-75-medium/).)
 
 The version most people share is the one [mindbodygreen](https://www.mindbodygreen.com/articles/75-soft-challenge) describes. Every day for 75 days:
 
